@@ -1,0 +1,3840 @@
+00:00:00
+Speaker 1
+or for that matter, any sort of minimum file size requirement that you would need in order to trigger the content scanning.
+00:00:10
+Speaker 1
+So he might join today.
+00:00:14
+Speaker 1
+I had asked him to hop on with us, but I think he had another call.
+00:00:18
+Speaker 1
+So he may or may not be joining.
+00:00:20
+Speaker 1
+But I did send some action items from your end.
+00:00:29
+Speaker 1
+in terms of providing the trace logs when the smaller-- Trace.
+00:00:35
+Speaker 2
+Logs from where, the agent?
+00:00:38
+Speaker 1
+Yeah, so from the agent, what we would need to-- what we want to see is the smaller file that you had uploaded, if you can make that upload from a local drive, because we noticed all of the file uploads were occurring from a network location.
+00:00:57
+Speaker 1
+We just want to rule out that the scanning behavior isn't somehow different when the source is a network location as opposed to like a local drive.
+00:01:10
+Speaker 1
+So we'd want to see the smaller file get uploaded from your local drive and then also trace logs when both the original
+00:01:22
+Speaker 1
+Smaller file as well as the larger padded files uploaded from the network location essentially what you were doing before So Hey Andrew, thanks for joining So Andrew and I were actually just speaking about this Andrew I don't know
+00:01:47
+Speaker 1
+If you have any thoughts you want to share or we just open the case and get the logs there as well, that's fine.
+00:01:57
+Speaker 3
+I came in a little bit late.
+00:01:58
+Speaker 3
+I heard you were explaining a little bit about the comparison between a local, the source location for the web file flip being a local space versus a network location.
+00:02:08
+Speaker 3
+Beyond that, I'm just here to listen, observe while we collect that information.
+00:02:14
+Speaker 2
+I will take that offline.
+00:02:16
+Speaker 2
+I'll have to reproduce that in my test bed and collect the data for you and I'll open up a case.
+00:02:23
+Speaker 3
+Okay.
+00:02:25
+Speaker 3
+Wonderful.
+00:02:26
+Speaker 2
+Yeah, I-- And maybe we can touch base tomorrow.
+00:02:31
+Speaker 2
+Because technically I could exfiltrate data if the files are not being flagged that are less than 27 bytes.
+00:02:43
+Speaker 2
+Very, very little data, but-.
+00:02:46
+Speaker 3
+Yes, and I'd be curious to see, and I'm very curious to see that in verbosity to understand where the failure happens and to be able to tell you the story as to why a text file is failing to upload based on its file size.
+00:03:05
+Speaker 2
+And so- Well, let me take that back.
+00:03:09
+Speaker 2
+Actually, there's no, well,
+00:03:13
+Speaker 2
+This is a justification issue, a justification prompt.
+00:03:18
+Speaker 2
+That's not happening.
+00:03:20
+Speaker 2
+So the detector matches.
+00:03:24
+Speaker 2
+So I can see it.
+00:03:26
+Speaker 2
+It's just the prevention action is not happening.
+00:03:31
+Speaker 3
+Right.
+00:03:32
+Speaker 3
+And so the things that I'm curious about that will not be obvious is going to be the web file upload workflow.
+00:03:43
+Speaker 3
+When the source location is different for the same file, that is not flagging for your prompt rule.
+00:03:50
+Speaker 2
+So what are the differences there, if you don't mind me asking, when I do the upload from a network location rather than directly from my...
+00:04:01
+Speaker 2
+From my account.
+00:04:02
+Speaker 3
+Consider every source location to be different.
+00:04:04
+Speaker 3
+So you've got network location, file sync folders, local
+00:04:10
+Speaker 3
+local spaces, right?
+00:04:11
+Speaker 3
+And each one of these is obviously going to have its own ways that we try to read that source location information, right?
+00:04:24
+Speaker 2
+Okay.
+00:04:25
+Speaker 3
+And this could be part of it, but this is all
+00:04:31
+Speaker 3
+This is all rooted in anecdotal stuff.
+00:04:34
+Speaker 3
+We have no logs, so we have no facts, so we have nothing to really tell you about why, but I can just interpret that I want to rule things out.
+00:04:44
+Speaker 3
+The two things that come to mind.
+00:04:45
+Speaker 2
+Is-- FYI, when I added white spaces into that file to increase the file size, the action happened and I was copying it from the same network location.
+00:04:58
+Speaker 2
+I was uploading it from the same network location.
+00:05:01
+Speaker 3
+Sure, and I understand that.
+00:05:04
+Speaker 3
+The other thing that I want to validate though is that when you added white space, you've now modified that file.
+00:05:13
+Speaker 3
+So when the agent does content scanning, what happens is we scan a file and then we create a hash of that file to make sure it hasn't changed.
+00:05:22
+Speaker 3
+And so those results can be stored in the cache.
+00:05:26
+Speaker 3
+And the only thing I can think of that other than to investigate the possibility of a source location being part of the issue is that it could have been that this was a cache file that you had tested with previously before sensitive information was added.
+00:05:43
+Speaker 3
+But I don't believe that to be the case either.
+00:05:45
+Speaker 3
+So ultimately, there's a couple of things that I could suspect and I could
+00:05:52
+Speaker 3
+share, but it would be helpful because it's not based in facts off of any provided artifacts yet.
+00:05:58
+Speaker 3
+So I just, working with Harris, I want to ensure that I'm set up for success when I investigate this.
+00:06:06
+Speaker 3
+That's all.
+00:06:07
+Speaker 2
+I will get you the data that you need.
+00:06:09
+Speaker 2
+At this point, I was just asking if there was any limitations to Harris, and that's why I hadn't opened up a support case just yet.
+00:06:19
+Speaker 2
+It was just a simple question whether there was a minimum file size.
+00:06:25
+Speaker 2
+But if there's not, I will go ahead and open up a case and gather the locks as required.
+00:06:32
+Speaker 3
+I understand that there is no limitation, just so long as the file size is not zero.
+00:06:38
+Speaker 3
+I understand if it's, 'cause directories are technically a file, right?
+00:06:43
+Speaker 3
+So, but if it's a,
+00:06:46
+Speaker 3
+file that is of no size, then I believe that's the only time that the agent doesn't do anything.
+00:06:53
+Speaker 3
+But I'll have to confirm that and I'll pass that along to my peers as well to assist.
+00:06:58
+Speaker 2
+Yep, I'll gather the data for you and I'll open up a case.
+00:07:03
+Speaker 3
+Thank you, sir.
+00:07:04
+Speaker 2
+Appreciate it.
+00:07:05
+Speaker 2
+Thank you.
+00:07:07
+Speaker 1
+Yeah, thanks for joining Andrew.
+00:07:08
+Speaker 1
+Appreciate it.
+00:07:12
+Speaker 1
+Okay, so
+00:07:14
+Speaker 1
+The other issue you guys, I saw your message on today was, I saw you guys had opened a case on the essentially not being able to save any detectors or data classes or your e-mail said any, like when you try to save anything, it's giving you that predicate error.
+00:07:32
+Speaker 2
+Correct.
+00:07:33
+Speaker 1
+So that is a rule, a dictionary, a condition, anything in the console.
+00:07:40
+Speaker 2
+Anything.
+00:07:40
+Speaker 4
+Right, anything.
+00:07:44
+Speaker 2
+And prevention rules are not triggering.
+00:07:50
+Speaker 4
+And we're also seeing policies that are disabled still triggering because seeing as that whatever the issue is also preventing same to the endpoints.
+00:08:01
+Speaker 2
+So we're getting that error message that says...
+00:08:05
+Speaker 1
+Missing predicate.
+00:08:06
+Speaker 2
+Missing predicate and if you look at the JSON it says
+00:08:11
+Speaker 2
+failed to compile.
+00:08:18
+Speaker 2
+So it's like the DLP engine on your side is trying to compile the entire policy and it fails.
+00:08:29
+Speaker 4
+There's a specific ID that keeps coming up.
+00:08:31
+Speaker 4
+Is there any way that you guys can actually run a query in the back end and try to find out what a specific ID is?
+00:08:40
+Speaker 1
+Shakib, do we have a way of doing that?
+00:08:42
+Speaker 1
+I guess there's a support case open, but I don't know.
+00:08:46
+Speaker 1
+Does that functionality exist in the backend?
+00:08:52
+Speaker 5
+No, not exactly.
+00:08:55
+Speaker 5
+At least I am not aware of that functionality in the backend.
+00:09:01
+Speaker 4
+There should be a backend database that contains all that is storing everything related to our tenants, and maybe that has to go to where we manage that storage, where things have been saved.
+00:09:11
+Speaker 2
+Well, right now, as we are, this tenant is dead in the water.
+00:09:16
+Speaker 2
+We can't do anything on it.
+00:09:17
+Speaker 2
+And we need to go to production by the end of the month.
+00:09:22
+Speaker 2
+So I think this ticket needs to be escalated to engineering, if you ask me.
+00:09:28
+Speaker 4
+I agree.
+00:09:30
+Speaker 5
+Can you share that ticket with me?
+00:09:32
+Speaker 1
+Yeah, I'll send it to you.
+00:09:35
+Speaker 2
+Because this is something that we started seeing after the script was running on your side.
+00:09:44
+Speaker 1
+Yeah, I asked the resource on our end who wrote the script if he had ever encountered any similar issues after running it, and he mentioned that usually it works out fine.
+00:09:57
+Speaker 1
+I guess while we have you, Andrew, have you seen anything similar to this?
+00:10:02
+Speaker 1
+To give you some context, we ran a migration script to pull the data classes, detectors, and rules into a production tenant from their testing tenant.
+00:10:17
+Speaker 1
+Okay.
+00:10:18
+Speaker 1
+Like now they're unable to save anything in the console or do anything in the console like they said the console's dead.
+00:10:27
+Speaker 1
+Fernando, we had done the migration quite some time.
+00:10:30
+Speaker 1
+I think it's been about a week and a half.
+00:10:32
+Speaker 2
+We haven't touched that tenant after.
+00:10:35
+Speaker 2
+Yeah, we started this week because we're actually in full mode, policy mode on dev, and we wanted to start migrating stuff.
+00:10:45
+Speaker 1
+Okay.
+00:10:47
+Speaker 4
+Yeah, the main reason why we migrated the PAD is because we also needed to start working on the e-mail side, right?
+00:10:54
+Speaker 4
+That's where we've been doing a lot of the work, and that only relies on data classes, right?
+00:10:59
+Speaker 4
+So we kind of completed most of the e-mail policies, and now that we're switching to policies that contains both endpoint and e-mail, that's when we started seeing the issues, because obviously we're testing.
+00:11:14
+Speaker 3
+Typically, and again, it's anecdotally, but when I-- I'm going to repeat back what I've heard.
+00:11:20
+Speaker 3
+So a migration has happened, so you've now got a bunch of detectors and detector sets in your production environment.
+00:11:26
+Speaker 3
+And when you try to modify any of the detectors or detector sets in that environment, you're getting a pop-up that says that there is a predicate that's missing.
+00:11:37
+Speaker 3
+Is that what I understand?
+00:11:39
+Speaker 1
+I think it's when they save anything, like not just the detector or data class, but rule condition.
+00:11:46
+Speaker 3
+So does it, I guess to help me clarify this, does that pop up happen when you're within the admin?
+00:11:52
+Speaker 3
+Oh, wonderful.
+00:11:53
+Speaker 3
+Yes.
+00:11:53
+Speaker 3
+Please share with me, please.
+00:11:55
+Speaker 3
+Does it happen from within the DLP app or does it happen from within the administration app is my follow up.
+00:12:01
+Speaker 2
+Admin.
+00:12:03
+Speaker 3
+From admin.
+00:12:04
+Speaker 3
+Okay.
+00:12:04
+Speaker 3
+Let's look at that together.
+00:12:09
+Speaker 3
+Because anecdotally, if you're modifying an endpoint rule, and this notification pops up, it's because we're trying to compile the whole list of rules at once.
+00:12:19
+Speaker 3
+Correct.
+00:12:19
+Speaker 3
+In the environment.
+00:12:20
+Speaker 2
+And that's what I was saying.
+00:12:24
+Speaker 2
+It fails to, the JSON states that it fails to compile, right.
+00:12:29
+Speaker 3
+Okay.
+00:12:30
+Speaker 2
+If you view here.
+00:12:32
+Speaker 3
+Yes.
+00:12:34
+Speaker 2
+So we can try the...
+00:12:36
+Speaker 2
+and I'm missing predicate compile compile error.
+00:12:41
+Speaker 3
+Yes okay so this is we have with this activity JSON and with access to your environment we can absolutely look within the developer application section and query for the predicate by ID and see where it's associated this message line number 27 is telling you what predicates they're associated with so this predicate is associated with other predicates yes so this is gonna it
+00:13:06
+Speaker 3
+We can help try and identify what it is and what is missing or referencing something that doesn't exist.
+00:13:13
+Speaker 2
+And for everybody else in this call, my understanding that a predicate is an object, whether it's a condition, am I right?
+00:13:26
+Speaker 2
+Is this an object within policy?
+00:13:30
+Speaker 3
+Correct, yes, it's an object within a policy, correct.
+00:13:37
+Speaker 2
+Thank you.
+00:13:37
+Speaker 2
+Howard, did you share the JSON on your ticket?
+00:13:41
+Speaker 3
+I did.
+00:13:41
+Speaker 3
+Okay.
+00:13:45
+Speaker 3
+Yeah, anecdotally, what's happening here is it's telling you the thing that's missing in line 25, but it's saying in line 27, that's where it's being referenced.
+00:13:55
+Speaker 3
+So we need to identify those two predicates by their friendly alias names and things like that.
+00:14:00
+Speaker 3
+And then I've done this, I do it from the developer portal.
+00:14:05
+Speaker 3
+is the way that I found it works for me to identify this information.
+00:14:07
+Speaker 3
+But we can identify what this is referencing and what's referenced and try to tell the story and understand it from there.
+00:14:15
+Speaker 3
+We just need to have access to the tenant or have you guys search for this yourself.
+00:14:21
+Speaker 3
+You can do this as well to try and identify this information.
+00:14:28
+Speaker 4
+So when you said the development portal,
+00:14:31
+Speaker 4
+What exactly is that?
+00:14:33
+Speaker 4
+So far we've been asked, we've been using API.
+00:14:36
+Speaker 3
+Yes, this developer portal, yes sir.
+00:14:42
+Speaker 3
+This is where you would identify it and you're gonna identify it most likely under the Depot API, most likely is where I believe that information will be stored.
+00:14:55
+Speaker 3
+Yes, so you'd get predicate ID.
+00:15:02
+Speaker 3
+And then you'd select try it out in the top right hand corner.
+00:15:05
+Speaker 3
+And then you'd provide the ID that we're trying to identify.
+00:15:15
+Speaker 3
+I'm sorry, if this is a call for that, we can do that.
+00:15:18
+Speaker 3
+Otherwise, I can try to provide some instructions later.
+00:15:20
+Speaker 3
+So you guys-- Yeah, if you don't mind.
+00:15:22
+Speaker 2
+Yeah, if you don't mind that.
+00:15:24
+Speaker 2
+I don't know, Howard, do you want to continue with this?
+00:15:26
+Speaker 4
+I mean, we're already here, right?
+00:15:28
+Speaker 4
+It's just a mic up--.
+00:15:30
+Speaker 3
+Okay, I just want to be respectful of everyone's time, so I didn't want to
+00:15:34
+Speaker 3
+start down something if this was a different kind of call, I was just asked to join, so.
+00:15:38
+Speaker 4
+Yeah, you know, if you can help us identify this and we can delete it now, that should help us get moving, right?
+00:15:43
+Speaker 4
+Like right now, everything's stuck because sometimes we're syncing.
+00:15:48
+Speaker 3
+Understood, yes.
+00:15:53
+Speaker 4
+I can ping you the JSON information for now, that's huge.
+00:15:58
+Speaker 4
+I'll go with it.
+00:16:16
+Speaker 4
+Line 27, right?
+00:16:19
+Speaker 4
+Okay.
+00:16:23
+Speaker 4
+I just put it on this call chat Fernando.
+00:16:26
+Speaker 4
+This is for easy access.
+00:16:35
+Speaker 6
+Yep.
+00:16:49
+Speaker 2
+Missing predicate, okay.
+00:16:51
+Speaker 2
+So we're going to try it out.
+00:16:54
+Speaker 4
+There's a column at the end in the number, if I write a number, like a zero two.
+00:16:59
+Speaker 4
+Do we need to provide those or where do we actually end with a number?
+00:17:05
+Speaker 3
+Great question.
+00:17:05
+Speaker 3
+I don't believe that's required.
+00:17:15
+Speaker 3
+Okay, maybe it is required.
+00:17:17
+Speaker 3
+Let's add it to the end.
+00:17:18
+Speaker 3
+We got a not found for the predicate.
+00:17:23
+Speaker 3
+So at the end of delta, delta, or excuse me, you're not looking for the predicate ID ending in delta, delta, you're looking for the two predicate IDs
+00:17:33
+Speaker 3
+that reference it.
+00:17:34
+Speaker 3
+So you're looking for predicate ID Charlie 7 Foxtrot, the one that starts with Charlie, yep.
+00:17:41
+Speaker 5
+Better copy that one, okay?
+00:17:45
+Speaker 3
+And will you click on, when you fill in that field, will you then also select add string item?
+00:17:54
+Speaker 3
+And will you add an asterisk, will you remove the text string and instead replace it with the word asterisk or the, yeah, thank you.
+00:18:07
+Speaker 3
+Wonderful.
+00:18:08
+Speaker 3
+And if we continue to scroll down, we should get a server response of 200.
+00:18:13
+Speaker 3
+And then this is the object itself.
+00:18:15
+Speaker 3
+So it looks like it's looking for this.
+00:18:17
+Speaker 3
+Yes.
+00:18:20
+Speaker 4
+So what's that?
+00:18:23
+Speaker 2
+Detector is dark.
+00:18:24
+Speaker 2
+This is detector.
+00:18:27
+Speaker 4
+Could you ping me that?
+00:18:28
+Speaker 4
+I'll delete it right now.
+00:18:30
+Speaker 2
+Delete it?
+00:18:31
+Speaker 2
+It's not there.
+00:18:32
+Speaker 4
+Oh, created.
+00:18:34
+Speaker 2
+This should be a missing piece, right?
+00:18:37
+Speaker 2
+This wasn't carry over.
+00:18:40
+Speaker 4
+Right, so if I create it right now, most likely it's going to be attached to a different ID, so it won't be really flexible.
+00:18:46
+Speaker 3
+Well, this, hold up.
+00:18:49
+Speaker 3
+This line that we're looking at under definition, this is the logic of the predicate that we're investigating, right?
+00:18:56
+Speaker 3
+So if you scroll down a little bit, you can see right here, if you pause and go just a tiny bit up,
+00:19:05
+Speaker 3
+A little bit more right there.
+00:19:06
+Speaker 3
+So where it says org, and then do you see where it references two other IDs, two of the predicate IDs?
+00:19:13
+Speaker 3
+One of these is the one that starts with EchoBravo9.
+00:19:17
+Speaker 3
+So it's that.
+00:19:19
+Speaker 3
+So this predicate ID, we can find the friendly name if we continue to scroll down.
+00:19:25
+Speaker 3
+has this reference to this ID right here.
+00:19:27
+Speaker 3
+So this is what needs to be removed from this predicate.
+00:19:31
+Speaker 3
+So this, if we keep going down, you should call it from our output, keep scrolling down, details.
+00:19:41
+Speaker 3
+So that's the rule that it belongs to.
+00:19:43
+Speaker 3
+So that rule is referencing something that doesn't exist.
+00:19:48
+Speaker 4
+Hmm, what's the name of the rule?
+00:19:51
+Speaker 4
+National file rule classification.
+00:19:55
+Speaker 4
+situation.
+00:19:57
+Speaker 7
+That was the one that I was working on for the password protected files.
+00:19:59
+Speaker 8
+That's what I was saying, how would it get into that situation?
+00:20:03
+Speaker 8
+How could you actually have it be pointing to something that doesn't exist?
+00:20:08
+Speaker 2
+Because they run a script.
+00:20:11
+Speaker 2
+So they run a script to migrate dev to pad objects and policies and all the rules and all that stuff.
+00:20:24
+Speaker 2
+Maybe this was, I don't know, no clue.
+00:20:28
+Speaker 8
+That's what I'm saying.
+00:20:29
+Speaker 7
+That was, yeah.
+00:20:31
+Speaker 8
+I'm not even saying actually, I know you're talking about you're running a script, but the fact is is that when it gets imported in, theoretically it should run a validation check on it and say, hey, look, there's some, this is missing data.
+00:20:42
+Speaker 3
+So typically, there's guardrails that we
+00:20:49
+Speaker 3
+have established from the UI standpoint, so if an administrator is just creating these, right?
+00:20:55
+Speaker 3
+But the API is meant for more in-depth stuff.
+00:21:01
+Speaker 3
+And so this is something that could seep through where we would, to answer your comment, we do validate that.
+00:21:08
+Speaker 3
+That's why you get that error when you try to save any rule because the server is trying to compile the list of rules and then it says, well, one of these rules can't compile, right?
+00:21:19
+Speaker 3
+But when we do things on the back end from the developer portal, it's a much more dangerous game because we have much more availability to do things in the background.
+00:21:29
+Speaker 7
+What's up?
+00:21:30
+Speaker 7
+Password file name exception.
+00:21:34
+Speaker 9
+Why is the tab value red?
+00:21:38
+Speaker 9
+Is there...
+00:21:40
+Speaker 3
+That's just the output from the Swagger UI.
+00:21:42
+Speaker 2
+That's distinction.
+00:21:44
+Speaker 3
+Yeah.
+00:21:45
+Speaker 2
+Look at JSON color naming, color change.
+00:21:54
+Speaker 2
+How do we fix this?
+00:21:55
+Speaker 3
+So the immediate fixes remove what's being referenced from the rule.
+00:22:08
+Speaker 2
+Is this an actual rule?
+00:22:11
+Speaker 7
+Yeah, I created it when trying to get the password as the files.
+00:22:19
+Speaker 1
+Is it a detection rule maybe, Fernando?
+00:22:22
+Speaker 1
+Or is it a prevention?
+00:22:24
+Speaker 7
+It's under policies.
+00:22:26
+Speaker 1
+Yeah, okay.
+00:22:27
+Speaker 1
+So go to the detection rules area, Fernando.
+00:22:29
+Speaker 1
+Yeah, under policies.
+00:22:30
+Speaker 2
+Okay.
+00:22:36
+Speaker 2
+ESPN migration, yeah.
+00:22:42
+Speaker 2
+There's the error.
+00:22:43
+Speaker 3
+Yes, correct, because it cannot find this predicate.
+00:22:46
+Speaker 3
+So let's just to give everybody the visual representation, we actually go back to the developer portal and try to search for the predicate ID that is missing.
+00:22:58
+Speaker 2
+This too.
+00:23:00
+Speaker 3
+The one that's highlighted, the Echo Bravo 9.
+00:23:05
+Speaker 2
+And what is the second one?
+00:23:07
+Speaker 3
+That second one is some other logic that is part of this rule.
+00:23:09
+Speaker 3
+We'll look at that together in a moment.
+00:23:11
+Speaker 3
+I just wanted to show the visual representation of the predicate that's supposedly missing to show that it's not part of the production environment.
+00:23:21
+Speaker 3
+So it does not exist at all in your production environment.
+00:23:24
+Speaker 3
+If we were to run the same exercise in your development tenant, you're probably gonna see the result for whatever you labeled this as.
+00:23:31
+Speaker 3
+So I just want to show that as the visual representation.
+00:23:33
+Speaker 3
+If you go back to your admin tab now and we review that rule together.
+00:23:39
+Speaker 3
+And so the claim here is that this rule was imported or its logic was imported, right?
+00:23:43
+Speaker 3
+So click on edit and let's edit the rule together.
+00:23:50
+Speaker 2
+I can't edit it.
+00:23:51
+Speaker 4
+Oh no, it's still at the bottom.
+00:23:54
+Speaker 4
+Where it says condition?
+00:23:55
+Speaker 4
+Right, yeah.
+00:23:58
+Speaker 4
+No, it's the next.
+00:24:06
+Speaker 9
+It's gone.
+00:24:07
+Speaker 9
+It's gone.
+00:24:11
+Speaker 3
+Does edit allow us to do anything?
+00:24:15
+Speaker 3
+Okay.
+00:24:17
+Speaker 3
+So technically, we need to rebuild the rule or remove the rule, one or the other to resolve your issue right now.
+00:24:26
+Speaker 8
+That's what I was just wondering is how did it get into the situation where just the details are just gone?
+00:24:34
+Speaker 3
+I can't speak to that.
+00:24:36
+Speaker 3
+I can only speak to how to help you identify and remediate this, but I don't know how to tell that story.
+00:24:46
+Speaker 2
+Yeah, that'd be hard to answer, Daniel, like for him at the moment.
+00:24:50
+Speaker 8
+Well, I know, I know, it's just one of those things where it's,
+00:24:53
+Speaker 8
+Could we actually be, is it potentially possible that we'll actually run into these type of scenarios when we're actually moving into production?
+00:25:01
+Speaker 2
+I don't, I don't think, are we gonna move the scripts?
+00:25:04
+Speaker 2
+Are we gonna use the script to move this?
+00:25:06
+Speaker 2
+I don't think so.
+00:25:07
+Speaker 2
+We don't wanna run into this same issue.
+00:25:11
+Speaker 2
+We're gonna have to do that, all that manually.
+00:25:14
+Speaker 4
+So there's no way-- There'll be a chance.
+00:25:17
+Speaker 8
+That's what I'm getting at.
+00:25:19
+Speaker 8
+You're going to have to literally actually manually move every single policy over from our environment to the other.
+00:25:25
+Speaker 2
+Policies, detectors, dictionaries, everything.
+00:25:28
+Speaker 2
+Smart IDs.
+00:25:31
+Speaker 9
+What about the agent?
+00:25:33
+Speaker 9
+Well, I guess that would be different.
+00:25:38
+Speaker 9
+Did you guys mention how the endpoints in PAT were wiped out?
+00:25:42
+Speaker 2
+No, they were there.
+00:25:46
+Speaker 4
+They were gone, Fernando.
+00:25:47
+Speaker 2
+They were gone?
+00:25:49
+Speaker 2
+Yeah, we had to actually restart the agent.
+00:25:53
+Speaker 2
+Yeah, I forgot about that.
+00:25:54
+Speaker 2
+Sorry about that, yeah.
+00:25:56
+Speaker 2
+I'm still getting that error.
+00:25:58
+Speaker 2
+Should I log out and log back in?
+00:26:00
+Speaker 3
+No, there should be.
+00:26:01
+Speaker 3
+So it was referenced in two rules.
+00:26:04
+Speaker 3
+So we need to identify that other rule.
+00:26:11
+Speaker 4
+What's the new error message again?
+00:26:12
+Speaker 4
+It probably is different.
+00:26:13
+Speaker 2
+Yeah, let me take a look at it.
+00:26:15
+Speaker 3
+Now it only references one on line 27.
+00:26:18
+Speaker 2
+Yeah.
+00:26:20
+Speaker 2
+So I'll grab this one.
+00:26:29
+Speaker 7
+This is for the past-- this is when I was trying to do password protected files-- or not, sorry, files that have passwords in them.
+00:26:38
+Speaker 7
+And there was file name exceptions.
+00:26:42
+Speaker 7
+and there was also a MIP label exception, and I made those as conditions.
+00:26:52
+Speaker 2
+So this object doesn't exist whatsoever.
+00:26:55
+Speaker 8
+No, it actually said that it was actually unauthorized, it was a different error message on that one.
+00:27:04
+Speaker 3
+Oh, it was a different one, 'cause it was about the API callback for the list of rules, so yeah, go ahead and refresh the page, let's attempt to see if
+00:27:15
+Speaker 3
+Not this page, but the administration page, and then attempt to modify a rule again.
+00:27:31
+Speaker 8
+I broke the point.
+00:27:33
+Speaker 3
+Woo-hoo.
+00:27:33
+Speaker 3
+This.
+00:27:35
+Speaker 4
+Wasn't you.
+00:27:36
+Speaker 4
+This was the script.
+00:27:38
+Speaker 4
+This wasn't you.
+00:27:40
+Speaker 3
+So it appears now.
+00:27:44
+Speaker 3
+Yep, but things are compiling correctly.
+00:27:46
+Speaker 3
+Nope, okay, there we go, perfect.
+00:27:56
+Speaker 3
+So that next one is the rule that we want to identify.
+00:28:03
+Speaker 2
+With the zero.
+00:28:05
+Speaker 4
+With the zero.
+00:28:11
+Speaker 4
+You got a 200?
+00:28:17
+Speaker 3
+No, I got a 400.
+00:28:19
+Speaker 4
+But you're getting unauthorized, I guess.
+00:28:27
+Speaker 3
+Will you refresh this page as well to ensure?
+00:28:42
+Speaker 3
+It should be, so long as he didn't modify the authorize tab and choose something else, it should be his logged in session.
+00:28:49
+Speaker 2
+This is the default, whatever is taken from the session.
+00:28:55
+Speaker 3
+So yeah, any testing that we're doing right now is based on whatever permissions are assigned to Fernando.
+00:29:00
+Speaker 3
+So that's get predicate, but we want to do it by ID, so it's going to be in the same section, but not this one.
+00:29:28
+Speaker 2
+Sorry guys, give me two seconds.
+00:29:31
+Speaker 2
+I gotta stand my parking.
+00:29:37
+Speaker 6
+Okay.
+00:29:39
+Speaker 4
+That was five.
+00:29:41
+Speaker 2
+200?
+00:29:42
+Speaker 2
+Okay.
+00:29:42
+Speaker 4
+Okay, that's better.
+00:29:45
+Speaker 6
+He's holding down.
+00:29:48
+Speaker 3
+So this is the logic of the rule, keep going and the details.
+00:29:52
+Speaker 2
+That's the rule.
+00:30:01
+Speaker 2
+Is there another detection?
+00:30:04
+Speaker 4
+Yeah, but I think you have to, I think you have to run the predicate stuff so you get the friendly name of it, if I'm mistaken.
+00:30:12
+Speaker 2
+I already got it.
+00:30:14
+Speaker 4
+Oh, you got it?
+00:30:14
+Speaker 4
+Okay, sorry.
+00:30:16
+Speaker 2
+So get those two, see, got the error right here, conditions are gone.
+00:30:23
+Speaker 2
+Do you have the name, Ryan's?
+00:30:26
+Speaker 2
+Right.
+00:30:29
+Speaker 7
+The conditions from the rule.
+00:30:31
+Speaker 2
+No, the rules that I'm deleting right now from the tenant.
+00:30:37
+Speaker 7
+I'm looking at the dev tenant.
+00:30:40
+Speaker 2
+Did you happen to pick them up?
+00:30:42
+Speaker 2
+I just want to make sure because they're going to have to be recreated and pad.
+00:30:46
+Speaker 7
+Yeah, I see them in dev, yes.
+00:30:48
+Speaker 2
+Okay, cool.
+00:30:50
+Speaker 2
+That's all I wanted to.
+00:30:54
+Speaker 4
+Yeah, there's nothing there.
+00:31:00
+Speaker 3
+Wonderful.
+00:31:02
+Speaker 3
+And now we see successfully published.
+00:31:04
+Speaker 2
+Yeah.
+00:31:05
+Speaker 4
+No errors.
+00:31:06
+Speaker 3
+And so we expect that.
+00:31:07
+Speaker 3
+And so this is that contrast, and I apologize for the inconvenience, everyone.
+00:31:13
+Speaker 2
+No, thank you for coming to this call, Andrew.
+00:31:16
+Speaker 2
+I really appreciate your help.
+00:31:19
+Speaker 2
+This definitely helped us get us out of the water.
+00:31:23
+Speaker 3
+Wonderful.
+00:31:31
+Speaker 2
+Maybe we should ask for Andrew to work with us.
+00:31:39
+Speaker 4
+How come we can actually get Andrew?
+00:31:43
+Speaker 2
+Thanks.
+00:31:44
+Speaker 1
+We keep opening more support tickets if you want to talk to Andrew.
+00:31:47
+Speaker 1
+Yeah.
+00:31:50
+Speaker 4
+Andrew, I have another one.
+00:31:52
+Speaker 4
+Maybe it's related to the same issue, but I noticed that things were not triggering on me, right, and actually a lot of the guys, right?
+00:31:59
+Speaker 4
+Fernando, do you mind opening the exploration?
+00:32:01
+Speaker 4
+Actually, click on...
+00:32:03
+Speaker 2
+Why don't you run a quick test, Howard, because this is...
+00:32:09
+Speaker 2
+So you can run a quick, I don't know if you have your pad environment open, run a quick test, see if your policy triggers, and then we can look at the exploration.
+00:32:22
+Speaker 3
+So you're at the mercy, every time you make a change server side, you're at the mercy of the client, the agent,
+00:32:29
+Speaker 3
+having to phone home to get the settings changed first.
+00:32:32
+Speaker 3
+So depending on the last time the heartbeat was sent from the agent to the server, depend on when that configuration makes its way to his device.
+00:32:41
+Speaker 3
+So we may need to wait up to 10 to 15 minutes.
+00:32:43
+Speaker 2
+Can we just restart the service?
+00:32:45
+Speaker 3
+If you have admin access, 100%.
+00:32:47
+Speaker 3
+Yes.
+00:32:48
+Speaker 3
+If you're a local administrator,
+00:32:50
+Speaker 3
+You're more than welcome to just stop the IT cloud service and then start the IT cloud service.
+00:32:55
+Speaker 2
+That's what we've been doing so far, yeah.
+00:32:57
+Speaker 3
+Oh, yes, sir, yes, sir, you're doing it right.
+00:33:00
+Speaker 4
+Yeah.
+00:33:01
+Speaker 2
+Howard, I'm in your exploration, so.
+00:33:04
+Speaker 4
+Give me a second, give me a second.
+00:33:05
+Speaker 4
+Actually, we stand right now just because we just see that.
+00:33:09
+Speaker 4
+So give me a second.
+00:33:10
+Speaker 4
+I'm gonna give it a minute and then I'm gonna try.
+00:33:15
+Speaker 7
+What is our default heartbeat interval?
+00:33:18
+Speaker 2
+10 minutes.
+00:33:19
+Speaker 7
+10 minutes, okay.
+00:33:20
+Speaker 7
+Can we learn that just for our testing or are we just going to leave it there?
+00:33:25
+Speaker 2
+I don't think you can change it.
+00:33:27
+Speaker 2
+That's a hard-coded.
+00:33:29
+Speaker 3
+That's a hard-coded thing.
+00:33:31
+Speaker 3
+That is by design.
+00:33:34
+Speaker 7
+Okay, so restart the service, got it.
+00:33:38
+Speaker 3
+Yes.
+00:33:38
+Speaker 4
+Yeah, it's called IT Cloud Service, if you haven't seen it yet.
+00:33:42
+Speaker 7
+Okay, very good.
+00:33:44
+Speaker 2
+Yeah, if you look at all the processes,
+00:33:47
+Speaker 2
+I can talk to you offline in regards to the processes, but there are, I think, four different processes, right?
+00:33:55
+Speaker 2
+If I'm not mistake.
+00:33:56
+Speaker 2
+And the IT controller is the one that controls.
+00:34:00
+Speaker 2
+Basically, that's your IT cloud.
+00:34:03
+Speaker 7
+Talk to the mothership.
+00:34:05
+Speaker 2
+Yeah.
+00:34:05
+Speaker 4
+Yeah, I got it.
+00:34:06
+Speaker 2
+That's the orchestrator of the services.
+00:34:12
+Speaker 4
+All right, give me a second, guys.
+00:34:14
+Speaker 4
+The website is loading right now, so.
+00:34:19
+Speaker 4
+Is my desktop running?
+00:34:21
+Speaker 2
+No, I turned it off.
+00:34:23
+Speaker 2
+Okay.
+00:34:24
+Speaker 2
+Maybe while we wait for that, I'll just pull up my explorations, Howard.
+00:34:31
+Speaker 2
+Yeah, go for it.
+00:34:33
+Speaker 2
+I raised a case in regards to, oh, I was at a Bloom filter set.
+00:34:42
+Speaker 2
+I was running IDM, EDM type of policies.
+00:34:46
+Speaker 2
+And I was getting an error message in regards to the Bloom filter.
+00:34:56
+Speaker 3
+There are a few different types of messaging that come for that.
+00:35:01
+Speaker 3
+Can we show an example?
+00:35:03
+Speaker 2
+Yeah, yeah, yeah.
+00:35:05
+Speaker 2
+Let me just run the exploration.
+00:35:12
+Speaker 6
+I'll just create a new one.
+00:35:32
+Speaker 10
+Guys, after this, if there is time, I also have a problem with one of my rules that I have created.
+00:35:46
+Speaker 2
+This is bad, sorry.
+00:35:47
+Speaker 6
+I have to switch to the F.
+00:36:07
+Speaker 4
+Yeah, I'm not getting, it's not getting blocked.
+00:36:10
+Speaker 4
+Yes, FYI.
+00:36:22
+Speaker 3
+Before you do any further testing, will you enable trace or verbose logging for your?
+00:36:28
+Speaker 2
+Test?
+00:36:29
+Speaker 2
+You're hitting, is this you, Howard, 340?
+00:36:32
+Speaker 2
+You're hitting, this is being allowed.
+00:36:35
+Speaker 4
+Click on that, scroll down.
+00:36:37
+Speaker 4
+What is the target right now?
+00:36:38
+Speaker 2
+And that's why-- Is that the file that you use?
+00:36:43
+Speaker 2
+There you go.
+00:36:44
+Speaker 2
+The files have bloom filter missing.
+00:36:48
+Speaker 4
+Yeah.
+00:36:49
+Speaker 4
+But this is the other thing, right?
+00:36:51
+Speaker 4
+You see?
+00:36:51
+Speaker 2
+That-- Because I migrated this policy.
+00:36:53
+Speaker 2
+This is my IDM policy that I migrated from dev to tech.
+00:36:58
+Speaker 2
+So I hadn't changed this.
+00:37:01
+Speaker 2
+Every time I enable, so this has a detector.
+00:37:06
+Speaker 2
+If I change the logic on the detector, this issue goes away.
+00:37:12
+Speaker 8
+But it just simply goes to that seems like a potential risk that because you actually implemented a rule that it got a content scanning failure which caused the actual file to be allowed when it should have been blocked.
+00:37:29
+Speaker 2
+I think we can change that behavior in the realm settings.
+00:37:32
+Speaker 2
+Right now we're failing open.
+00:37:34
+Speaker 8
+I know, but I'm just saying, but any type of extra content scanning failure right now, it seems very, it could go both ways.
+00:37:44
+Speaker 8
+If you have something that actually causes, have a failure, you're going to start blocking everything in the environment potentially.
+00:37:51
+Speaker 4
+Yeah, potentially.
+00:37:52
+Speaker 4
+You don't want that.
+00:37:53
+Speaker 2
+You don't want that.
+00:37:55
+Speaker 4
+Well, Fernando, scroll down a little bit for my, try to look for one from, no, no, not on the right hand side, on the left hand side, try to look for one from yesterday, last night.
+00:38:04
+Speaker 4
+They probably want to do the last 24 hours or maybe, yeah.
+00:38:11
+Speaker 4
+So one of the things that before this, right, what has been happening is that I'm hitting the tag, what is it?
+00:38:19
+Speaker 4
+Yeah, click into those tags that you see there.
+00:38:22
+Speaker 2
+That's from today.
+00:38:25
+Speaker 4
+Yeah, yeah, it was like possibly night one.
+00:38:27
+Speaker 4
+Oh, sorry, yeah, click on that.
+00:38:30
+Speaker 4
+scroll up, scroll up, scroll down, scroll down, scroll down.
+00:38:36
+Speaker 4
+Okay, so you see these policies that says GBL, DLPI enhanced monitoring?
+00:38:41
+Speaker 4
+Yes.
+00:38:42
+Speaker 4
+That's disabled, and it's triggered about me, and it's been disabled since, I don't know.
+00:38:48
+Speaker 4
+Yesterday.
+00:38:49
+Speaker 4
+Yesterday, yeah.
+00:38:54
+Speaker 4
+And I noticed in the past that when this policy triggers, it basically
+00:38:59
+Speaker 4
+Everything else is allowed for whatever reason, but if I turn it off, it's still triggered on me.
+00:39:08
+Speaker 2
+Just for the eyes of everybody, I'm just gonna go check.
+00:39:12
+Speaker 2
+What was it called?
+00:39:14
+Speaker 4
+It's the first one.
+00:39:15
+Speaker 2
+It's the very first one.
+00:39:17
+Speaker 2
+It's disabled.
+00:39:18
+Speaker 4
+Yeah, put your mouse on top of my name and you will see the time stamp.
+00:39:25
+Speaker 4
+30 p.m.
+00:39:26
+Speaker 4
+last night, right?
+00:39:27
+Speaker 4
+And you could see that that blog happened, or that tag happened today.
+00:39:32
+Speaker 2
+But this was before we fixed the predicate issue, right?
+00:39:36
+Speaker 4
+Yeah, but I'm sure that if you remove your IBM policy, and you run into that issue again.
+00:39:42
+Speaker 2
+Let me do that quickly.
+00:39:44
+Speaker 2
+I'll just have to change the detector logic.
+00:39:47
+Speaker 3
+Well, we can...
+00:39:48
+Speaker 3
+We can validate whether it happened before or after a change to a rule by checking two things.
+00:39:56
+Speaker 3
+Whenever you make a change to a rule, there you are versioned.
+00:39:59
+Speaker 3
+So if you were to select the rule that's disabled right now and scroll to the bottom of the T-shirt or the columns, you can see when changes are made, right?
+00:40:10
+Speaker 3
+So based on this information, the first thing that I typically like to look at is to understand what version of
+00:40:18
+Speaker 3
+the rule was applied when it was tagged.
+00:40:21
+Speaker 3
+So now if you look at your other tab where the activity JSON is, or excuse me, where the activity is that was tagged, when you look at the, yes, this highlighted activity, if you go to the top and you go to options, this is some granular details.
+00:40:41
+Speaker 3
+So you look under activity JSON.
+00:40:45
+Speaker 3
+And under the activity JSON, look for the keyword tag.
+00:40:54
+Speaker 3
+OK, so-- Version?
+00:40:59
+Speaker 3
+Yes, we're looking for the tag or the version of the rule that-- we're looking for the reference to the rule here in the activity JSON, processing versions.
+00:41:11
+Speaker 3
+I think it was the previous one, not this far, but the previous result.
+00:41:15
+Speaker 3
+Let me try again.
+00:41:19
+Speaker 3
+Not sysprocessing, no, keep going.
+00:41:23
+Speaker 3
+Endpoint version, no, keep going.
+00:41:28
+Speaker 3
+Component version, no, keep going.
+00:41:30
+Speaker 3
+Agent version, those are the four.
+00:41:36
+Speaker 3
+What field is it?
+00:41:37
+Speaker 3
+It's under...
+00:41:39
+Speaker 3
+You look under, you look for the field processing.
+00:41:45
+Speaker 3
+Wonderful, so there is this processing and processing actions.
+00:41:48
+Speaker 3
+Okay, patch, there we go.
+00:41:49
+Speaker 3
+So scroll down line number 765.
+00:41:56
+Speaker 3
+So this is us saying to tag it.
+00:41:58
+Speaker 3
+If we continue to scroll down, we should see the rule.
+00:42:04
+Speaker 3
+And so that's rule ID 776.
+00:42:12
+Speaker 3
+So line 776 is the ID for the rule, and the comma or the colon nine tells us that it was version nine at the time, and that's what it thinks.
+00:42:24
+Speaker 3
+It tagged based on that version of the rule at the time.
+00:42:30
+Speaker 7
+So it was still enabled at that time.
+00:42:33
+Speaker 2
+It was still enabled, this is in all, it was 11, right?
+00:42:36
+Speaker 7
+Yeah, he's on 11 now.
+00:42:38
+Speaker 4
+No, I don't think, it wasn't enabled because we can see version 11, right?
+00:42:43
+Speaker 4
+So what this tells me is that the agent is not, something is not sending updates to our machines, or my agent is not communicating to the console and putting the right information.
+00:42:55
+Speaker 4
+Sure.
+00:42:56
+Speaker 4
+But we already installed my agent two times yesterday.
+00:42:59
+Speaker 3
+Okay, there's more to be told to this story.
+00:43:02
+Speaker 3
+So whenever a detection rule is the thing that we are judging against,
+00:43:07
+Speaker 3
+A detection rule is server-side, so any changes that we make to that are instantaneous.
+00:43:13
+Speaker 3
+So the next thing that we need to evaluate here is from this JSON, you would evaluate the event objects and the information provided in it.
+00:43:25
+Speaker 3
+And in there is the time that this activity was reported, and we need to correlate that with the time changes that happened when the rule was modified and edited so we can then correlate and understand
+00:43:38
+Speaker 3
+when this was reported and when the server, the platform, decided to evaluate it with this version nine of the rule.
+00:43:46
+Speaker 4
+Yeah.
+00:43:47
+Speaker 4
+Fernando, do me a favor.
+00:43:48
+Speaker 4
+Go to the policy rules.
+00:43:51
+Speaker 4
+Let's see when the version nine was actually created.
+00:43:56
+Speaker 2
+May 28th.
+00:43:57
+Speaker 4
+May 28th, and then the next change was August.
+00:44:02
+Speaker 4
+That's because I keep disabling, right?
+00:44:06
+Speaker 4
+All right.
+00:44:08
+Speaker 4
+So it's been there for a while until I turn it off.
+00:44:11
+Speaker 3
+And what's the date and time of the activity that we're reviewing together with the tag?
+00:44:17
+Speaker 4
+That was yesterday.
+00:44:18
+Speaker 4
+Actually, not today.
+00:44:19
+Speaker 3
+Okay.
+00:44:29
+Speaker 3
+23 And if you were to evaluate and do the same activity again,
+00:44:42
+Speaker 3
+This would be not tagged in contrast.
+00:44:50
+Speaker 4
+If I do it again, I'm going to hit the other issue that we're running with the IDF.
+00:44:53
+Speaker 4
+And once Fernando disabled that, then I brought it to this one.
+00:44:58
+Speaker 4
+Or at least that has been the behavior.
+00:45:00
+Speaker 4
+I don't know if it's going to change since we made that face.
+00:45:03
+Speaker 3
+Typically, so tagging something is something that's independent of a
+00:45:08
+Speaker 3
+a prevention policy or prompt policy working, right?
+00:45:12
+Speaker 3
+The tagged part is always part of the detection rule policy piece.
+00:45:17
+Speaker 3
+And so I'm just wondering if the detection rule alerts for both activities, but only one was tagged and one was not, then I just want to try and align.
+00:45:30
+Speaker 3
+Are we modifying some?
+00:45:32
+Speaker 3
+Okay, I gotcha, gotcha.
+00:45:33
+Speaker 2
+I'm just getting rid of this.
+00:45:38
+Speaker 3
+When you When you update Detectors or anything in the data classification app There is a caveat to the heartbeats of the agent.
+00:45:52
+Speaker 3
+Okay, when you modify a detector or Anything within the data classification space the endpoint is unaware of that unless of course you manually intervene and
+00:46:07
+Speaker 3
+save your agent realm configuration without making changes, and then this recompiles in the backend and it pulls the changes from the DLP side of the functionality.
+00:46:18
+Speaker 3
+Otherwise, what happens is it can take up to, I think it's like a half hour for this update to be reflected in the agent realm, and then it's another 10 minutes for the heartbeat for it to then be reflected in the agent.
+00:46:32
+Speaker 3
+We have some documentation on this, I can share this with my peers who can share it with you or whatever is necessary, but just so you know, when you make a change here, it takes, if you don't go back to administration, select your realm, press edit, and then press save, the changes will not be picked up by the realm settings immediately.
+00:46:56
+Speaker 3
+Yes, correct, yes sir.
+00:46:57
+Speaker 3
+There's no feedback or anything like that to tell you, you just
+00:47:00
+Speaker 3
+Doing exactly what you did there is all that's necessary.
+00:47:03
+Speaker 3
+And like I said, I'll show some documentation.
+00:47:05
+Speaker 3
+It is published information, but that is a caveat of when we identify.
+00:47:10
+Speaker 2
+I appreciate that because we've been running, sometimes we make changes to the detector and we weren't aware of this and we see different behaviors.
+00:47:20
+Speaker 3
+Understood.
+00:47:21
+Speaker 3
+Yeah.
+00:47:21
+Speaker 3
+And I mean, in a perfect world, it's still almost a 40 minute change without knowing that, right?
+00:47:26
+Speaker 3
+But now the expectation should be that
+00:47:30
+Speaker 3
+We've pressed save, the settings are there, the agent checks in, he gets the new settings, it loads the new settings, and then you can begin your testing.
+00:47:39
+Speaker 2
+Are you guys taking notes?
+00:47:41
+Speaker 4
+Oh yeah.
+00:47:41
+Speaker 4
+Trust me, I'm creating a little kidney for this.
+00:47:44
+Speaker 2
+Yeah.
+00:47:46
+Speaker 2
+I appreciate that, Andrew.
+00:47:48
+Speaker 2
+Good to know.
+00:47:50
+Speaker 2
+Howard, did you want to go ahead and restart your agent and retest that quickly?
+00:47:59
+Speaker 4
+Sure.
+00:48:00
+Speaker 4
+Give me a second.
+00:48:00
+Speaker 2
+Yeah, so we can see.
+00:48:04
+Speaker 4
+Restart.
+00:48:04
+Speaker 7
+It would be useful if those times were in the console somewhere.
+00:48:12
+Speaker 7
+Countdown, this is applied to this agent or whatever.
+00:48:18
+Speaker 2
+These are features.
+00:48:19
+Speaker 2
+These are a little trick that supports basically notes because
+00:48:27
+Speaker 2
+It's a daily thing.
+00:48:29
+Speaker 3
+Your administrators are typically going to be more worried about policy logic than the nuance of when a change like that happens.
+00:48:36
+Speaker 3
+Like I said, I'll provide some information.
+00:48:39
+Speaker 3
+I do have a hard stop in about five minutes for myself, but I am curious to see this work and I'm happy that we were able to identify and resolve your compilation.
+00:48:53
+Speaker 9
+Andrew, while we're waiting for Howard to set up and we have you here and we're all happy with the stuff you've been adding, when it comes to alerts, is it a correct assumption if you have rules set up with actions which will have alert actions that those alerts should show up under Data Security Workbench under the alert section?
+00:49:20
+Speaker 3
+Yes.
+00:49:21
+Speaker 3
+That is the expected, if you design a detection rule and then you assign it an alert status, then it should show up here on this page.
+00:49:31
+Speaker 3
+So by saying that this logic requires the generate alert low, this is expected to be on your alerts page.
+00:49:39
+Speaker 3
+Now, I've noticed that the alerts page starts you at medium, I believe, by default in the UI, but I could be wrong, I haven't really looked at that in a few weeks, I won't lie.
+00:49:50
+Speaker 9
+Yeah, because where we're going with it is that when you go to alerts, we're not seeing any alerts except for one of our rules, which I ended up turning off.
+00:50:00
+Speaker 9
+But you're looking in PAT, right, Fernando?
+00:50:02
+Speaker 2
+I am in PAT.
+00:50:04
+Speaker 2
+That's where you see all this e-mail stuff right now.
+00:50:08
+Speaker 2
+But I can just get rid of it here.
+00:50:09
+Speaker 2
+I don't need this right now.
+00:50:12
+Speaker 9
+So all our DSP related alerts, I know, I think a lot of us
+00:50:18
+Speaker 9
+Those aren't coming through and it's kind of a mystery as to why that's the case.
+00:50:27
+Speaker 9
+So see, all of these GBL, DLPI enhanced monitoring, that's the one Howard was showing you that he turned off.
+00:50:36
+Speaker 9
+But he can scroll through that.
+00:50:38
+Speaker 9
+You might see one or two of the other rules in here, but nothing else.
+00:50:42
+Speaker 9
+And so we're a little bit mystified by that.
+00:50:53
+Speaker 3
+I can only speak again anecdotally to this, but I would assume
+00:51:02
+Speaker 3
+If you were to look at the rule, if you were to look at the activity JSON and we were to look at the version of the rule that's attached to the activity JSON and understand if it updated or if it hasn't been updated because of the compiling error that you guys have been experiencing for the last little bit, if this has influenced that, right?
+00:51:23
+Speaker 2
+Yeah, we're seeing this in depth too, right, Doc?
+00:51:25
+Speaker 2
+And that didn't have to compile.
+00:51:29
+Speaker 2
+issue.
+00:51:30
+Speaker 3
+Yeah but when you so here's here's here's something I will like challenge Harrison and she keep a few others on my side about sometimes is if you can't see it from the alerts page can you still prove to me that the activity was reported through a normal expert exploration and can you prove to me by highlighting that activity that it is associated with your detection alert so.
+00:51:57
+Speaker 9
+I'm not going to answer for those guys.
+00:51:59
+Speaker 9
+I'll just add one more context before they jumped in.
+00:52:01
+Speaker 9
+That's how mostly everybody here is qualifying their testing by doing explorations and not looking at alerts.
+00:52:08
+Speaker 3
+Correct.
+00:52:08
+Speaker 3
+Yes.
+00:52:09
+Speaker 3
+And the alerts page is absolutely where I know your analysts need to live.
+00:52:14
+Speaker 3
+I live in the exploration page for full validation reasons, right?
+00:52:18
+Speaker 3
+So that's my habit and behavior.
+00:52:20
+Speaker 3
+So my challenge is, is show me
+00:52:25
+Speaker 3
+Show me the activity that's expected to hit for the detection alert, and then let's validate the logic together that it does qualify for it.
+00:52:36
+Speaker 3
+Now, if it's listed in the activity, hey, here's the detection alert, but it's not on the alerts page, that helps me understand the context of is this a server-side issue, or is this an issue with metadata being sent from an endpoint to the server evaluated against something, right?
+00:52:54
+Speaker 9
+And since you're like a little bit on a time crunch and we need to hand over the hour before you need to go, is there something we could table for another session with you?
+00:53:06
+Speaker 3
+To be respectful, it needs to come in a ticket.
+00:53:09
+Speaker 3
+This was dumbfounded luck that Harris got time with me all the way up to you guys getting on the call with him.
+00:53:18
+Speaker 3
+But I typically need to show my work through a support ticket.
+00:53:24
+Speaker 9
+So we fill out the ticket.
+00:53:27
+Speaker 3
+Yes, yes.
+00:53:28
+Speaker 3
+And, you know, give the expected results and the actual results, you know what I mean?
+00:53:35
+Speaker 3
+And then we want JSONs for everything.
+00:53:40
+Speaker 3
+So anytime that, you know, for me to review this, you'd scroll up to the top, you'd go to actions drop down.
+00:53:47
+Speaker 3
+And then you do view activity JSON and you'd export the JSON.
+00:53:50
+Speaker 3
+And don't worry about labeling them.
+00:53:52
+Speaker 3
+We can identify them and stuff like that.
+00:53:53
+Speaker 3
+But this is what we want when you open a ticket.
+00:53:56
+Speaker 3
+There's some documentation and stuff, like I said.
+00:53:58
+Speaker 3
+And I can share that in the internal channels.
+00:54:01
+Speaker 3
+But for this, just off the top of my head, isn't applied due to a missing Bloom filter.
+00:54:11
+Speaker 3
+First thing to check is connectivity.
+00:54:13
+Speaker 3
+You know, you can check that by being locally on the device and trying to curl to the ingest URLs and the URLs from our firewall page to make sure there's nothing between you or the host machine and Proofpoint servers.
+00:54:26
+Speaker 3
+And then the other thing that I can think of off the top of my head is that--.
+00:54:30
+Speaker 2
+What's the URL that communicates?
+00:54:33
+Speaker 2
+Sure, so-- For the content scan.
+00:54:36
+Speaker 3
+For content scanning, for the IDM, EDM stuff, it's
+00:54:42
+Speaker 3
+In the Zoom chat, I've dropped the link to our firewall documentation.
+00:54:46
+Speaker 3
+And this will have a section in there for the DLP EDM Safelist URL rules and then the access for cloud DLP related components.
+00:54:59
+Speaker 3
+So being able to have access to those URLs are going to be paramount to making sure that that functionality can work.
+00:55:06
+Speaker 2
+So access for cloud related components, okay, this one right here.
+00:55:10
+Speaker 2
+I'll check that, thank you.
+00:55:12
+Speaker 2
+I appreciate that.
+00:55:13
+Speaker 3
+Of course, yeah.
+00:55:14
+Speaker 2
+That gives me some direction where to look.
+00:55:17
+Speaker 8
+And just to ask, 'cause I know, and this is just, hopefully it's gonna never happen, but what happens if the actual agents lose access to those URLs?
+00:55:26
+Speaker 3
+Great question.
+00:55:27
+Speaker 3
+So the way I understand it with endpoint and exact data matching, so the Bloom filter, is that we keep a cache of it on there and then
+00:55:38
+Speaker 3
+We ask for updates.
+00:55:39
+Speaker 3
+I believe we ask the Proofpoint service for updates like every half hour, so every three heartbeats.
+00:55:48
+Speaker 3
+And it checks in, but I don't quote me on that.
+00:55:51
+Speaker 3
+I'd have to find my notes in my, this is all anecdotal, right?
+00:55:55
+Speaker 3
+But we cache that information.
+00:55:58
+Speaker 3
+So when an agent is
+00:56:00
+Speaker 3
+In an offline state, it caches the snippet results, screenshots if you got that configured, the activity itself, and any offline or corrupted data that might be scooped up will also be in a particular folder that we can always review when you perform a log retrieval or a log dump.
+00:56:25
+Speaker 7
+Do you live in the US or Canada?
+00:56:28
+Speaker 3
+I'm in the US.
+00:56:30
+Speaker 7
+Where do you live we want to buy a beer that question is kind of creepy man right yeah.
+00:56:38
+Speaker 3
+But yeah no cheers now no seriously like thank you well yeah hopefully that helps I'm sorry to that I need to drop but hopefully that that was a system so cheers guys thank you.
+00:56:54
+Speaker 9
+Thank you I was good sorry
+00:56:58
+Speaker 9
+You can't get to do heroes too.
+00:57:01
+Speaker 4
+What's up?
+00:57:02
+Speaker 4
+Yeah, it's okay.
+00:57:02
+Speaker 9
+Yeah, but you got what you learned.
+00:57:05
+Speaker 4
+Yeah, I learned something.
+00:57:07
+Speaker 4
+I learned some things.
+00:57:08
+Speaker 4
+I still have the issue though.
+00:57:10
+Speaker 2
+Yeah, no, no, but it's still hitting.
+00:57:13
+Speaker 2
+It's still hitting this hour.
+00:57:15
+Speaker 4
+Yeah, I know.
+00:57:17
+Speaker 2
+So...
+00:57:19
+Speaker 4
+That would be round two, troubleshooting.
+00:57:21
+Speaker 2
+Yeah, I know, I had to.
+00:57:23
+Speaker 2
+That's a different, that's the other issue that we keep running into.
+00:57:28
+Speaker 7
+So for the one that was causing the issue, the one that I had for the password protected, I need to rebuild that in Pat, is that correct?
+00:57:38
+Speaker 2
+Correct.
+00:57:39
+Speaker 7
+Or not?
+00:57:39
+Speaker 7
+Okay.
+00:57:40
+Speaker 2
+Yeah, for both of those rules, those detection rules.
+00:57:44
+Speaker 2
+Okay.
+00:57:44
+Speaker 7
+Yep.
+00:57:45
+Speaker 2
+Because I deleted them, so they're fine.
+00:57:48
+Speaker 7
+That's fine.
+00:57:49
+Speaker 7
+It was done wrong anyway because on endpoint we need to have the list of file names.
+00:57:56
+Speaker 7
+And that particular policy has very specific file names and file types as exceptions, looking for passwords, files.
+00:58:13
+Speaker 7
+Anyway, it started on the DSPM side and I was just trying to see what was out there.
+00:58:19
+Speaker 7
+So anyway, probably done wrong though, I could probably delete that whole thing.
+00:58:26
+Speaker 7
+OK.
+00:58:26
+Speaker 10
+Because while we are on this call, can I show you my issue as well?
+00:58:33
+Speaker 1
+Yeah, absolutely.
+00:58:36
+Speaker 10
+Let me share my screen.
+00:58:45
+Speaker 10
+OK.
+00:58:46
+Speaker 10
+Can you see my screen?
+00:58:48
+Speaker 7
+Yeah.
+00:58:49
+Speaker 10
+So I have created this rule.
+00:58:54
+Speaker 10
+This is called the PD print from home.
+00:58:58
+Speaker 10
+And this is about the protocol in print.
+00:59:03
+Speaker 10
+And also, it is looking for this specific detector, the RTD customer PII data.
+00:59:11
+Speaker 10
+This is the one that you have created.
+00:59:16
+Speaker 10
+So when I print any documentation that contains the PII data, it doesn't generate any alert here.
+00:59:27
+Speaker 10
+I have reviewed everything.
+00:59:28
+Speaker 10
+It seems to be correctly configured from the detector side, from the data classes.
+00:59:38
+Speaker 10
+I'm not sure what is missing.
+00:59:41
+Speaker 1
+So you guys also have the print as a scan trigger in the ROM settings, I would assume?
+00:59:47
+Speaker 2
+Yes.
+00:59:48
+Speaker 2
+Yes, we do.
+00:59:50
+Speaker 1
+So can we see the actual print activity?
+00:59:54
+Speaker 2
+But I would say double check, but we do, because we can select it from the prevention side.
+01:00:04
+Speaker 10
+I think this is the print activity.
+01:00:11
+Speaker 1
+OK, give me one second.
+01:00:13
+Speaker 1
+This is-- OK, so this one right below.
+01:00:15
+Speaker 1
+I'm just checking in your realm settings just to make sure that-- you would still see print as an option.
+01:00:23
+Speaker 1
+to select within a prevention rule, but I just want to make sure that the content scanning is enabled for print, so let's see.
+01:00:32
+Speaker 2
+Yeah, I've checked that today.
+01:00:34
+Speaker 2
+I was going through those realm settings, so it should be there, but double check if you want, if you like.
+01:00:41
+Speaker 1
+Yeah, I see it.
+01:00:53
+Speaker 1
+14 values in front of there, okay.
+01:01:03
+Speaker 1
+Can you test, did you guys also test the doc within the console and it passed, Navid?
+01:01:11
+Speaker 10
+You mean testing the detector itself?
+01:01:14
+Speaker 1
+Yes.
+01:01:15
+Speaker 10
+Yes, I tested that, and it captures all of the sensitive information type inside it.
+01:01:33
+Speaker 1
+And which type of file was it?
+01:01:37
+Speaker 10
+So this specific one that I'm looking at contains driver's licenses.
+01:01:43
+Speaker 1
+OK, it's an Excel file.
+01:01:45
+Speaker 10
+Yeah, Excel file.
+01:01:49
+Speaker 1
+Yeah, Windows Agent.
+01:01:53
+Speaker 1
+Yeah, I don't see any limitations.
+01:01:54
+Speaker 1
+It says when an Excel document is printed, the whole document is scanned, not just the sheet printed.
+01:02:02
+Speaker 1
+Let's see.
+01:02:04
+Speaker 7
+How large is that file, Naveed?
+01:02:08
+Speaker 10
+Not very large.
+01:02:09
+Speaker 10
+It is 51 rows.
+01:02:12
+Speaker 7
+Oh, so it's not probably reaching the 30 megabyte limit?
+01:02:16
+Speaker 10
+No, no, it is relatively small.
+01:02:20
+Speaker 1
+How are you printing it exactly?
+01:02:23
+Speaker 10
+So I hit Control-P on it and choose TDPrintDirect.
+01:02:36
+Speaker 10
+Like this?
+01:02:37
+Speaker 7
+Which is mapped to a network printer, is that right?
+01:02:41
+Speaker 10
+Yeah, it was a printer that was in Scarborough.
+01:02:51
+Speaker 7
+So, locally attached printer, is there a difference there with respect to printing?
+01:02:58
+Speaker 1
+You have the option to specify between a local and network printer, but if you haven't made that distinction within the rule, it should just treat it as scan it on both sides.
+01:03:12
+Speaker 7
+All printers the same?
+01:03:17
+Speaker 7
+And just a question, because I ran into this in my printing test.
+01:03:20
+Speaker 7
+Does it detect when you're doing an export?
+01:03:26
+Speaker 1
+Does it detect it as a print, you mean?
+01:03:28
+Speaker 7
+Yes.
+01:03:32
+Speaker 1
+Saved to PDF is...
+01:03:36
+Speaker 1
+I don't think export specifically is treated...
+01:03:42
+Speaker 7
+Right.
+01:03:44
+Speaker 7
+I didn't think so.
+01:03:46
+Speaker 7
+current product doesn't do that either.
+01:03:47
+Speaker 7
+But because we have an MIP policy that requires all files to be labeled, and Microsoft Print to PDF does not support labeling of the document.
+01:04:02
+Speaker 7
+And so export's the only way to generate a PDF with a label attached to it.
+01:04:10
+Speaker 1
+OK.
+01:04:20
+Speaker 1
+What is the file name on this?
+01:04:23
+Speaker 10
+The file name is USDLAnalyst1.xls.
+01:04:28
+Speaker 1
+Yeah, because there is a limitation around the print prevention not supporting files with names containing specific characters.
+01:04:36
+Speaker 1
+I know that's a known issue, but it doesn't look like you have those.
+01:04:45
+Speaker 7
+What characters are not supported?
+01:04:46
+Speaker 2
+What characters are not supported?
+01:04:48
+Speaker 2
+What are the limitations on Harris?
+01:04:52
+Speaker 1
+I'll put them in the chat here.
+01:04:54
+Speaker 1
+I'll put the whole document in here.
+01:04:55
+Speaker 1
+But if you look in this document in the known issues-- well, actually, this should only be applicable if you're printing from Outlook.
+01:05:09
+Speaker 1
+Can you try the PDF printer?
+01:05:13
+Speaker 10
+Print to PDF.
+01:05:14
+Speaker 1
+Yeah.
+01:05:16
+Speaker 7
+It won't work because of our MIP policy.
+01:05:20
+Speaker 7
+Oh, you can try.
+01:05:21
+Speaker 7
+Please.
+01:05:22
+Speaker 7
+Yeah, please try.
+01:05:25
+Speaker 1
+Is this like an actual file?
+01:05:27
+Speaker 1
+I mean, can we remove that classification off of it and then try it?
+01:05:30
+Speaker 7
+No, we'd have to change our MIP policy because Microsoft does not support classification of this Printipedia, does not support classification.
+01:05:44
+Speaker 10
+Then if I hit Continue here, it actually generates the-- And.
+01:05:49
+Speaker 7
+It takes you to export.
+01:05:51
+Speaker 10
+Yeah.
+01:05:52
+Speaker 10
+Oh, export.
+01:05:52
+Speaker 10
+Create PDF.
+01:05:55
+Speaker 7
+Right.
+01:05:56
+Speaker 7
+And then you push that button.
+01:05:57
+Speaker 7
+And now you're doing an export function and not a print function.
+01:06:01
+Speaker 10
+This is not the print.
+01:06:03
+Speaker 10
+OK.
+01:06:10
+Speaker 7
+Which that should work and not trigger any monitoring or DLP.
+01:06:18
+Speaker 10
+OK.
+01:06:20
+Speaker 10
+So in that case, that's out of the equation.
+01:06:25
+Speaker 10
+So there was this another rule, this one that I deactivated for now.
+01:06:33
+Speaker 10
+This was created, I think, Howard, by you or Mohammed.
+01:06:39
+Speaker 10
+This was picking up the printing of the same file.
+01:06:46
+Speaker 1
+Can you try printing a file, like a non-MIP file?
+01:06:51
+Speaker 10
+Sure.
+01:06:53
+Speaker 1
+Like if you copy some of that data into--.
+01:06:55
+Speaker 10
+So this one is a scene.
+01:06:58
+Speaker 10
+It contains scene numbers.
+01:07:01
+Speaker 10
+And it is not labeled.
+01:07:04
+Speaker 10
+Is it good?
+01:07:06
+Speaker 10
+Control-P, TD direct print.
+01:07:13
+Speaker 4
+My apologies if I turned off so many policies, but we were running into that 150 limit, 100 limits last week, so I had to turn off some things to be able to test mine.
+01:07:24
+Speaker 2
+Howard, is that a 150 limit between both detection and prevention?
+01:07:32
+Speaker 2
+That's a total.
+01:07:34
+Speaker 4
+Yeah, that's my understanding.
+01:07:37
+Speaker 4
+Now it's 250 though.
+01:07:41
+Speaker 2
+Okay.
+01:07:44
+Speaker 1
+Let's see that one.
+01:07:59
+Speaker 1
+Okay, so that was the one that you, can you click on that most recent one and see if we, yeah, it didn't generate an alert, but do we see the indicators and matches in there?
+01:08:09
+Speaker 10
+So sin is the file name, indicators that match.
+01:08:16
+Speaker 1
+Yeah, so it should have hit another.
+01:08:19
+Speaker 10
+Two scene numbers.
+01:08:25
+Speaker 10
+Yeah, it's strange.
+01:08:26
+Speaker 10
+I don't get it what's wrong.
+01:08:28
+Speaker 10
+Like from the detector side of the things and from the data classification, I reviewed everything over and over.
+01:08:38
+Speaker 10
+I didn't see anything missing unless there's a bug here.
+01:08:43
+Speaker 1
+Do you want to try doing a printed PDF just to see on this non-labeled document?
+01:08:49
+Speaker 10
+Sure.
+01:08:52
+Speaker 4
+What would you do then, Avi?
+01:08:53
+Speaker 10
+Change the name.
+01:08:57
+Speaker 4
+Is everything tied up to data class and a whole set, just to confirm?
+01:09:02
+Speaker 10
+Yes, I can review that, but let's finish this printed PDF.
+01:09:07
+Speaker 1
+Can you change the name?
+01:09:10
+Speaker 10
+To-- OK.
+01:09:13
+Speaker 10
+Test August 12.
+01:09:26
+Speaker 10
+So, going...
+01:09:31
+Speaker 10
+Do a quick refresh.
+01:09:46
+Speaker 10
+Print to PDF, doesn't show anything print to PDF though.
+01:09:55
+Speaker 1
+Yeah, I see the other rule that you had.
+01:09:57
+Speaker 1
+So what was different about that rule?
+01:09:58
+Speaker 1
+'Cause I do see that that rule was blocking like the previous rule that you had for TD print from home ACN.
+01:10:06
+Speaker 10
+This one.
+01:10:08
+Speaker 1
+Yeah, what was it?
+01:10:10
+Speaker 10
+This one is deactivated for now, but this is supposed to block.
+01:10:16
+Speaker 1
+Can you click on this one?
+01:10:19
+Speaker 10
+Yeah.
+01:10:20
+Speaker 1
+This one...
+01:10:21
+Speaker 10
+And looks at the TD account numbers only.
+01:10:24
+Speaker 10
+It's ACN.
+01:10:27
+Speaker 1
+So this was not the rule that blocked it, though.
+01:10:30
+Speaker 1
+This is just the detection rule that you have.
+01:10:34
+Speaker 10
+The detection rule is this one.
+01:10:36
+Speaker 1
+No, but this area that you're in is the detection rule area.
+01:10:41
+Speaker 1
+So the rule, I do see that it got blocked, but it would have been something that you created in the prevention area, the one that actually, the block rule here.
+01:10:51
+Speaker 10
+Mm-hmm.
+01:10:55
+Speaker 1
+Does that make sense?
+01:10:56
+Speaker 1
+None of these rules you're looking at here on this page will actually-- You have to go to.
+01:10:59
+Speaker 9
+Endpoints prevention, endpoint rules for the blocking.
+01:11:04
+Speaker 9
+These are all-- in this section, it's all detection.
+01:11:09
+Speaker 1
+So yeah, prevention endpoint rules.
+01:11:11
+Speaker 1
+There was actually a separate rule that blocked it.
+01:11:13
+Speaker 1
+That was DP, EP, PRV, TD print from home PCI.
+01:11:20
+Speaker 1
+So if you just put print from home PCI.
+01:11:25
+Speaker 1
+So yeah, it was this first rule that actually did the block.
+01:11:29
+Speaker 10
+Yeah, this is not, again, this was created by Mohammed, not me.
+01:11:35
+Speaker 1
+But this is what actually, who was this that did it?
+01:11:39
+Speaker 1
+Okay, so this is someone else.
+01:11:41
+Speaker 1
+Yeah, I see someone who tested this today, and this blocked their print activity.
+01:11:49
+Speaker 1
+Okay.
+01:11:56
+Speaker 10
+If I want to go to the workbench and see the alerts.
+01:12:02
+Speaker 10
+So still nothing there, eh?
+01:12:03
+Speaker 1
+I just see that one from earlier today.
+01:12:21
+Speaker 4
+Yes, you're printing.
+01:12:22
+Speaker 4
+What is the name of the policy, Navi?
+01:12:25
+Speaker 4
+My apologies, I just want to check a couple of things again.
+01:12:28
+Speaker 10
+TD print from home PII.
+01:12:31
+Speaker 4
+Okay, all right, thanks.
+01:12:33
+Speaker 4
+No problem.
+01:12:35
+Speaker 10
+Yes, in death.
+01:12:45
+Speaker 10
+So yeah, this is from the morning.
+01:12:50
+Speaker 10
+This is the other policy that was created by Mohammed that was blocking that.
+01:12:58
+Speaker 10
+No new alerts.
+01:13:06
+Speaker 1
+It's odd, because we're seeing within the exploration that it's meeting all the criteria to actually trigger a rule, but it's, for some reason, not triggering any rule.
+01:13:16
+Speaker 1
+Because we see it's a print activity.
+01:13:18
+Speaker 1
+We see all of the SIN numbers in there.
+01:13:22
+Speaker 1
+But for some, not generating a number.
+01:13:27
+Speaker 4
+One more question.
+01:13:28
+Speaker 4
+What is the name of the machine?
+01:13:33
+Speaker 10
+So this is an unpad machine.
+01:13:35
+Speaker 10
+I installed the dev package on my pad machine.
+01:13:42
+Speaker 10
+And the name is PED6T2F002.
+01:13:49
+Speaker 4
+OK, thanks.
+01:13:50
+Speaker 10
+No problem.
+01:14:03
+Speaker 10
+And data classification.
+01:14:15
+Speaker 10
+So Howard, you wanted to see the data class here.
+01:14:18
+Speaker 10
+I will show you that as well.
+01:14:20
+Speaker 10
+So this is the data class that I created.
+01:14:24
+Speaker 10
+And here is the detector.
+01:14:28
+Speaker 4
+Yeah.
+01:14:29
+Speaker 4
+Yeah, that is it.
+01:14:30
+Speaker 4
+Yeah, I'm checking that stuff already.
+01:14:32
+Speaker 4
+That's why I wanted to get this.
+01:14:33
+Speaker 4
+So you're going to td dev.
+01:14:35
+Speaker 4
+I want to take a look at those sets links to td dev.
+01:14:40
+Speaker 4
+Yes, so you're going to
+01:14:45
+Speaker 4
+So the rule set accounts for that policy.
+01:14:48
+Speaker 4
+Prod that you did print from HomePI, right?
+01:14:52
+Speaker 10
+Prod, no.
+01:14:53
+Speaker 10
+Prod is not my...
+01:14:56
+Speaker 10
+Prod is the one that Mohammed has created.
+01:14:59
+Speaker 4
+Okay, so give me a second.
+01:15:18
+Speaker 4
+Sorry, tell me your policy one more time.
+01:15:20
+Speaker 10
+TD print from home.
+01:15:28
+Speaker 10
+TD print from home.
+01:15:29
+Speaker 4
+OK.
+01:15:30
+Speaker 10
+So this is the rule that I created, Howard.
+01:15:34
+Speaker 10
+DT-def dash TD print from home PII.
+01:15:40
+Speaker 4
+DT print from home PII.
+01:15:41
+Speaker 4
+So that's what the rule set under DPRS.
+01:15:49
+Speaker 4
+OK.
+01:15:50
+Speaker 4
+Is this applying to that realm?
+01:15:51
+Speaker 4
+Yes, it's applying to that realm.
+01:16:00
+Speaker 4
+Yeah.
+01:16:03
+Speaker 4
+Okay, let me take a look at the, and your stuff is linked to the data class.
+01:16:08
+Speaker 4
+Which data class is that detector part of?
+01:16:14
+Speaker 10
+I can show it to you.
+01:16:17
+Speaker 4
+Yes, please.
+01:16:18
+Speaker 10
+Data classification.
+01:16:20
+Speaker 10
+Yeah, so it is called...
+01:16:24
+Speaker 10
+This is a DP-DC-- Ready for home.
+01:16:28
+Speaker 4
+OK, I got a second.
+01:16:29
+Speaker 10
+That's also on the Realm.
+01:16:32
+Speaker 4
+It is on the Realm.
+01:16:33
+Speaker 11
+Yeah, I was troubleshooting with the read before this call.
+01:16:37
+Speaker 11
+But you can just confirm as well.
+01:16:44
+Speaker 4
+Just out of curiosity, how big is your file?
+01:16:47
+Speaker 10
+It's an Excel file with 52 lines and also--.
+01:16:53
+Speaker 4
+Right.
+01:16:54
+Speaker 4
+What would the physical size, like less than 30 KBs or?
+01:16:59
+Speaker 4
+Sorry, I had to ask.
+01:17:02
+Speaker 2
+That should be a large file.
+01:17:04
+Speaker 4
+Should be.
+01:17:06
+Speaker 2
+Yeah.
+01:17:07
+Speaker 4
+Okay, so that's not an issue.
+01:17:15
+Speaker 4
+If you turn the, okay, do me a favor because I did a lot of print testing in the past.
+01:17:20
+Speaker 4
+Can you grab this content and put it in a regular text file for a second?
+01:17:27
+Speaker 10
+This content, right?
+01:17:29
+Speaker 4
+This will delete file, whichever.
+01:17:31
+Speaker 4
+This should trigger, yeah.
+01:17:33
+Speaker 4
+Put in the text file, save it, and then let's try to print to PDF that file.
+01:17:39
+Speaker 11
+The file size was 13 KB, right?
+01:17:42
+Speaker 11
+Let me, from any check right now?
+01:17:44
+Speaker 11
+One, three.
+01:17:45
+Speaker 10
+Yes, 13 KB, one more time.
+01:17:49
+Speaker 10
+So this is, yeah, 13.4 KB.
+01:17:53
+Speaker 10
+13.4, Fernando.
+01:17:56
+Speaker 11
+Yeah.
+01:17:57
+Speaker 4
+So I'm not sure about that.
+01:18:02
+Speaker 4
+Remember that Fernando found this weird issue with this file size.
+01:18:05
+Speaker 2
+That's on bytes, our.
+01:18:08
+Speaker 2
+This is KVs.
+01:18:10
+Speaker 2
+This was anything under 30 bytes.
+01:18:15
+Speaker 4
+Okay.
+01:18:15
+Speaker 2
+But yeah.
+01:18:18
+Speaker 4
+Okay, so let's save this.
+01:18:20
+Speaker 4
+You'll save it with a regular name.
+01:18:29
+Speaker 4
+Yeah, I just call it like a Despring or something.
+01:18:34
+Speaker 4
+Despring has EPSPI, PCI over there.
+01:18:42
+Speaker 4
+My policy should be here.
+01:18:44
+Speaker 4
+One of those environments, you see it's trigger semantic, just click with the last option at the bottom.
+01:18:51
+Speaker 2
+Wow.
+01:18:51
+Speaker 4
+Yeah, yeah, perfect.
+01:18:53
+Speaker 4
+And now go into the file menu, file.
+01:19:00
+Speaker 10
+Oh, in the text.
+01:19:02
+Speaker 4
+In the text file, yeah.
+01:19:04
+Speaker 4
+File, print, print, go down, down, down.
+01:19:08
+Speaker 4
+Yeah.
+01:19:13
+Speaker 4
+And then do a print to PDF, and then you're going to output that to your desktop.
+01:19:23
+Speaker 4
+Yeah, yeah, save to your desktop.
+01:19:25
+Speaker 4
+and when he's trying to save we should be able to see something like that's what I did with my print from home because I was working for the C3 guys and my policy was working fine.
+01:19:47
+Speaker 10
+Did it be save yeah.
+01:19:49
+Speaker 4
+You save it yeah if you do if you were supposed to block this is not blocking.
+01:19:56
+Speaker 10
+No it was supposed to generate an alert.
+01:19:59
+Speaker 4
+Just an alert okay
+01:20:00
+Speaker 9
+yeah do you mean prompt?
+01:20:05
+Speaker 10
+No, just an alert.
+01:20:06
+Speaker 9
+It's not an alert, it's an actual rule.
+01:20:09
+Speaker 9
+Yeah, yeah, yeah, okay.
+01:20:11
+Speaker 9
+But then again, we have the whole thing where there's no alerts coming.
+01:20:13
+Speaker 2
+Yeah.
+01:20:14
+Speaker 9
+Not just for yours.
+01:20:17
+Speaker 9
+Oh?
+01:20:17
+Speaker 9
+For many other rules, which we have to open a case for.
+01:20:22
+Speaker 2
+So what's the behavior for the alerts thing?
+01:20:27
+Speaker 9
+It's supposed to.
+01:20:29
+Speaker 1
+Yeah.
+01:20:30
+Speaker 1
+Do you see this first activity?
+01:20:32
+Speaker 1
+This print activity, if you click on this, you can see that if you scroll down here in the, well actually this one doesn't have the indicators and matches.
+01:20:44
+Speaker 1
+Can you go to the activity from 413?
+01:20:48
+Speaker 10
+413 This one.
+01:20:53
+Speaker 1
+That one at the top, print 41350, click on this one, right above document opening, the print activity.
+01:21:01
+Speaker 1
+This one?
+01:21:02
+Speaker 1
+Yeah, scroll down.
+01:21:04
+Speaker 9
+That one.
+01:21:05
+Speaker 1
+Yeah, do you see how this detected the print?
+01:21:08
+Speaker 1
+It triggered the content scanning.
+01:21:10
+Speaker 1
+It picked up the SINs.
+01:21:12
+Speaker 1
+So this should have created an alert based on the rule that Navid had created, like the detection rule.
+01:21:24
+Speaker 9
+In your view here, Navid, do you have the rule exposed if you're
+01:21:30
+Speaker 9
+details window is not showing?
+01:21:34
+Speaker 9
+Like if you close a detail.
+01:21:38
+Speaker 11
+No, I think it should say NA, right?
+01:21:39
+Speaker 11
+Because there's no rule that it hit.
+01:21:48
+Speaker 1
+Yeah, this wouldn't show, this would only show a rule name, obviously, if it generated an alert.
+01:21:56
+Speaker 9
+You know what I mean?
+01:21:58
+Speaker 9
+If you add the column rule, then that would show NA, I guess.
+01:22:03
+Speaker 1
+Yeah, so if you go to those three, yeah, this column here, and then just add rule name.
+01:22:10
+Speaker 1
+If you just type in rule name here.
+01:22:14
+Speaker 1
+Yeah, under alert.
+01:22:16
+Speaker 1
+Yeah, see, it's only going to show for alerts though.
+01:22:19
+Speaker 1
+So yeah, it should show NA, but we can double check.
+01:22:28
+Speaker 9
+Scroll across.
+01:22:32
+Speaker 1
+Yeah.
+01:22:36
+Speaker 1
+We're expecting this to be that print rule is what it should say here.
+01:22:46
+Speaker 10
+So is it now the problem with the alerts generation or the policy itself is also not working properly?
+01:22:54
+Speaker 1
+Well, I think those go hand in hand, right?
+01:22:58
+Speaker 1
+My feeling is that it's probably the alert generation because all of the criteria is matching, right?
+01:23:04
+Speaker 1
+So this should be generating an alert.
+01:23:06
+Speaker 1
+I mean, we see all the evidence here.
+01:23:07
+Speaker 1
+So yeah, there might be some larger issue at play if you guys are also not seeing alerts for other rules like you mentioned, like based on the severity.
+01:23:18
+Speaker 2
+Is there any setting that we need to turn on, Aries?
+01:23:22
+Speaker 1
+No.
+01:23:23
+Speaker 2
+From the realm perspective or anything, you know?
+01:23:27
+Speaker 2
+Usually when we're missing something, there's something in the ground.
+01:23:30
+Speaker 1
+Yeah, no, this one is just having the print as a scan trigger.
+01:23:35
+Speaker 1
+What I would be curious to see is if we create, for example, if you delete the detector out of that rule, Navid, like the detection rule you have, if you remove the content scanning piece, and you just print any document, will that trigger the rule?
+01:23:54
+Speaker 1
+Because then that--
+01:23:57
+Speaker 1
+Yeah, if you go back to the admin page and go to that detection rule you created, just remove the SIN attribute from the rule and see if it triggers a rule based solely on the print protocol.
+01:24:27
+Speaker 1
+Yeah, so just delete the second field.
+01:24:30
+Speaker 1
+The three dots over there, you could just delete the whole row here.
+01:24:33
+Speaker 6
+Yeah.
+01:24:33
+Speaker 6
+Okay.
+01:24:35
+Speaker 1
+Let's see, hold on, let's see if this just saves for a sec.
+01:24:44
+Speaker 1
+Okay.
+01:24:45
+Speaker 1
+So now just try doing a print without, yeah, just do a normal print here, regardless.
+01:24:51
+Speaker 10
+This is the same one.
+01:24:53
+Speaker 1
+Yeah, it doesn't matter which document.
+01:24:55
+Speaker 10
+Yeah, okay.
+01:25:01
+Speaker 10
+Oh, it was print to PDF.
+01:25:03
+Speaker 10
+Does it matter?
+01:25:04
+Speaker 1
+No, it shouldn't matter.
+01:25:06
+Speaker 2
+You guys, I'm going to drop off.
+01:25:10
+Speaker 2
+Howard, if you may continue with the call.
+01:25:14
+Speaker 4
+Thank you, Fernando.
+01:25:15
+Speaker 4
+Just one more minute.
+01:25:17
+Speaker 2
+It's a one more minute?
+01:25:18
+Speaker 2
+I thought it was until five.
+01:25:23
+Speaker 2
+Harry, it's just still...
+01:25:27
+Speaker 12
+Go ahead, go ahead.
+01:25:28
+Speaker 2
+Thank you, see you guys.
+01:25:29
+Speaker 12
+Okay, just to let you know as well, we're having similar issues with the ITM rules.
+01:25:34
+Speaker 12
+So you can see the activity in the exploration, but for some reason it's not generating alerts as well.
+01:25:42
+Speaker 12
+But when we have the next call, I'll bring up those ITM use cases.
+01:25:48
+Speaker 1
+So it's the same issue as where you're creating an ITM rule, you see in the exploration that all of the criteria matches for it to generate an alert.
+01:25:55
+Speaker 12
+Yeah, and it's not, yeah, and we can actually see, yeah, you can see going into the folder, like for example, going to the ITM, the DLP, the agent folder, there's a rule that I created for that one.
+01:26:09
+Speaker 12
+You can see the activity of the person going into the folder, but it doesn't generate an alert, it's just.
+01:26:15
+Speaker 12
+I don't know, yeah.
+01:26:16
+Speaker 12
+So maybe it's all related, but I'll show you.
+01:26:20
+Speaker 10
+But here, even after I removed the SID, it still didn't create any alert.
+01:26:26
+Speaker 1
+Yeah.
+01:26:27
+Speaker 1
+So there might be an issue with the alerts getting generated, because this should just fire on any print activity.
+01:26:33
+Speaker 1
+I see the print activity that you-- I see it in the exploration, but yeah, it's not generating the alerts.
+01:26:45
+Speaker 10
+Do we need to open a ticket for that?
+01:26:47
+Speaker 1
+Yeah, yeah, let's get a ticket open on this because this is not expected.
+01:26:53
+Speaker 10
+Okay.
+01:26:56
+Speaker 10
+So how are the, like, what is the process for opening a ticket?
+01:26:59
+Speaker 10
+I haven't opened a ticket with the profile yet.
+01:27:04
+Speaker 4
+Yeah, I'll send you the link.
+01:27:06
+Speaker 4
+The only thing that you have to do is just go there, you're gonna see like my open ticket, there's an option that says Create ticket.
+01:27:12
+Speaker 4
+Once you create an uncreate ticket, you just have to select the right product.
+01:27:15
+Speaker 4
+So, for this, we will just select an ITN DLP endpoint, and then just add the details and click submit.
+01:27:26
+Speaker 4
+Okay, selecting the right product, that's the key.
+01:27:29
+Speaker 1
+Navid, also, I would enable logging.
+01:27:33
+Speaker 1
+And then recreate-- I mean, they're going to ask you for those JSONs anyway.
+01:27:37
+Speaker 1
+So if you can enable trace logging and then reproduce the issue.
+01:27:40
+Speaker 1
+And once you open the case, you can just right away sort of attach those JSONs.
+01:27:46
+Speaker 10
+Oh, where is that?
+01:27:47
+Speaker 10
+Sorry, can you show me?
+01:27:48
+Speaker 1
+Yeah, so if you go to the admin page, and yeah, on the left-hand side here, go to-- under endpoints, go to endpoint catalog.
+01:27:59
+Speaker 1
+Yeah, this is the catalog.
+01:28:02
+Speaker 1
+And then just search your hostname up here.
+01:28:07
+Speaker 6
+My hostname, PED60, PED60.
+01:28:20
+Speaker 1
+And yeah, just go ahead and click on it.
+01:28:28
+Speaker 1
+And yeah, scroll down here.
+01:28:32
+Speaker 1
+Can you click on logs up there?
+01:28:35
+Speaker 1
+A little bit.
+01:28:37
+Speaker 10
+This here, okay.
+01:28:39
+Speaker 1
+And then at log level here and then you could just do, you could just change the main and just put trace logging enabled and extended trace.
+01:28:52
+Speaker 1
+Yeah, this is the second one.
+01:28:54
+Speaker 10
+This one, okay.
+01:28:57
+Speaker 1
+Shakib, if they set it for the main log level, they shouldn't have to set it per channel, right?
+01:29:03
+Speaker 5
+No, they have to.
+01:29:05
+Speaker 1
+Oh, they have to set it.
+01:29:06
+Speaker 1
+OK.
+01:29:06
+Speaker 1
+So yeah, you just-- It's.
+01:29:07
+Speaker 5
+Always a good practice to set up all the components for logging.
+01:29:12
+Speaker 1
+OK.
+01:29:13
+Speaker 5
+Because it kind of relates sometimes to collect the dots across the board.
+01:29:19
+Speaker 5
+So just change all the default ones to extended trace.
+01:29:26
+Speaker 5
+And if you are going to put in a ticket today, then just for the safe side, you can keep it for three days just so that if they come back and you have to reproduce it, you can do it.
+01:29:40
+Speaker 10
+So how do I export it then?
+01:29:45
+Speaker 5
+Can you click on edit again on the top, on the right side here?
+01:29:49
+Speaker 5
+Yeah, click on that.
+01:29:51
+Speaker 5
+Okay, click on cancel.
+01:29:55
+Speaker 5
+Why is the retrieval time?
+01:29:58
+Speaker 5
+Okay, three days.
+01:29:58
+Speaker 5
+Okay, good.
+01:30:00
+Speaker 5
+So once right now your logging is enabled.
+01:30:06
+Speaker 5
+So there is a documentation which has a command, IT utility command, which you can use or you can scroll down.
+01:30:16
+Speaker 5
+You can see when the logs are ready, you will see log retrieval, right?
+01:30:24
+Speaker 5
+But this thing is not applicable to you because these logs will take three days to generate.
+01:30:31
+Speaker 5
+These are verbose logging for next three days, right?
+01:30:34
+Speaker 5
+So whenever you do the activity, what I would suggest you do is you do two activities.
+01:30:40
+Speaker 5
+One is from your network printer and one is from Microsoft.
+01:30:44
+Speaker 5
+And those two activities, once you do, then
+01:30:49
+Speaker 5
+I'll give you a command.
+01:30:50
+Speaker 5
+You can run that on your command prompt and just get the log done from there.
+01:30:54
+Speaker 5
+Okay?
+01:30:55
+Speaker 5
+Sure.
+01:30:56
+Speaker 5
+Do you have anti-tampering enabled by any chance or no?
+01:31:01
+Speaker 4
+Which one, sorry?
+01:31:03
+Speaker 5
+Okay, okay.
+01:31:05
+Speaker 5
+Let me give you the command to run then.
+01:31:09
+Speaker 5
+So...
+01:31:12
+Speaker 4
+So with this command check it, we don't have to actually go and say pull the log.
+01:31:16
+Speaker 4
+We just run that and just create a local file.
+01:31:19
+Speaker 4
+Is that what it is?
+01:31:20
+Speaker 5
+Yes.
+01:31:20
+Speaker 5
+So we'll dump a local log file for you.
+01:31:24
+Speaker 5
+But it would need instance ID, and I think you can hear from-- Yeah, I think.
+01:31:36
+Speaker 4
+That was the part that we didn't like because it seems to be different for everybody.
+01:31:41
+Speaker 5
+Yeah, this is to get locally from your endpoint.
+01:31:44
+Speaker 5
+But if you want to get it from the console, then you can wait for-- and you can get it when it's ready.
+01:31:51
+Speaker 5
+So this is an easier way to avoid a lot of noise in the logs.
+01:32:00
+Speaker 5
+You finish the test, you record the logs right away.
+01:32:03
+Speaker 5
+So it's just how you want to use
+01:32:09
+Speaker 5
+So only in this instance, I would suggest get the instance ID and run this command, get the log dump.
+01:32:18
+Speaker 10
+OK, yeah.
+01:32:19
+Speaker 10
+So there's IT-utility.exe.
+01:32:23
+Speaker 5
+Yeah, that's the directory.
+01:32:25
+Speaker 5
+And then IT-utility.exe is the application that will help you pull the logs.
+01:32:30
+Speaker 5
+So you run that command, yeah, as an administrator.
+01:32:35
+Speaker 10
+All right.
+01:32:37
+Speaker 5
+Okay.
+01:32:38
+Speaker 5
+And one more thing, I think this last thing that I would want to verify is that if you could go to your agent realm, I know we are seven minutes about the input.
+01:32:48
+Speaker 5
+This last thing I just want to check.
+01:32:51
+Speaker 5
+So on the left side, yeah, the reason why what I'm trying to look for is because I see some print activities that are generating alerts on your end.
+01:33:02
+Speaker 5
+I mean, not exactly alerts, but they are
+01:33:06
+Speaker 5
+being captured and prevention is actually working where you can see some activities being blocked.
+01:33:12
+Speaker 5
+So I'm kind of drawing a blank here as to why detection specifically is not detecting those detectors for your print activities.
+01:33:21
+Speaker 5
+But if you click on options here on the top right and go to view agent configuration,
+01:33:37
+Speaker 5
+Just give it a second.
+01:33:38
+Speaker 5
+OK.
+01:33:38
+Speaker 5
+Can you Ctrl+F and type kind.
+01:33:44
+Speaker 5
+K-I-N-D.
+01:33:46
+Speaker 5
+Yeah.
+01:33:47
+Speaker 5
+And just go next.
+01:33:53
+Speaker 5
+OK.
+01:33:54
+Speaker 5
+Next.
+01:33:57
+Speaker 5
+kind
+01:34:04
+Speaker 5
+Okay, we already have proxy spooler here set up.
+01:34:11
+Speaker 5
+So, usually if proxy spooler is not there, when we add that, it kind of fixes the issue, but in your case, you already have it.
+01:34:21
+Speaker 5
+Yeah, support will have to take a look at it as to why this is happening, but yeah.
+01:34:26
+Speaker 5
+So once you run the test, just grab those logs to provide to support.
+01:34:33
+Speaker 5
+Thank you.
+01:34:34
+Speaker 10
+Okay, thank you.
+01:34:39
+Speaker 1
+Mo, if you want to send us an e-mail, I know you had a few questions as well.
+01:34:44
+Speaker 1
+If you want to send me an e-mail, I can reply to you, but is it essentially the same issue?
+01:34:50
+Speaker 1
+Print related to your ITM rule.
+01:34:52
+Speaker 12
+No, no, no, no.
+01:34:53
+Speaker 12
+This is more to do with like when you go to the IT client utility folder, it doesn't generate the alert.
+01:35:05
+Speaker 12
+And not only for that rule, there are a couple like five different rules that are not generating alerts at all.
+01:35:11
+Speaker 12
+We can see the activity, but just not generating alerts, similar to what Navid is having with this DOP rule.
+01:35:17
+Speaker 1
+If I'm looking at the
+01:35:21
+Speaker 1
+Yeah, I'm looking at the rule application name explorer.
+01:35:24
+Speaker 1
+Yeah, this is the one that we modified.
+01:35:26
+Speaker 12
+Yep, still not working.
+01:35:28
+Speaker 5
+So just a quick question.
+01:35:30
+Speaker 5
+So for these alerts, do you have any notification policy assigned to it?
+01:35:36
+Speaker 12
+No.
+01:35:36
+Speaker 12
+The ITM alerts?
+01:35:37
+Speaker 12
+ITM alerts don't have any notification.
+01:35:40
+Speaker 5
+Okay, what about the print one?
+01:35:42
+Speaker 5
+Does that have a notification policy assigned to it?
+01:35:50
+Speaker 5
+No, the reason why I'm asking is, are you getting an e-mail but not...
+01:35:54
+Speaker 12
+No, we don't.
+01:35:55
+Speaker 12
+We don't have...
+01:35:56
+Speaker 1
+There's no notification policies on either of them.
+01:36:00
+Speaker 5
+Yeah, because what ends up happening is when the agent captures the information, it is ingesting it on the backend.
+01:36:07
+Speaker 5
+So the evaluation for detection happens in the backend, right?
+01:36:11
+Speaker 5
+So...
+01:36:12
+Speaker 5
+First, it is the detection engine and then the prevention engine.
+01:36:16
+Speaker 5
+So I mean, so first the prevention engine and then detection.
+01:36:20
+Speaker 5
+So if we are ingesting, then either the evaluation that's not happening in the back end.
+01:36:26
+Speaker 5
+And because if you open an activity or an event, you will see a policy ID is there.
+01:36:32
+Speaker 5
+So if that rule is added to that policy, or if it's part of that policy, then it should evaluate.
+01:36:38
+Speaker 5
+If it's not evaluating the policy, then it would evaluate the rule.
+01:36:42
+Speaker 5
+So you will have to get into deeper on that.
+01:36:45
+Speaker 5
+So I would suggest that we give support the information they need as soon as possible that they can take into it.
+01:36:56
+Speaker 1
+Okay.
+01:36:58
+Speaker 1
+Yeah, so.
+01:37:01
+Speaker 6
+Hariz, I also have a question, but I'm okay to send you an e-mail.
+01:37:05
+Speaker 6
+Just a quick one, do you guys have an ability to mask tokens when configuring the webhooks?
+01:37:14
+Speaker 1
+The only masking that we offer is just the snippet masking.
+01:37:21
+Speaker 6
+So the token has to be in the clear text when configuring.
+01:37:27
+Speaker 1
+Yes.
+01:37:29
+Speaker 6
+Okay.
+01:37:30
+Speaker 6
+Okay, thank you.
+01:37:31
+Speaker 6
+The other question, I will send you an e-mail.
+01:37:35
+Speaker 1
+I mean, if it's, I don't know what everyone else's schedule is, if you need to drop, but I mean, if you want to go ahead and just--.
+01:37:42
+Speaker 6
+Just when we configure notification like policies, when we integrate them with WAP hooks, right?
+01:37:50
+Speaker 6
+We have notifications from DLP, and we have notification from ITM.
+01:37:56
+Speaker 6
+Is there like a way to separate them?
+01:37:59
+Speaker 6
+Like when coming to Splunk?
+01:38:01
+Speaker 6
+I can quickly share my screen and show you.
+01:38:05
+Speaker 1
+Yeah, you're essentially saying that you have one webhook connection created and you're leveraging that for both the rules, right?
+01:38:12
+Speaker 6
+Well, I can create as many webhooks as I want, but because we have different tokens.
+01:38:18
+Speaker 6
+What I'm asking is when the data is coming to Splunk, it says the source is ITNL.
+01:38:27
+Speaker 1
+For all of the rules.
+01:38:28
+Speaker 6
+Yeah.
+01:38:32
+Speaker 5
+Yeah, I think it's kind of leveraging the product name there rather than the signal type.
+01:38:40
+Speaker 5
+So we might have to begin to find if we can use any event or payload from the template that would identify the signal type for you in the alert.
+01:38:53
+Speaker 5
+That can give you some information as to which policy has triggered this, right?
+01:39:01
+Speaker 5
+But yeah, we'll have to look into that.
+01:39:04
+Speaker 6
+Sure.
+01:39:04
+Speaker 6
+So if you see my screen, I don't know if you see this blank screen.
+01:39:08
+Speaker 6
+Yeah.
+01:39:09
+Speaker 6
+So you see the source is ATM.
+01:39:11
+Speaker 6
+Like we have the, like it's a group that because we have different environments coming to like path index, we differentiate by the tenant name.
+01:39:22
+Speaker 6
+So TDPG is like path and the other one will be for dev.
+01:39:28
+Speaker 5
+Quick question, so-- Here.
+01:39:31
+Speaker 5
+Do you have the entire JSON?
+01:39:35
+Speaker 6
+Which one?
+01:39:36
+Speaker 5
+Do you have the entire JSON or like the entire information that comes into your, like Splunk, into Splunk?
+01:39:48
+Speaker 6
+The information which comes--.
+01:39:49
+Speaker 5
+Yeah, the whole event information, like the whole event JSON because webhooks kind of send the whole event out, right?
+01:39:57
+Speaker 6
+Yeah, I think it's the entire-- Yeah.
+01:40:01
+Speaker 6
+I think it's the entire information.
+01:40:04
+Speaker 6
+Like if not this, this was just my text.
+01:40:06
+Speaker 5
+If you open this, like show as a raw text or something, right?
+01:40:14
+Speaker 1
+Oh, it says right there, shows raw text.
+01:40:15
+Speaker 5
+It's right there.
+01:40:21
+Speaker 1
+It should be like this button here, like show as raw text.
+01:40:26
+Speaker 6
+Right.
+01:40:28
+Speaker 5
+Yeah can you can you control F and do signal hey Google stop okay so you have both okay yeah but find signal it gives you both the signals here apparently that's how the JSON is formed can you control F and do trigger
+01:41:05
+Speaker 5
+Yeah.
+01:41:08
+Speaker 5
+Mouse click.
+01:41:09
+Speaker 5
+Okay, maybe we can use this one to differentiate somehow.
+01:41:15
+Speaker 1
+I think it would have to be through one of the custom, like the generic templated webhook because the Splunk integration, we can't edit that.
+01:41:25
+Speaker 1
+So it would have to be a custom connection.
+01:41:29
+Speaker 6
+You are saying basically, let me go back here, so I set up this one through the spawn template, so you are saying that it has to be done through the genic one?
+01:41:47
+Speaker 6
+Yeah.
+01:41:48
+Speaker 6
+Okay, let me test it and I'll get back to you, but thank you for now.

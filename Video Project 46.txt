@@ -1,0 +1,5299 @@
+1
+00:00:00,070 --> 00:00:02,495
+Is that the, is that the direction that
+
+2
+00:00:02,495 --> 00:00:04,921
+we're going? Like can you guys do files
+
+3
+00:00:04,921 --> 00:00:07,043
+and everything else or what's the current
+
+4
+00:00:07,043 --> 00:00:08,862
+scan? Yeah, it's everything, right? So
+
+5
+00:00:08,862 --> 00:00:10,681
+the files, the metadata, the snippets,
+
+6
+00:00:10,681 --> 00:00:13,482
+all that stuff. OK, perfect, perfect.
+
+7
+00:00:13,482 --> 00:00:16,030
+And that's why they suggested 4 logical
+
+8
+00:00:16,030 --> 00:00:18,214
+buckets, because then you can separate
+
+9
+00:00:18,214 --> 00:00:19,670
+each by access list.
+
+10
+00:00:21,320 --> 00:00:23,499
+Or we can do 1. Bucket and then
+
+11
+00:00:23,499 --> 00:00:25,247
+delineate. So there's a bunch of options.
+
+12
+00:00:25,247 --> 00:00:27,493
+So we want to talk it through with you
+
+13
+00:00:27,493 --> 00:00:29,491
+guys to find the best fit from an
+
+14
+00:00:29,491 --> 00:00:31,608
+architecture perspective. OK, OK,
+
+15
+00:00:31,608 --> 00:00:33,464
+perfect. That's good. That's what the
+
+16
+00:00:33,464 --> 00:00:35,937
+confirmation I was looking for. So let me
+
+17
+00:00:35,937 --> 00:00:38,101
+go over the documentation. I'll talk to
+
+18
+00:00:38,101 --> 00:00:40,575
+you at the next question. So that's why
+
+19
+00:00:40,575 --> 00:00:42,430
+we want to review those guys.
+
+20
+00:00:43,350 --> 00:00:45,413
+Thrash something consumable, Still a
+
+21
+00:00:45,413 --> 00:00:48,302
+draft, It's pretty close, but review it.
+
+22
+00:00:48,302 --> 00:00:51,190
+You probably need Chad to review it
+
+23
+00:00:51,190 --> 00:00:54,078
+a bit too, and then we can
+
+24
+00:00:54,078 --> 00:00:56,967
+get the right people on and go
+
+25
+00:00:56,967 --> 00:00:59,030
+through it and finalize it.
+
+26
+00:00:59,830 --> 00:01:02,753
+Perfect. And if we wanted to say it's I
+
+27
+00:01:02,753 --> 00:01:04,702
+want to talk about timelines, right,
+
+28
+00:01:04,702 --> 00:01:07,625
+Let's say we all agree on on the on
+
+29
+00:01:07,625 --> 00:01:09,573
+the proposal, how soon something like
+
+30
+00:01:09,573 --> 00:01:11,847
+this could be configured. I would be
+
+31
+00:01:11,847 --> 00:01:14,445
+taking about week, couple of weeks, I was
+
+32
+00:01:14,445 --> 00:01:17,043
+told a month or less. We're pretty quick.
+
+33
+00:01:17,043 --> 00:01:19,641
+I honestly think that the longest part of
+
+34
+00:01:19,641 --> 00:01:22,423
+the process will be to update. The
+
+35
+00:01:22,423 --> 00:01:25,249
+contract and get it get it signed off
+
+36
+00:01:25,249 --> 00:01:27,368
+then your procurement cycle, these guys
+
+37
+00:01:27,368 --> 00:01:30,193
+can get it done pretty quick we typically
+
+38
+00:01:30,193 --> 00:01:32,666
+flip up these buckets for our managed
+
+39
+00:01:32,666 --> 00:01:34,432
+services customers regularly there's a
+
+40
+00:01:34,432 --> 00:01:36,904
+little bit of time with you know
+
+41
+00:01:36,904 --> 00:01:38,670
+provisioning and and and internal.
+
+42
+00:01:39,150 --> 00:01:40,350
+Configurations and architectures, but
+
+43
+00:01:40,350 --> 00:01:42,750
+they said you know, month or less, right?
+
+44
+00:01:43,830 --> 00:01:46,410
+OK, so far enough, pretty good
+
+45
+00:01:46,410 --> 00:01:48,990
+and we can definitely make sure
+
+46
+00:01:48,990 --> 00:01:51,400
+that the project. Stays on track that we
+
+47
+00:01:51,400 --> 00:01:53,766
+can have it in place. For testing all
+
+48
+00:01:53,766 --> 00:01:55,734
+that stuff before we have to do any big
+
+49
+00:01:55,734 --> 00:01:58,701
+cutovers or anything. OK. Thank you.
+
+50
+00:01:58,701 --> 00:02:00,545
+Thank you, Greg. I'll have a chat with
+
+51
+00:02:00,545 --> 00:02:02,389
+that then, then we'll get back to you
+
+52
+00:02:02,389 --> 00:02:05,263
+later today. Yep. Hey, Howard, what's up?
+
+53
+00:02:05,263 --> 00:02:07,550
+I could be across all three tenants.
+
+54
+00:02:08,270 --> 00:02:10,930
+Yes, sure. Would this be the same
+
+55
+00:02:10,930 --> 00:02:13,618
+bucket?No, it should
+
+56
+00:02:13,618 --> 00:02:15,593
+be different, right? Right. Like we'll
+
+57
+00:02:15,593 --> 00:02:18,501
+have it for SO. We talked
+
+58
+00:02:18,501 --> 00:02:20,634
+about like a 200 terabyte overall
+
+59
+00:02:20,634 --> 00:02:23,123
+capacity. Now if we need to create
+
+60
+00:02:23,123 --> 00:02:26,050
+another bucket for. QA and another
+
+61
+00:02:26,050 --> 00:02:28,992
+one for Pat. We can just it's just goes
+
+62
+00:02:28,992 --> 00:02:31,280
+within that capacity. We just set up
+
+63
+00:02:31,280 --> 00:02:33,894
+individual for each so that they point to
+
+64
+00:02:33,894 --> 00:02:36,509
+each vote. I'm not the expert. I know
+
+65
+00:02:36,509 --> 00:02:38,470
+20,000 foot level we can get.
+
+66
+00:02:39,350 --> 00:02:42,010
+Our experts on the phone and talk
+
+67
+00:02:42,010 --> 00:02:44,670
+about what's best for you guys and
+
+68
+00:02:44,670 --> 00:02:47,330
+make sure the architecture meets all the
+
+69
+00:02:47,330 --> 00:02:49,230
+operational requirements not even from
+
+70
+00:02:49,230 --> 00:02:51,510
+prod but QA and PAT, right?
+
+71
+00:02:52,190 --> 00:02:54,955
+OK. And that's not a hard set limit,
+
+72
+00:02:54,955 --> 00:02:57,720
+right, If we go over that, but that
+
+73
+00:02:57,720 --> 00:03:00,484
+that size is so, yeah. So we said
+
+74
+00:03:00,484 --> 00:03:02,904
+it's 200 terabytes. If you go over
+
+75
+00:03:02,904 --> 00:03:05,323
+there'll be like a chargers, you know,
+
+76
+00:03:05,323 --> 00:03:08,088
+cost per TB. We think 200 is pretty
+
+77
+00:03:08,088 --> 00:03:10,507
+good. Our team looked at some recent
+
+78
+00:03:10,507 --> 00:03:13,272
+trends that we're seeing with the the the
+
+79
+00:03:13,272 --> 00:03:14,1000
+visual captures. Visual captures are
+
+80
+00:03:14,1000 --> 00:03:16,382
+really exploding because everyone's
+
+81
+00:03:16,382 --> 00:03:19,378
+getting these high res monitors. And even
+
+82
+00:03:19,378 --> 00:03:21,716
+if you capture those in grayscale, it's
+
+83
+00:03:21,716 --> 00:03:24,387
+quite a big file, so the data sometimes
+
+84
+00:03:24,387 --> 00:03:26,725
+can explode pretty quick. But yeah, we're
+
+85
+00:03:26,725 --> 00:03:29,396
+here to partner with you guys on that
+
+86
+00:03:29,396 --> 00:03:31,734
+one and get you something that helps
+
+87
+00:03:31,734 --> 00:03:34,234
+satisfy your immediate requirements. And
+
+88
+00:03:34,234 --> 00:03:36,499
+also gives you that foundation that we
+
+89
+00:03:36,499 --> 00:03:38,764
+can migrate to your own after, right?
+
+90
+00:03:38,764 --> 00:03:41,676
+Well, the way that we work out, if I'm
+
+91
+00:03:41,676 --> 00:03:44,265
+not mistaken, we have a list of users
+
+92
+00:03:44,265 --> 00:03:46,206
+that will be monitored from screen
+
+93
+00:03:46,206 --> 00:03:48,471
+captures. So yeah, it won't be thousands
+
+94
+00:03:48,471 --> 00:03:50,737
+on that program already. And it's going
+
+95
+00:03:50,737 --> 00:03:53,002
+to expand, right? So yeah, right. Yeah.
+
+96
+00:03:53,002 --> 00:03:55,914
+But we also have to factor in the DLP
+
+97
+00:03:55,914 --> 00:03:58,503
+stuff, right? The files of DLT are going
+
+98
+00:03:58,503 --> 00:04:01,147
+to hold. Yeah, that that's probably
+
+99
+00:04:01,147 --> 00:04:03,202
+what's going to take the most hit because
+
+100
+00:04:03,202 --> 00:04:04,743
+you're going to have people sending
+
+101
+00:04:04,743 --> 00:04:07,604
+files. At least up to 30
+
+102
+00:04:07,604 --> 00:04:10,252
+megabytes said we could go to the store.
+
+103
+00:04:10,252 --> 00:04:12,899
+So. All right, this is good. Thank you,
+
+104
+00:04:12,899 --> 00:04:15,546
+Greg. We'll take the rest back and we'll
+
+105
+00:04:15,546 --> 00:04:18,524
+pick up. We'll get back with you guys and
+
+106
+00:04:18,524 --> 00:04:20,510
+ensure success. Sure. Yeah. Thank you.
+
+107
+00:04:22,870 --> 00:04:25,334
+All right, perfect, because
+
+108
+00:04:25,334 --> 00:04:28,120
+perspective. Harris,
+
+109
+00:04:28,120 --> 00:04:31,040
+I think to. We are
+
+110
+00:04:31,040 --> 00:04:33,109
+actually in the process actually I
+
+111
+00:04:33,109 --> 00:04:35,522
+believe we created some of the tickets
+
+112
+00:04:35,522 --> 00:04:37,936
+that you guys require for the outstanding
+
+113
+00:04:37,936 --> 00:04:40,005
+issues that we're having with the
+
+114
+00:04:40,005 --> 00:04:42,419
+platform. Right at this point. I believe
+
+115
+00:04:42,419 --> 00:04:45,178
+there are two or three that are pending
+
+116
+00:04:45,178 --> 00:04:47,591
+our feedback. We'll try to get those
+
+117
+00:04:47,591 --> 00:04:50,350
+updated if it's not before lunch by 1:00
+
+118
+00:04:50,350 --> 00:04:53,109
+today, sorry, no 2:00 today. So you guys
+
+119
+00:04:53,109 --> 00:04:55,867
+can actually move forward. But I I think
+
+120
+00:04:55,867 --> 00:04:58,626
+the biggest one that that is a very
+
+121
+00:04:58,626 --> 00:05:01,356
+critical for us is actually. EDM and
+
+122
+00:05:01,356 --> 00:05:04,098
+IDM situation because we have a lot of
+
+123
+00:05:04,098 --> 00:05:06,841
+policies that rely on that, right? And if
+
+124
+00:05:06,841 --> 00:05:09,241
+we start using it, everything breaks for
+
+125
+00:05:09,241 --> 00:05:11,984
+whatever reason. So that if you have to
+
+126
+00:05:11,984 --> 00:05:14,041
+prioritize, that probably will be the
+
+127
+00:05:14,041 --> 00:05:16,784
+first ticket that we would like to get
+
+128
+00:05:16,784 --> 00:05:19,527
+out of the way, right? Unless I'm missing
+
+129
+00:05:19,527 --> 00:05:21,584
+anything else. Fernando, guys, no, that's
+
+130
+00:05:21,584 --> 00:05:24,327
+that right now that's on me. I have
+
+131
+00:05:24,327 --> 00:05:27,100
+to. So I will have
+
+132
+00:05:27,100 --> 00:05:30,070
+to break a pad. The
+
+133
+00:05:30,070 --> 00:05:33,067
+PAT environment. And, and this is this
+
+134
+00:05:33,067 --> 00:05:35,471
+is a great part about having different
+
+135
+00:05:35,471 --> 00:05:37,188
+environments because the guys can
+
+136
+00:05:37,188 --> 00:05:39,592
+actually continue working on on on the
+
+137
+00:05:39,592 --> 00:05:42,339
+migration, on the tenant. And I can just
+
+138
+00:05:42,339 --> 00:05:45,087
+break pad for now so I can gather
+
+139
+00:05:45,087 --> 00:05:47,900
+the. Reproducing
+
+140
+00:05:47,900 --> 00:05:50,660
+and cutting the logs from the
+
+141
+00:05:50,660 --> 00:05:53,406
+endpoint. Yeah, I see it
+
+142
+00:05:53,406 --> 00:05:55,110
+on that case. They're just requesting.
+
+143
+00:05:56,880 --> 00:05:59,397
+View testing, but I know based on my
+
+144
+00:05:59,397 --> 00:06:01,284
+conversation with Andrew, I think I'm
+
+145
+00:06:01,284 --> 00:06:03,801
+just going to get the endpoint locks as
+
+146
+00:06:03,801 --> 00:06:06,318
+well, not just what they're asking me and
+
+147
+00:06:06,318 --> 00:06:08,520
+the in the in the case so.
+
+148
+00:06:09,950 --> 00:06:12,166
+Yeah, I'm gonna, I'm gonna do that today
+
+149
+00:06:12,166 --> 00:06:14,659
+after this call. OK. And and I know we
+
+150
+00:06:14,659 --> 00:06:17,152
+found it helpful last time to have a like
+
+151
+00:06:17,152 --> 00:06:19,369
+an Andrew, like a support engineer on the
+
+152
+00:06:19,369 --> 00:06:21,308
+call. You can always request in the
+
+153
+00:06:21,308 --> 00:06:23,524
+ticket. Like if it feels like, you know,
+
+154
+00:06:23,524 --> 00:06:25,740
+we're kind of going back and forth, you
+
+155
+00:06:25,740 --> 00:06:27,956
+can always put a request in there like,
+
+156
+00:06:27,956 --> 00:06:30,172
+hey, let's just, you know, can you send
+
+157
+00:06:30,172 --> 00:06:32,389
+your let's let's find a time to meet.
+
+158
+00:06:32,389 --> 00:06:34,605
+Yeah, I'm a Yeah, I'm aware. Thank you
+
+159
+00:06:34,605 --> 00:06:35,990
+for that, Harris. Yeah, definitely.
+
+160
+00:06:38,560 --> 00:06:41,033
+If I if I see the need for that, I'll
+
+161
+00:06:41,033 --> 00:06:43,986
+ask. For I'll ask them for a call,
+
+162
+00:06:43,986 --> 00:06:46,770
+OK. And especially if it's a, it's an
+
+163
+00:06:46,770 --> 00:06:49,537
+it's an urgent issue, right?Yep.
+
+164
+00:06:49,537 --> 00:06:51,963
+So the missing predicate error case, can
+
+165
+00:06:51,963 --> 00:06:54,390
+we can close that one out right?
+
+166
+00:06:57,170 --> 00:06:59,810
+I I would say so, yeah. I, I haven't seen
+
+167
+00:06:59,810 --> 00:07:02,390
+that again since since Wednesday. Yeah,
+
+168
+00:07:02,390 --> 00:07:04,914
+and I, I did take the feedback to our
+
+169
+00:07:04,914 --> 00:07:06,597
+colleague who actually wrote the script
+
+170
+00:07:06,597 --> 00:07:09,121
+and I let him know like what the impact
+
+171
+00:07:09,121 --> 00:07:11,365
+was. So just so he's aware that, you
+
+172
+00:07:11,365 --> 00:07:13,608
+know, this occurred and he can make any
+
+173
+00:07:13,608 --> 00:07:15,852
+fixes to that script. So I'll have this
+
+174
+00:07:15,852 --> 00:07:18,376
+closed out. I think we put a comment in
+
+175
+00:07:18,376 --> 00:07:20,619
+there, the town put a comment or someone
+
+176
+00:07:20,619 --> 00:07:23,143
+put a comment in here, but I'll add a
+
+177
+00:07:23,143 --> 00:07:25,387
+comment that we, we had Andrew join and
+
+178
+00:07:25,387 --> 00:07:27,350
+we were able to get it resolved.
+
+179
+00:07:31,170 --> 00:07:33,877
+OK. So the bad part about this Harris
+
+180
+00:07:33,877 --> 00:07:36,246
+is that unfortunately we're going to have
+
+181
+00:07:36,246 --> 00:07:38,615
+to move everything manually from Pat to
+
+182
+00:07:38,615 --> 00:07:40,307
+to production because fortunately we
+
+183
+00:07:40,307 --> 00:07:43,015
+cannot really rely on the script based on
+
+184
+00:07:43,015 --> 00:07:45,384
+these issues, right. We don't know what
+
+185
+00:07:45,384 --> 00:07:48,091
+else is going to break, right. So maybe
+
+186
+00:07:48,091 --> 00:07:50,460
+that's something that we're going to have
+
+187
+00:07:50,460 --> 00:07:52,490
+to factory from the timeline perspective
+
+188
+00:07:52,490 --> 00:07:54,859
+Dave or have could consider we're working
+
+189
+00:07:54,859 --> 00:07:56,890
+as fast as we can but.
+
+190
+00:07:57,920 --> 00:07:59,525
+We thought we could actually do
+
+191
+00:07:59,525 --> 00:08:00,862
+everything beyond that that automation.
+
+192
+00:08:00,862 --> 00:08:03,620
+So now that now we. Additional time to
+
+193
+00:08:03,620 --> 00:08:05,650
+make this happen manually. I don't know
+
+194
+00:08:05,650 --> 00:08:07,390
+what what what would be there.
+
+195
+00:08:08,390 --> 00:08:11,030
+How that will Will just saying to I was
+
+196
+00:08:11,030 --> 00:08:13,083
+an effort to move everything, but we'll
+
+197
+00:08:13,083 --> 00:08:15,137
+figure it out. Just something to consider
+
+198
+00:08:15,137 --> 00:08:17,483
+when when it comes to to the deadlines.
+
+199
+00:08:17,483 --> 00:08:19,243
+Yeah, yeah, yeah, absolutely. Like I
+
+200
+00:08:19,243 --> 00:08:21,590
+said, I'll I'll share it with him and,
+
+201
+00:08:21,590 --> 00:08:23,643
+you know, hopefully he can provide some
+
+202
+00:08:23,643 --> 00:08:25,990
+feedback on what went wrong. I know he
+
+203
+00:08:25,990 --> 00:08:28,337
+had made some changes to that script. So
+
+204
+00:08:28,337 --> 00:08:30,097
+initially to give you some background,
+
+205
+00:08:30,097 --> 00:08:32,443
+that script was kind of working. We used
+
+206
+00:08:32,443 --> 00:08:34,790
+that script all the time. There was a
+
+207
+00:08:34,790 --> 00:08:37,137
+change made on the platform side that the
+
+208
+00:08:37,137 --> 00:08:39,544
+script didn't account for. So he had made
+
+209
+00:08:39,544 --> 00:08:41,423
+some last minute changes to that script
+
+210
+00:08:41,423 --> 00:08:44,107
+and then we ran it. And yeah, he may have
+
+211
+00:08:44,107 --> 00:08:45,717
+missed something in there, but yeah,
+
+212
+00:08:45,717 --> 00:08:48,133
+I'll, I'll let him know. But for the time
+
+213
+00:08:48,133 --> 00:08:50,280
+being, I mean, if you need help moving
+
+214
+00:08:50,280 --> 00:08:52,696
+any of the rules over, I mean, I'm happy
+
+215
+00:08:52,696 --> 00:08:55,112
+to help you guys, but I don't know what
+
+216
+00:08:55,112 --> 00:08:57,259
+your process is if you guys are just
+
+217
+00:08:57,259 --> 00:08:58,870
+going to do in the background.
+
+218
+00:09:00,470 --> 00:09:03,301
+I'll take that. I might need your help
+
+219
+00:09:03,301 --> 00:09:05,778
+to replicate the e-mail once. I don't
+
+220
+00:09:05,778 --> 00:09:08,608
+think I want to take a risk with
+
+221
+00:09:08,608 --> 00:09:11,439
+the e-mail ones and moving stuff with the
+
+222
+00:09:11,439 --> 00:09:13,562
+script based on the experience with
+
+223
+00:09:13,562 --> 00:09:15,828
+endpoint, right?The emails are working as
+
+224
+00:09:15,828 --> 00:09:17,637
+expected, so you shouldn't be too
+
+225
+00:09:17,637 --> 00:09:20,444
+complicated but. Yes, I was going to
+
+226
+00:09:20,444 --> 00:09:22,044
+ask if there there's something that
+
+227
+00:09:22,044 --> 00:09:23,911
+that's something that you guys could have
+
+228
+00:09:23,911 --> 00:09:26,312
+done when it comes to the e-mail. I will
+
+229
+00:09:26,312 --> 00:09:28,446
+probably ask you if you want to once
+
+230
+00:09:28,446 --> 00:09:30,847
+we're done, if you want to give us a
+
+231
+00:09:30,847 --> 00:09:32,714
+hand. Right. But yeah, we'll let you
+
+232
+00:09:32,714 --> 00:09:34,582
+know. That's fine. If it's yeah, just
+
+233
+00:09:34,582 --> 00:09:37,249
+give me a heads up. I can block off time
+
+234
+00:09:37,249 --> 00:09:39,650
+in my own calendar. And that if you just
+
+235
+00:09:39,650 --> 00:09:41,784
+provide me like a summary or just a
+
+236
+00:09:41,784 --> 00:09:43,918
+screenshot of the rules that you want our
+
+237
+00:09:43,918 --> 00:09:46,052
+team to help move over Shaquille. And I
+
+238
+00:09:46,052 --> 00:09:48,453
+can like go back and and do some of
+
+239
+00:09:48,453 --> 00:09:50,145
+those. But let's just make sure we're
+
+240
+00:09:50,145 --> 00:09:51,586
+aligned on which ones we should be
+
+241
+00:09:51,586 --> 00:09:53,028
+responsible for and just so there's kind
+
+242
+00:09:53,028 --> 00:09:54,675
+of no overlap there. But yeah, just keep
+
+243
+00:09:54,675 --> 00:09:57,190
+us updated. We're happy to help. Yeah,
+
+244
+00:09:57,190 --> 00:09:59,710
+no, you guys have like a ton of rules,
+
+245
+00:09:59,710 --> 00:10:02,540
+so. One too many,
+
+246
+00:10:02,540 --> 00:10:02,880
+yes.
+
+247
+00:10:05,410 --> 00:10:08,090
+Well, we're going to probably have to do
+
+248
+00:10:08,090 --> 00:10:09,765
+some policy optimization after the
+
+249
+00:10:09,765 --> 00:10:10,770
+project is done.
+
+250
+00:10:12,880 --> 00:10:15,697
+Greg, do they have, was RCS a
+
+251
+00:10:15,697 --> 00:10:18,514
+part of this purchase? I'm just curious.
+
+252
+00:10:18,514 --> 00:10:21,331
+Yeah, yeah, they get a bucket of
+
+253
+00:10:21,331 --> 00:10:24,148
+RCS both on the e-mail messaging side
+
+254
+00:10:24,148 --> 00:10:26,966
+as well as data protection. OK. Yeah.
+
+255
+00:10:26,966 --> 00:10:29,380
+So essentially, Fernando, after your, you
+
+256
+00:10:29,380 --> 00:10:32,197
+know, we could say this implementation is
+
+257
+00:10:32,197 --> 00:10:35,107
+complete. You guys
+
+258
+00:10:35,107 --> 00:10:37,547
+will have access to. You know, pretty
+
+259
+00:10:37,547 --> 00:10:39,888
+much for any of the proof point tools
+
+260
+00:10:39,888 --> 00:10:41,936
+that you own, right, It's covered with
+
+261
+00:10:41,936 --> 00:10:44,568
+those hours. So you can pull like an SME
+
+262
+00:10:44,568 --> 00:10:46,909
+for any tool that you own for Proofpoint
+
+263
+00:10:46,909 --> 00:10:48,956
+and have like a reoccurring session with
+
+264
+00:10:48,956 --> 00:10:51,297
+them. Within that. We say it's great for
+
+265
+00:10:51,297 --> 00:10:53,344
+tuning new rules, new policies. Just have
+
+266
+00:10:53,344 --> 00:10:55,392
+an expert on with you guys, right?
+
+267
+00:10:55,392 --> 00:10:58,137
+There's so much. In flux with
+
+268
+00:10:58,137 --> 00:11:00,830
+data protection with this just constant.
+
+269
+00:11:01,590 --> 00:11:04,433
+Updates and change. Yeah, and Howard
+
+270
+00:11:04,433 --> 00:11:07,204
+to your, you know, to, to a point that
+
+271
+00:11:07,204 --> 00:11:09,974
+came out, came up a few times during our
+
+272
+00:11:09,974 --> 00:11:11,821
+engagement, just those back end toggle
+
+273
+00:11:11,821 --> 00:11:13,668
+switches, stuff like that. It's really
+
+274
+00:11:13,668 --> 00:11:15,823
+helpful to have those RCS hours since
+
+275
+00:11:15,823 --> 00:11:17,670
+we're always engaged with the platform.
+
+276
+00:11:17,670 --> 00:11:20,440
+We we, you know, we get these updates and
+
+277
+00:11:20,440 --> 00:11:23,211
+we know when toggle stuff on. So when it,
+
+278
+00:11:23,211 --> 00:11:25,365
+when it, when it comes to optimization,
+
+279
+00:11:25,365 --> 00:11:28,136
+we can, you know, once you guys are fully
+
+280
+00:11:28,136 --> 00:11:30,291
+deployed, we can absolutely help you with
+
+281
+00:11:30,291 --> 00:11:31,830
+any optimization you might need.
+
+282
+00:11:33,860 --> 00:11:35,740
+OK, perfect. Yep. Thank you.
+
+283
+00:11:36,470 --> 00:11:39,438
+So as far as the roll or
+
+284
+00:11:39,438 --> 00:11:42,255
+the the current. Status. I'm looking
+
+285
+00:11:42,255 --> 00:11:44,851
+at any of the other tickets related to. I
+
+286
+00:11:44,851 --> 00:11:46,870
+mean I see some open on the.
+
+287
+00:11:47,750 --> 00:11:49,968
+On the threat protection side that I
+
+288
+00:11:49,968 --> 00:11:51,870
+think the only one is the.
+
+289
+00:12:02,720 --> 00:12:08,920
+
+
+290
+00:12:09,070 --> 00:12:11,898
+It's more or less, yeah. Trigger the
+
+291
+00:12:11,898 --> 00:12:14,734
+bite. Bite size. That's
+
+292
+00:12:14,734 --> 00:12:17,707
+one you could, yes, I I had
+
+293
+00:12:17,707 --> 00:12:20,679
+asked if there was a a because
+
+294
+00:12:20,679 --> 00:12:23,651
+I've noticed that when I sent a
+
+295
+00:12:23,651 --> 00:12:25,350
+a text file with.
+
+296
+00:12:27,600 --> 00:12:30,449
+With with a what was it an SSN or
+
+297
+00:12:30,449 --> 00:12:33,298
+or a credit card number per se and it
+
+298
+00:12:33,298 --> 00:12:36,147
+was, it was just, it was less than 27
+
+299
+00:12:36,147 --> 00:12:38,996
+bytes. It just for the OCR. No, no, it
+
+300
+00:12:38,996 --> 00:12:41,212
+will not trigger. It will trigger the
+
+301
+00:12:41,212 --> 00:12:43,744
+detector. You can see the the event, but
+
+302
+00:12:43,744 --> 00:12:45,960
+it won't it wouldn't trigger the action.
+
+303
+00:12:46,470 --> 00:12:49,168
+On the prevention rule, which in this
+
+304
+00:12:49,168 --> 00:12:51,863
+case was a justification. As
+
+305
+00:12:51,863 --> 00:12:54,699
+soon as I added white spaces
+
+306
+00:12:54,699 --> 00:12:56,590
+into the into the.
+
+307
+00:12:58,030 --> 00:13:00,690
+Into the into the file just to
+
+308
+00:13:00,690 --> 00:13:02,970
+increase the file size the trigger.
+
+309
+00:13:02,970 --> 00:13:05,250
+However, Andrew from support stated that
+
+310
+00:13:05,250 --> 00:13:07,910
+it might have been a cache issue,
+
+311
+00:13:07,910 --> 00:13:10,570
+so I have to I have to
+
+312
+00:13:10,570 --> 00:13:12,470
+sort of gather additional data.
+
+313
+00:13:14,150 --> 00:13:16,176
+Yeah, like you mentioned, there's no
+
+314
+00:13:16,176 --> 00:13:17,865
+documented like minimum file size
+
+315
+00:13:17,865 --> 00:13:19,892
+threshold for content scanning. As long
+
+316
+00:13:19,892 --> 00:13:22,594
+as it's not zero, we will scan it.
+
+317
+00:13:22,594 --> 00:13:25,296
+So yeah, definitely open a case and just
+
+318
+00:13:25,296 --> 00:13:28,167
+let us know. Yeah, Yeah, I think
+
+319
+00:13:28,167 --> 00:13:30,520
+the only characters when it comes to OCR,
+
+320
+00:13:30,520 --> 00:13:32,579
+we skipped a really small files because
+
+321
+00:13:32,579 --> 00:13:34,933
+we consider it like your logo at the
+
+322
+00:13:34,933 --> 00:13:37,678
+bottom of an e-mail. Yeah. But
+
+323
+00:13:37,678 --> 00:13:39,262
+that's from the e-mail perspective, this
+
+324
+00:13:39,262 --> 00:13:41,110
+is. Yeah, yeah, this is important. Yeah,
+
+325
+00:13:41,110 --> 00:13:43,222
+yeah. But that's one of the only caveats
+
+326
+00:13:43,222 --> 00:13:45,070
+that we have in terms of size.
+
+327
+00:13:48,620 --> 00:13:51,073
+Excuse me real quick on that, Harris. Can
+
+328
+00:13:51,073 --> 00:13:53,800
+I?Assume that OCR
+
+329
+00:13:53,800 --> 00:13:56,762
+is. What do you call enabled if you
+
+330
+00:13:56,762 --> 00:13:58,784
+will, for lack of a better word, or a
+
+331
+00:13:58,784 --> 00:14:00,805
+reviewed because I have it as an item to
+
+332
+00:14:00,805 --> 00:14:03,710
+track. Well, the OCR on the e-mail
+
+333
+00:14:03,710 --> 00:14:05,950
+side is really just a toggle we switch
+
+334
+00:14:05,950 --> 00:14:08,190
+on, right? It's a button. Yeah. Yeah. So
+
+335
+00:14:08,190 --> 00:14:10,710
+you can. It just works and applies to all
+
+336
+00:14:10,710 --> 00:14:12,670
+the policies, right? Yeah. Yeah. I often
+
+337
+00:14:12,670 --> 00:14:14,910
+find sometimes why I even have to act
+
+338
+00:14:14,910 --> 00:14:16,870
+like it's like automatic, but at least
+
+339
+00:14:16,870 --> 00:14:18,550
+confirming it, you know, we're done.
+
+340
+00:14:22,990 --> 00:14:25,776
+Just one a couple of minor asides as
+
+341
+00:14:25,776 --> 00:14:27,866
+I heard the conversation team ticket
+
+342
+00:14:27,866 --> 00:14:30,653
+wise, I had a meeting with Dave earlier
+
+343
+00:14:30,653 --> 00:14:33,622
+we reviewed. Existing incidents and we
+
+344
+00:14:33,622 --> 00:14:36,486
+went to the sort of the categories of
+
+345
+00:14:36,486 --> 00:14:38,992
+how proof point tracks tickets and how
+
+346
+00:14:38,992 --> 00:14:41,548
+we. Account for everything in Salesforce.
+
+347
+00:14:41,548 --> 00:14:44,234
+So I think Dave Reese has a better
+
+348
+00:14:44,234 --> 00:14:46,248
+handle on what's actually open in
+
+349
+00:14:46,248 --> 00:14:48,598
+current. I'd say I don't know, maybe
+
+350
+00:14:48,598 --> 00:14:50,948
+three tickets possibly at this time and
+
+351
+00:14:50,948 --> 00:14:53,298
+you just confirmed 1 Harris's we can
+
+352
+00:14:53,298 --> 00:14:55,984
+close. So it might be two or three
+
+353
+00:14:55,984 --> 00:14:58,670
+at the most. So just FYI on that.
+
+354
+00:15:01,240 --> 00:15:03,977
+So unless something new comes in, of
+
+355
+00:15:03,977 --> 00:15:06,713
+course. Secondly, just I wanted to just
+
+356
+00:15:06,713 --> 00:15:08,668
+clarify something about RCS because
+
+357
+00:15:08,668 --> 00:15:10,623
+sometimes the the translation between
+
+358
+00:15:10,623 --> 00:15:13,360
+proof point and customers may get lost
+
+359
+00:15:13,360 --> 00:15:16,097
+a little bit. And throughout the work,
+
+360
+00:15:16,097 --> 00:15:18,833
+the work streams, just think of RCS
+
+361
+00:15:18,833 --> 00:15:20,397
+as dedicated hours, Recurring
+
+362
+00:15:20,397 --> 00:15:22,352
+consultative services are dedicated hours
+
+363
+00:15:22,352 --> 00:15:25,089
+to your team on any of our
+
+364
+00:15:25,089 --> 00:15:27,856
+platforms. The reason I call attention
+
+365
+00:15:27,856 --> 00:15:30,694
+to it here now is some of the hours
+
+366
+00:15:30,694 --> 00:15:33,554
+we would use. Would be an
+
+367
+00:15:33,554 --> 00:15:35,694
+example like API development meetings
+
+368
+00:15:35,694 --> 00:15:38,691
+with about the API we talked about
+
+369
+00:15:38,691 --> 00:15:41,688
+where we go sort of beyond straight
+
+370
+00:15:41,688 --> 00:15:43,828
+implementation or utilization that might
+
+371
+00:15:43,828 --> 00:15:46,825
+roll up under an RCS engagement or
+
+372
+00:15:46,825 --> 00:15:49,393
+RCS discussion, but we're bringing in
+
+373
+00:15:49,393 --> 00:15:52,390
+specialists for that. Does that makesense?
+
+374
+00:15:57,680 --> 00:16:00,510
+It does, yeah. And we and typically I
+
+375
+00:16:00,510 --> 00:16:03,340
+was going to say typically what we do
+
+376
+00:16:03,340 --> 00:16:06,169
+is as we get close to a goal
+
+377
+00:16:06,169 --> 00:16:07,938
+live or an implementation implementation
+
+378
+00:16:07,938 --> 00:16:10,768
+date, we would have a kickoff and explain
+
+379
+00:16:10,768 --> 00:16:13,244
+and go through the sort of the
+
+380
+00:16:13,244 --> 00:16:14,305
+differences between implementation
+
+381
+00:16:14,305 --> 00:16:16,781
+project and RCS service. So everyone's on
+
+382
+00:16:16,781 --> 00:16:19,611
+the same page and how you TD can
+
+383
+00:16:19,611 --> 00:16:22,087
+take advantage of a great service that
+
+384
+00:16:22,087 --> 00:16:24,917
+you're paying for. You have one for the
+
+385
+00:16:24,917 --> 00:16:27,656
+threat protection side alt a la. E-mail
+
+386
+00:16:27,656 --> 00:16:30,430
+things like that and then you have a
+
+387
+00:16:30,430 --> 00:16:32,856
+bucket for all the data protection side
+
+388
+00:16:32,856 --> 00:16:35,705
+as well. So we can have
+
+389
+00:16:35,705 --> 00:16:38,076
+a discussion about that, take it aside
+
+390
+00:16:38,076 --> 00:16:40,447
+offline, however you want to approach it,
+
+391
+00:16:40,447 --> 00:16:42,818
+but I just think it's important we
+
+392
+00:16:42,818 --> 00:16:44,173
+distinguish the difference between
+
+393
+00:16:44,173 --> 00:16:45,528
+project professional services, Harris
+
+394
+00:16:45,528 --> 00:16:47,221
+implementation, RCS hours and tracking.
+
+395
+00:16:47,221 --> 00:16:49,931
+So because it will come up at some
+
+396
+00:16:49,931 --> 00:16:50,270
+point.
+
+397
+00:16:53,890 --> 00:16:54,730
+Thank you.
+
+398
+00:17:03,480 --> 00:17:06,280
+OK, Did you guys have anything to
+
+399
+00:17:06,280 --> 00:17:09,080
+discuss today? I know before we jumped
+
+400
+00:17:09,080 --> 00:17:11,880
+last or on Wednesday, Moe had brought
+
+401
+00:17:11,880 --> 00:17:14,680
+up a few things. Moe, I don't
+
+402
+00:17:14,680 --> 00:17:17,480
+know if you want to take a
+
+403
+00:17:17,480 --> 00:17:20,280
+closer look at any of those if
+
+404
+00:17:20,280 --> 00:17:23,080
+if nobody else has anything, but yeah,
+
+405
+00:17:23,080 --> 00:17:25,880
+I guess we'll we'll open it up.
+
+406
+00:17:28,370 --> 00:17:31,282
+There you go. Alright, go ahead first. Go
+
+407
+00:17:31,282 --> 00:17:34,194
+ahead. No, no, no. I know. I'm not
+
+408
+00:17:34,194 --> 00:17:37,106
+really. I'm not really. Just just I need
+
+409
+00:17:37,106 --> 00:17:39,928
+to look into the portal. Yeah. I
+
+410
+00:17:39,928 --> 00:17:42,616
+believe now you had mentioned that
+
+411
+00:17:42,616 --> 00:17:45,304
+there was the opening for point
+
+412
+00:17:45,304 --> 00:17:48,254
+agent folder. MILT wasn't working so I
+
+413
+00:17:48,254 --> 00:17:50,470
+would like to take a look at that.
+
+414
+00:17:53,320 --> 00:17:55,840
+Yeah, I'd like to take a look at that,OK.
+
+415
+00:17:58,410 --> 00:17:59,210
+Just logging in.
+
+416
+00:18:13,320 --> 00:18:16,240
+
+
+417
+00:18:16,240 --> 00:18:36,280
+
+
+418
+00:18:36,310 --> 00:18:51,270
+
+
+419
+00:18:59,510 --> 00:19:01,398
+I can't really remark if you need for
+
+420
+00:19:01,398 --> 00:19:01,870
+more minutes.
+
+421
+00:19:04,790 --> 00:19:07,590
+OK, you're there.
+
+422
+00:19:22,840 --> 00:19:24,200
+So if we have a look at what?
+
+423
+00:19:39,030 --> 00:19:39,790
+On Facebook's.
+
+424
+00:19:44,440 --> 00:19:47,312
+Yeah, for this one. Looking
+
+425
+00:19:47,312 --> 00:19:48,560
+at the exam folder.
+
+426
+00:19:50,110 --> 00:19:53,000
+If we have a look at it, can we
+
+427
+00:19:53,000 --> 00:19:55,890
+look at the the activity like if you if
+
+428
+00:19:55,890 --> 00:19:58,459
+you Scroll down? Oh, sure. So we have
+
+429
+00:19:58,459 --> 00:20:00,707
+explorations, but like I said, it wasn't
+
+430
+00:20:00,707 --> 00:20:03,388
+alerted. So. It will actually, you
+
+431
+00:20:03,388 --> 00:20:05,835
+can actually see that this someone is
+
+432
+00:20:05,835 --> 00:20:08,282
+looking into the folder, but no alerts
+
+433
+00:20:08,282 --> 00:20:10,380
+are getting generated. So similar to
+
+434
+00:20:10,380 --> 00:20:12,827
+what? So the rule is working, it's
+
+435
+00:20:12,827 --> 00:20:14,925
+actually just not generating an alert,
+
+436
+00:20:14,925 --> 00:20:17,721
+which I think goes back to another issue
+
+437
+00:20:17,721 --> 00:20:20,168
+that we saw where we're seeing rules
+
+438
+00:20:20,168 --> 00:20:22,266
+actually fire, but they're not generating
+
+439
+00:20:22,266 --> 00:20:25,063
+any alerts. So this is the same issue
+
+440
+00:20:25,063 --> 00:20:27,510
+that Naveen is having with his policy.
+
+441
+00:20:28,280 --> 00:20:31,240
+So let's why don't we open up a case MO?
+
+442
+00:20:32,390 --> 00:20:33,590
+Because this is this.
+
+443
+00:20:35,470 --> 00:20:38,316
+And you've you, you, you've tagged the
+
+444
+00:20:38,316 --> 00:20:41,163
+policy to to set, set us an
+
+445
+00:20:41,163 --> 00:20:44,115
+alert, right? Yes, yes. So if
+
+446
+00:20:44,115 --> 00:20:46,372
+alerts are now being generated, is there
+
+447
+00:20:46,372 --> 00:20:49,274
+a toggle here is double that that we need
+
+448
+00:20:49,274 --> 00:20:52,176
+to enable for this to to to work or
+
+449
+00:20:52,176 --> 00:20:54,433
+no? This should be automatic. Can you
+
+450
+00:20:54,433 --> 00:20:56,690
+hover over this, this little red portion,
+
+451
+00:20:56,690 --> 00:20:58,947
+this little right here where the drawing
+
+452
+00:20:58,947 --> 00:21:01,762
+is?Like right here,
+
+453
+00:21:01,762 --> 00:21:04,567
+this this red bar. OK, yeah, just hover
+
+454
+00:21:04,567 --> 00:21:07,372
+over this. Do you see it? But it's
+
+455
+00:21:07,372 --> 00:21:09,826
+showing that it did generate an alert,
+
+456
+00:21:09,826 --> 00:21:12,631
+high alert. Can you go to the alerts
+
+457
+00:21:12,631 --> 00:21:15,086
+page and look just because like, yeah,
+
+458
+00:21:15,086 --> 00:21:17,190
+these are these are high alerts.
+
+459
+00:21:19,960 --> 00:21:22,640
+So do me a favor here, open the filter.
+
+460
+00:21:23,270 --> 00:21:24,150
+And.
+
+461
+00:21:26,450 --> 00:21:28,418
+Put. I'm not sure when you tested it, was
+
+462
+00:21:28,418 --> 00:21:31,281
+it more than three days ago?Yeah, it
+
+463
+00:21:31,281 --> 00:21:33,671
+was a while ago. Maybe open this up for
+
+464
+00:21:33,671 --> 00:21:35,530
+like 30 days instead of three because
+
+465
+00:21:35,530 --> 00:21:37,390
+it's not going to show anything here.
+
+466
+00:21:38,830 --> 00:21:40,503
+Because it's showing it is generating an
+
+467
+00:21:40,503 --> 00:21:42,654
+alert. You have to go 30 days had done
+
+468
+00:21:42,654 --> 00:21:44,805
+and then add a new filter and just put
+
+469
+00:21:44,805 --> 00:21:46,956
+rule name so we can filter for any alerts
+
+470
+00:21:46,956 --> 00:21:48,390
+that were generated by that rule.
+
+471
+00:21:54,410 --> 00:21:56,330
+You could just type in Rule name here.
+
+472
+00:22:01,540 --> 00:22:04,360
+The expanded the left hand side.
+
+473
+00:22:04,360 --> 00:22:07,180
+They show upserve values. Yes, you
+
+474
+00:22:07,180 --> 00:22:09,060
+got to expand it.
+
+475
+00:22:17,270 --> 00:22:20,028
+Don't hit enter, just type in folder
+
+476
+00:22:20,028 --> 00:22:22,786
+yeah, then it likes that hits like
+
+477
+00:22:22,786 --> 00:22:25,545
+a keyword or just enters a keyword
+
+478
+00:22:25,545 --> 00:22:28,303
+in okay, type in opening because this
+
+479
+00:22:28,303 --> 00:22:31,061
+is a start to it. So I
+
+480
+00:22:31,061 --> 00:22:33,819
+think the what is that rule name
+
+481
+00:22:33,819 --> 00:22:35,790
+start with, you know, or.
+
+482
+00:22:40,560 --> 00:22:43,316
+OK. So this is
+
+483
+00:22:43,316 --> 00:22:45,734
+it looks like it is generating alert. I
+
+484
+00:22:45,734 --> 00:22:48,152
+don't see. Did you personally test it? I
+
+485
+00:22:48,152 --> 00:22:50,872
+don't see an alert. I tested it on my
+
+486
+00:22:50,872 --> 00:22:53,290
+endpoint. I can I can log into my.
+
+487
+00:22:54,910 --> 00:22:56,947
+Maybe assistance with the, so you
+
+488
+00:22:56,947 --> 00:22:59,325
+mentioned recently that you had put a
+
+489
+00:22:59,325 --> 00:23:01,363
+different agent on your machine, right?
+
+490
+00:23:01,363 --> 00:23:04,079
+Can it be possible that that agent is
+
+491
+00:23:04,079 --> 00:23:06,796
+tied to another one of the tenants and
+
+492
+00:23:06,796 --> 00:23:08,834
+that's where the alert would potentially
+
+493
+00:23:08,834 --> 00:23:11,212
+show? No, because I have actually have
+
+494
+00:23:11,212 --> 00:23:14,200
+alerts coming into this tenant. I'm from
+
+495
+00:23:14,200 --> 00:23:16,853
+my on my test VDI. So it's just it's just
+
+496
+00:23:16,853 --> 00:23:18,710
+not alerting on this particular rule. So
+
+497
+00:23:18,710 --> 00:23:21,097
+why don't we try it right now? Do you
+
+498
+00:23:21,097 --> 00:23:23,750
+want to just try it just so we can bear?
+
+499
+00:23:25,670 --> 00:23:27,645
+My quick question, is your tenant
+
+500
+00:23:27,645 --> 00:23:29,950
+pointing to the US rail or Canada?
+
+501
+00:23:31,710 --> 00:23:34,248
+Well, thank you. Try switching the region
+
+502
+00:23:34,248 --> 00:23:37,150
+to Canada. Let's see if we see anything.
+
+503
+00:23:39,310 --> 00:23:40,190
+There's only.
+
+504
+00:23:44,070 --> 00:23:46,806
+No, I might my special expenses for
+
+505
+00:23:46,806 --> 00:23:49,542
+the US for sure. There's only one
+
+506
+00:23:49,542 --> 00:23:52,279
+one active room that we're using here.
+
+507
+00:23:52,279 --> 00:23:52,670
+Yeah.
+
+508
+00:23:56,520 --> 00:23:59,412
+Which by the way, Harris, we made the
+
+509
+00:23:59,412 --> 00:24:02,304
+decision to move pad to the CA so
+
+510
+00:24:02,304 --> 00:24:05,197
+we can utilize sort of the groups, the
+
+511
+00:24:05,197 --> 00:24:07,955
+groups so. And I
+
+512
+00:24:07,955 --> 00:24:10,670
+also get the e-mail telemetry.
+
+513
+00:24:12,750 --> 00:24:15,070
+So it's, I think, what this rule is.
+
+514
+00:24:15,790 --> 00:24:18,726
+But there are less for this rule is
+
+515
+00:24:18,726 --> 00:24:21,296
+pretty consistent. So I know Akrati went
+
+516
+00:24:21,296 --> 00:24:24,232
+into the folder, was it 2 days ago
+
+517
+00:24:24,232 --> 00:24:27,168
+to get some logs and it never triggered
+
+518
+00:24:27,168 --> 00:24:29,928
+in other words. So sometimes it's
+
+519
+00:24:29,928 --> 00:24:31,645
+provides an alert, sometimes it doesn't.
+
+520
+00:24:31,645 --> 00:24:33,934
+So that's what I think that's what the
+
+521
+00:24:33,934 --> 00:24:36,223
+major issue is. So I'm logging into my
+
+522
+00:24:36,223 --> 00:24:36,510
+VDI.
+
+523
+00:24:42,410 --> 00:24:44,990
+And I'm going to the full line you see
+
+524
+00:24:44,990 --> 00:24:45,850
+with no figure.
+
+525
+00:24:49,920 --> 00:24:51,903
+And that other tenant you're signed into
+
+526
+00:24:51,903 --> 00:24:53,320
+is TD Bank QA, right?
+
+527
+00:24:54,670 --> 00:24:56,630
+This tenant should be. Thank you. OK.
+
+528
+00:25:06,770 --> 00:25:09,002
+And this is not the only one where it's
+
+529
+00:25:09,002 --> 00:25:10,738
+about 5 different rules that we're not
+
+530
+00:25:10,738 --> 00:25:11,730
+getting alerts for so.
+
+531
+00:25:16,600 --> 00:25:18,270
+Yeah, there might. I think it would still
+
+532
+00:25:18,270 --> 00:25:20,357
+be good to have a case open on the alerts
+
+533
+00:25:20,357 --> 00:25:22,236
+because this was not, we saw this with a
+
+534
+00:25:22,236 --> 00:25:23,280
+few other rules as well.
+
+535
+00:25:25,080 --> 00:25:27,797
+Let's see. What
+
+536
+00:25:27,797 --> 00:25:30,602
+are your? Do you do you
+
+537
+00:25:30,602 --> 00:25:33,407
+just have like a normal permissions
+
+538
+00:25:33,407 --> 00:25:36,171
+on the console?Like
+
+539
+00:25:36,171 --> 00:25:38,586
+I have, I've been, I don't know, full
+
+540
+00:25:38,586 --> 00:25:39,190
+admin, OK.
+
+541
+00:25:46,760 --> 00:25:48,680
+Are we still having the issue with the
+
+542
+00:25:48,680 --> 00:25:50,600
+screenshots as well? We have a case open
+
+543
+00:25:50,600 --> 00:25:53,550
+with the support times too. Long boy.
+
+544
+00:25:54,910 --> 00:25:56,913
+You have a case open with support around
+
+545
+00:25:56,913 --> 00:25:58,665
+the screen screenshots. Yeah. So it's not
+
+546
+00:25:58,665 --> 00:26:00,418
+just not showing for all endpoints, only
+
+547
+00:26:00,418 --> 00:26:01,920
+for my endpoints. It's only showing
+
+548
+00:26:01,920 --> 00:26:03,673
+screenshots for your endpoint and not on
+
+549
+00:26:03,673 --> 00:26:05,425
+any of the other ones. Everybody else,
+
+550
+00:26:05,425 --> 00:26:07,428
+yeah. For example, if you look at this,
+
+551
+00:26:07,428 --> 00:26:08,430
+this is an ITM.
+
+552
+00:26:10,350 --> 00:26:12,517
+So the ITM rule and there's no
+
+553
+00:26:12,517 --> 00:26:14,684
+screenshot, but if anyone that has my
+
+554
+00:26:14,684 --> 00:26:17,471
+name, any luck that has my name, you get
+
+555
+00:26:17,471 --> 00:26:20,324
+screenshots of that one. But this
+
+556
+00:26:20,324 --> 00:26:22,780
+we have an open case, OK, You're looking
+
+557
+00:26:22,780 --> 00:26:25,236
+into the logs and all that. Yeah, that'd
+
+558
+00:26:25,236 --> 00:26:27,078
+be related to entitlements because we
+
+559
+00:26:27,078 --> 00:26:29,227
+only have one license. That's what I
+
+560
+00:26:29,227 --> 00:26:31,683
+asked what they said. It wasn't the 1st.
+
+561
+00:26:31,683 --> 00:26:33,832
+It's not. It's not because they license
+
+562
+00:26:33,832 --> 00:26:35,674
+entitlement is essentially just like a
+
+563
+00:26:35,674 --> 00:26:38,130
+soft limit. I mean, it's kind of just
+
+564
+00:26:38,130 --> 00:26:40,279
+like honor system, right? I mean, it's
+
+565
+00:26:40,279 --> 00:26:42,735
+not going to prevent you from using more
+
+566
+00:26:42,735 --> 00:26:44,270
+than what you're provisioned for.
+
+567
+00:26:45,870 --> 00:26:48,770
+But I see that this this case
+
+568
+00:26:48,770 --> 00:26:51,670
+was passed to R&D around the screenshots.
+
+569
+00:26:53,640 --> 00:26:55,240
+They confirmed that the effective
+
+570
+00:26:55,240 --> 00:26:56,520
+activities containing those screenshots
+
+571
+00:26:56,520 --> 00:26:56,840
+metadata.
+
+572
+00:27:00,590 --> 00:27:03,556
+This is me going to the folder if I got
+
+573
+00:27:03,556 --> 00:27:04,150
+some explorations.
+
+574
+00:27:11,110 --> 00:27:13,242
+OK, because you were supposed to come
+
+575
+00:27:13,242 --> 00:27:15,983
+back with Yeah, Tim, I'll put this one in
+
+576
+00:27:15,983 --> 00:27:18,725
+our chat. This is this is one that we
+
+577
+00:27:18,725 --> 00:27:21,487
+should. We need to, we
+
+578
+00:27:21,487 --> 00:27:24,136
+need to keep a close eye on if the
+
+579
+00:27:24,136 --> 00:27:25,902
+screenshots aren't coming in, it's with
+
+580
+00:27:25,902 --> 00:27:27,669
+engineering right now. But let's let's,
+
+581
+00:27:27,669 --> 00:27:30,612
+let's keep an eye on it. I think, I think
+
+582
+00:27:30,612 --> 00:27:33,494
+what's important there is. Like
+
+583
+00:27:33,494 --> 00:27:35,768
+time open? Like was that open? The I
+
+584
+00:27:35,768 --> 00:27:37,758
+don't see the date ticket number, but
+
+585
+00:27:37,758 --> 00:27:40,317
+like the 11th, the 13th, is it like more
+
+586
+00:27:40,317 --> 00:27:43,215
+than 5 days?The
+
+587
+00:27:43,215 --> 00:27:45,583
+case was opened quite some time ago. I
+
+588
+00:27:45,583 --> 00:27:48,246
+can tell you the exact date right now. It
+
+589
+00:27:48,246 --> 00:27:50,909
+was open on the 29th of August, 29th of
+
+590
+00:27:50,909 --> 00:27:53,276
+July, Yes. So that's an example of one.
+
+591
+00:27:53,276 --> 00:27:56,235
+We need a little more. I'm going to put a
+
+592
+00:27:56,235 --> 00:27:58,010
+regardless of it being with engineering,
+
+593
+00:27:58,010 --> 00:28:00,377
+I think it's important we I put in
+
+594
+00:28:00,377 --> 00:28:02,448
+escalation on it. Yeah, I mean we
+
+595
+00:28:02,448 --> 00:28:04,224
+actively corresponding or is it under
+
+596
+00:28:04,224 --> 00:28:07,020
+Triaz?No, it's it's the
+
+597
+00:28:07,020 --> 00:28:09,524
+last update is that it's sitting with
+
+598
+00:28:09,524 --> 00:28:11,670
+engineering right now. I think they're.
+
+599
+00:28:13,030 --> 00:28:15,696
+Yeah, let's see. OK, Yeah. So the team
+
+600
+00:28:15,696 --> 00:28:18,363
+that's an example of Raju, what he called
+
+601
+00:28:18,363 --> 00:28:20,696
+out earlier today is like this. There's
+
+602
+00:28:20,696 --> 00:28:22,696
+ones we can remediate, address, explain,
+
+603
+00:28:22,696 --> 00:28:24,030
+but anything that's open.
+
+604
+00:28:25,630 --> 00:28:27,687
+Longer without attraction or action we
+
+605
+00:28:27,687 --> 00:28:30,088
+have to address immediately. So just pick
+
+606
+00:28:30,088 --> 00:28:32,489
+me the ticket number, please. Yeah, I
+
+607
+00:28:32,489 --> 00:28:35,233
+just sent it to you. Thank you. So
+
+608
+00:28:35,233 --> 00:28:37,977
+it looks like it it generated the for
+
+609
+00:28:37,977 --> 00:28:40,721
+this one. So is this the same on
+
+610
+00:28:40,721 --> 00:28:43,652
+all the tenants?No, we only, we've
+
+611
+00:28:43,652 --> 00:28:45,951
+only been tested on, on on death so far.
+
+612
+00:28:45,951 --> 00:28:47,995
+We haven't tried in fact. Is it possible,
+
+613
+00:28:47,995 --> 00:28:49,783
+is it possible to just enable screenshots
+
+614
+00:28:49,783 --> 00:28:52,338
+for like one or two people in, in, in one
+
+615
+00:28:52,338 --> 00:28:54,637
+of the other tenants And yeah, we can try
+
+616
+00:28:54,637 --> 00:28:56,937
+it out. Yeah, that would be good to just
+
+617
+00:28:56,937 --> 00:28:58,470
+include in the case as well.
+
+618
+00:28:59,800 --> 00:29:02,129
+So yeah, so just for coming back to this,
+
+619
+00:29:02,129 --> 00:29:03,941
+it seems like it's triggering for this
+
+620
+00:29:03,941 --> 00:29:06,876
+one. I just
+
+621
+00:29:06,876 --> 00:29:09,460
+did that now and and like I said, you can
+
+622
+00:29:09,460 --> 00:29:11,268
+see the screenshots from my endpoint for
+
+623
+00:29:11,268 --> 00:29:14,142
+everybody else in the screenshot. Uh,
+
+624
+00:29:14,142 --> 00:29:16,702
+so let I'll do some
+
+625
+00:29:16,702 --> 00:29:18,750
+more tests and confirm.
+
+626
+00:29:19,790 --> 00:29:21,902
+If we're getting the same issues with
+
+627
+00:29:21,902 --> 00:29:24,316
+other rules, but you make sure that those
+
+628
+00:29:24,316 --> 00:29:26,429
+users who aren't generating an alert for
+
+629
+00:29:26,429 --> 00:29:28,541
+this rule are actually fully opening the
+
+630
+00:29:28,541 --> 00:29:30,955
+folder and not just looking at it from
+
+631
+00:29:30,955 --> 00:29:32,766
+within the Explorer. They need to
+
+632
+00:29:32,766 --> 00:29:34,878
+actually for it to trigger the window
+
+633
+00:29:34,878 --> 00:29:36,991
+title has to contain that it client
+
+634
+00:29:36,991 --> 00:29:39,405
+utility. So it needs to go inside the
+
+635
+00:29:39,405 --> 00:29:41,819
+actual folder like this. Yeah. Do you see
+
+636
+00:29:41,819 --> 00:29:43,630
+how now the window title changed?
+
+637
+00:29:44,790 --> 00:29:47,227
+We can, we can change it, right. I mean,
+
+638
+00:29:47,227 --> 00:29:49,663
+depending on how how you guys want to be
+
+639
+00:29:49,663 --> 00:29:51,830
+alerted, but this is where you would be.
+
+640
+00:29:53,550 --> 00:29:55,790
+Yeah. So like click on Program Files
+
+641
+00:29:55,790 --> 00:29:58,350
+here. So if it's, yeah, they would need
+
+642
+00:29:58,350 --> 00:30:00,270
+to click into here and then.
+
+643
+00:30:02,600 --> 00:30:05,149
+Yeah, you can also change the rule if you
+
+644
+00:30:05,149 --> 00:30:07,698
+want it to, if you want it to just
+
+645
+00:30:07,698 --> 00:30:09,963
+trigger on the previous page. I mean, we
+
+646
+00:30:09,963 --> 00:30:11,946
+would just need to essentially change the
+
+647
+00:30:11,946 --> 00:30:13,645
+contains condition. But yeah, just make
+
+648
+00:30:13,645 --> 00:30:16,194
+sure. I think the rule has both. Oh, it
+
+649
+00:30:16,194 --> 00:30:18,460
+has. I decline. Yeah, I think it has
+
+650
+00:30:18,460 --> 00:30:20,160
+both. Yeah, let me just confirm.
+
+651
+00:30:31,770 --> 00:30:33,810
+OK, let me ask client only ask client. So
+
+652
+00:30:33,810 --> 00:30:36,504
+I'll just add. The higher level,
+
+653
+00:30:36,504 --> 00:30:39,010
+yeah, the File Explorer, you, you, you
+
+654
+00:30:39,010 --> 00:30:41,874
+don't need to have that in there because
+
+655
+00:30:41,874 --> 00:30:44,738
+remember when we did the test earlier and
+
+656
+00:30:44,738 --> 00:30:46,886
+it wasn't triggling, triggering on just
+
+657
+00:30:46,886 --> 00:30:49,392
+client facility? This is what this is
+
+658
+00:30:49,392 --> 00:30:52,256
+what this is what it was yeah. So
+
+659
+00:30:52,256 --> 00:30:55,120
+that's why we added this one. Yeah. Okay,
+
+660
+00:30:55,120 --> 00:30:58,050
+so let me let Howard. So
+
+661
+00:30:58,050 --> 00:31:00,775
+I guess action items for you or I
+
+662
+00:31:00,775 --> 00:31:03,500
+guess I don't know if you want to
+
+663
+00:31:03,500 --> 00:31:06,225
+take this one, but if you can just
+
+664
+00:31:06,225 --> 00:31:08,609
+test also the screenshots in the other
+
+665
+00:31:08,609 --> 00:31:11,562
+tenant. Yep. And it will. There's a
+
+666
+00:31:11,562 --> 00:31:13,658
+fix that engineer is providing. I want to
+
+667
+00:31:13,658 --> 00:31:15,754
+make sure that we don't have to open
+
+668
+00:31:15,754 --> 00:31:17,326
+another ticket potentially for your other
+
+669
+00:31:17,326 --> 00:31:19,160
+tenants. We'll just all it will include
+
+670
+00:31:19,160 --> 00:31:20,470
+them all in this one.
+
+671
+00:31:22,840 --> 00:31:25,160
+Are you aware if we were seeing this
+
+672
+00:31:25,160 --> 00:31:26,320
+emission with other customers?
+
+673
+00:31:27,790 --> 00:31:30,033
+There's no screenshots. Yeah, no, that's
+
+674
+00:31:30,033 --> 00:31:33,024
+not common. I mean, it has happened from
+
+675
+00:31:33,024 --> 00:31:36,016
+time to time. I I guess Shaggy, maybe
+
+676
+00:31:36,016 --> 00:31:39,007
+you can have you seen this from being
+
+677
+00:31:39,007 --> 00:31:41,998
+in support prior? I mean, is this a
+
+678
+00:31:41,998 --> 00:31:44,242
+common issue where the screenshots aren't
+
+679
+00:31:44,242 --> 00:31:46,485
+being captured? It's it's definitely not
+
+680
+00:31:46,485 --> 00:31:49,103
+common, Harris. I have come across a
+
+681
+00:31:49,103 --> 00:31:51,346
+couple of incidents when this happened,
+
+682
+00:31:51,346 --> 00:31:53,590
+but that was based on region.
+
+683
+00:31:54,280 --> 00:31:56,996
+We had a customer who had a realm in
+
+684
+00:31:56,996 --> 00:31:59,567
+JP one. And only those
+
+685
+00:31:59,567 --> 00:32:02,162
+screenshots were not available on the
+
+686
+00:32:02,162 --> 00:32:04,757
+platform right away. So there was
+
+687
+00:32:04,757 --> 00:32:07,352
+there was some latency there that
+
+688
+00:32:07,352 --> 00:32:09,947
+we had to investigate and review
+
+689
+00:32:09,947 --> 00:32:12,542
+along with AWS. So that was
+
+690
+00:32:12,542 --> 00:32:15,137
+the only time that I saw
+
+691
+00:32:15,137 --> 00:32:17,732
+it, but it's not, it's not
+
+692
+00:32:17,732 --> 00:32:20,638
+very common, so. Yeah, if
+
+693
+00:32:20,638 --> 00:32:23,553
+we see the ingestion URL then Jason, then
+
+694
+00:32:23,553 --> 00:32:26,104
+I'm not sure like what's preventing it
+
+695
+00:32:26,104 --> 00:32:29,019
+from showing up on the platform. So yeah,
+
+696
+00:32:29,019 --> 00:32:31,934
+it has to be looked at. Yeah. The
+
+697
+00:32:31,934 --> 00:32:34,485
+only other time I've seen the screenshots
+
+698
+00:32:34,485 --> 00:32:36,671
+not appear is when customers are
+
+699
+00:32:36,671 --> 00:32:38,858
+offloading the screenshots into like an
+
+700
+00:32:38,858 --> 00:32:41,409
+external storage, which might be I mean
+
+701
+00:32:41,409 --> 00:32:43,959
+something to discuss for you guys, right.
+
+702
+00:32:43,959 --> 00:32:46,146
+When we start offloading the screenshots
+
+703
+00:32:46,146 --> 00:32:49,061
+into like an S3 bucket, they unless you
+
+704
+00:32:49,061 --> 00:32:51,685
+give that. Bucket read and
+
+705
+00:32:51,685 --> 00:32:54,436
+write permissions we won't like, they'll
+
+706
+00:32:54,436 --> 00:32:57,085
+disappear from the console. Right, you'll
+
+707
+00:32:57,085 --> 00:32:59,866
+you'll only see them in your in your
+
+708
+00:32:59,866 --> 00:33:01,952
+storage. So just something to think
+
+709
+00:33:01,952 --> 00:33:04,385
+about. That's all that the IC screenshots
+
+710
+00:33:04,385 --> 00:33:06,819
+not available in the console is when
+
+711
+00:33:06,819 --> 00:33:09,600
+there's like a a read and write it
+
+712
+00:33:09,600 --> 00:33:11,686
+issue. Yeah, exactly because by default,
+
+713
+00:33:11,686 --> 00:33:14,467
+if you look at our default template, it's
+
+714
+00:33:14,467 --> 00:33:17,334
+just write permissions. So if you want
+
+715
+00:33:17,334 --> 00:33:19,464
+them to be, if you want the screenshots
+
+716
+00:33:19,464 --> 00:33:21,594
+to be available in both the console as
+
+717
+00:33:21,594 --> 00:33:23,723
+well as your storage, then you would need
+
+718
+00:33:23,723 --> 00:33:23,990
+both.
+
+719
+00:33:26,870 --> 00:33:29,665
+OK. So we'll let R&D take a look at
+
+720
+00:33:29,665 --> 00:33:32,150
+this. Tim, I sent you this ticket, so
+
+721
+00:33:32,150 --> 00:33:34,946
+we'll add it to like our our chat where
+
+722
+00:33:34,946 --> 00:33:37,121
+we're tracking these. I don't see, I
+
+723
+00:33:37,121 --> 00:33:39,606
+guess we should probably go back and look
+
+724
+00:33:39,606 --> 00:33:41,470
+and see if there's anything else.
+
+725
+00:33:44,710 --> 00:33:47,676
+So one question is around that issue. Is
+
+726
+00:33:47,676 --> 00:33:50,642
+there anything that we could see from the
+
+727
+00:33:50,642 --> 00:33:52,867
+log perspective on the endpoint to
+
+728
+00:33:52,867 --> 00:33:55,463
+determine if there's an issue with the
+
+729
+00:33:55,463 --> 00:33:58,059
+agent, there's no capturing that event or
+
+730
+00:33:58,059 --> 00:34:00,654
+the agent is capturing and there's a
+
+731
+00:34:00,654 --> 00:34:02,879
+communication issue or something that I
+
+732
+00:34:02,879 --> 00:34:05,846
+don't know if you remember how we're, but
+
+733
+00:34:05,846 --> 00:34:08,812
+we took a look at the, I think
+
+734
+00:34:08,812 --> 00:34:11,779
+Shakib helped us taking a look at the
+
+735
+00:34:11,779 --> 00:34:14,345
+Jason. And the Jason actually had the
+
+736
+00:34:14,345 --> 00:34:17,225
+URL. With
+
+737
+00:34:17,225 --> 00:34:19,710
+the with the with the image being.
+
+738
+00:34:20,460 --> 00:34:23,162
+Being passed over so they do have the
+
+739
+00:34:23,162 --> 00:34:26,119
+image. They do have a emission
+
+740
+00:34:26,119 --> 00:34:28,890
+of the they do have, it's just not being
+
+741
+00:34:28,890 --> 00:34:31,353
+rendered from the from the from the proof
+
+742
+00:34:31,353 --> 00:34:33,200
+point storage back-to-back to the portal
+
+743
+00:34:33,200 --> 00:34:34,740
+UI, the front end basically.
+
+744
+00:34:35,940 --> 00:34:38,850
+Yeah, I forget that. Sorry. Yeah,
+
+745
+00:34:38,850 --> 00:34:39,820
+they did.
+
+746
+00:34:41,550 --> 00:34:42,921
+Screenshots have that screenshot
+
+747
+00:34:42,921 --> 00:34:43,950
+metadata, so yeah.
+
+748
+00:34:46,330 --> 00:34:49,034
+But then I also remember that more was
+
+749
+00:34:49,034 --> 00:34:51,062
+actually trying to access the specific
+
+750
+00:34:51,062 --> 00:34:53,090
+URL that that wasn't showing anything.
+
+751
+00:34:54,020 --> 00:34:56,628
+Yeah, because I think it requires A token
+
+752
+00:34:56,628 --> 00:34:59,563
+to token, Yeah, very token to to to to
+
+753
+00:34:59,563 --> 00:35:01,519
+authenticate and put the data. Not
+
+754
+00:35:01,519 --> 00:35:04,127
+anybody can choose to code that URL and
+
+755
+00:35:04,127 --> 00:35:06,736
+say, oh, I want to see your images,
+
+756
+00:35:06,736 --> 00:35:09,018
+right. That's that's that will be a
+
+757
+00:35:09,018 --> 00:35:11,301
+security issue right there. Can we try
+
+758
+00:35:11,301 --> 00:35:13,909
+pulling the π to keep? Is that something
+
+759
+00:35:13,909 --> 00:35:15,539
+that we can do like?
+
+760
+00:35:17,139 --> 00:35:18,219
+For the screenshot.
+
+761
+00:35:20,859 --> 00:35:23,167
+I'm sure we're positive because I'm not,
+
+762
+00:35:23,167 --> 00:35:26,134
+I'm not seeing yeah, but but but like I
+
+763
+00:35:26,134 --> 00:35:28,771
+think, I think you would need the hash
+
+764
+00:35:28,771 --> 00:35:31,079
+value and everything like those kind of
+
+765
+00:35:31,079 --> 00:35:33,386
+those kind of parameters in order to
+
+766
+00:35:33,386 --> 00:35:36,024
+locate the exact like I'm sure you can
+
+767
+00:35:36,024 --> 00:35:38,331
+hit the store and validate that, you
+
+768
+00:35:38,331 --> 00:35:41,179
+know, this has adjusted, but. To
+
+769
+00:35:41,179 --> 00:35:43,579
+get that, I'll look in.
+
+770
+00:35:45,819 --> 00:35:48,779
+That's an awesome question. Actually.
+
+771
+00:35:50,219 --> 00:35:52,873
+Yeah, because that data delivery API
+
+772
+00:35:52,873 --> 00:35:55,526
+option that we had presented a
+
+773
+00:35:55,526 --> 00:35:58,179
+couple weeks ago, I believe that.
+
+774
+00:35:59,099 --> 00:36:01,579
+Should have also contained
+
+775
+00:36:01,579 --> 00:36:04,059
+like the screenshot ability.
+
+776
+00:36:04,819 --> 00:36:06,757
+Yeah. That was my understanding, correct.
+
+777
+00:36:06,757 --> 00:36:09,339
+Yeah, Yeah. So that might be like a.
+
+778
+00:36:10,819 --> 00:36:12,758
+Potential workaround for the time being
+
+779
+00:36:12,758 --> 00:36:15,667
+until we get it resolved, but I I I
+
+780
+00:36:15,667 --> 00:36:17,929
+don't imagine that this case should be
+
+781
+00:36:17,929 --> 00:36:20,837
+open for very long seeing that it is one
+
+782
+00:36:20,837 --> 00:36:23,099
+of like the core functions of ITM.
+
+783
+00:36:24,139 --> 00:36:26,659
+So I mean, I would expect them to like
+
+784
+00:36:26,659 --> 00:36:28,899
+provide you guys a fix sooner than later.
+
+785
+00:36:30,519 --> 00:36:33,197
+Yeah, No, no, I hear you. The reason why
+
+786
+00:36:33,197 --> 00:36:35,577
+I was asking about the agent is because
+
+787
+00:36:35,577 --> 00:36:37,659
+like maybe the heating is doing something
+
+788
+00:36:37,659 --> 00:36:39,742
+like even though you're getting the the
+
+789
+00:36:39,742 --> 00:36:41,824
+the the snapshot or something, maybe I
+
+790
+00:36:41,824 --> 00:36:43,609
+thought there was something else that
+
+791
+00:36:43,609 --> 00:36:45,394
+there is no passing correctly creating
+
+792
+00:36:45,394 --> 00:36:47,477
+this, this type of situation there. That
+
+793
+00:36:47,477 --> 00:36:49,559
+was my whole thinking about it, but.
+
+794
+00:36:50,059 --> 00:36:51,783
+That's fine, I knew it. Up to you guys to
+
+795
+00:36:51,783 --> 00:36:54,659
+figure it out. I do
+
+796
+00:36:54,659 --> 00:36:57,377
+have a question just because I don't have
+
+797
+00:36:57,377 --> 00:37:00,095
+20 minutes. I'm working on this policy. I
+
+798
+00:37:00,095 --> 00:37:02,812
+just look a little, you know, actually 3
+
+799
+00:37:02,812 --> 00:37:05,530
+questions in one. My apologies. So I have
+
+800
+00:37:05,530 --> 00:37:08,248
+this policy and you can see the logic.
+
+801
+00:37:08,248 --> 00:37:10,626
+So I'm looking for, obviously it's no
+
+802
+00:37:10,626 --> 00:37:12,664
+password protected because the guys don't
+
+803
+00:37:12,664 --> 00:37:15,382
+support that. But in this case, I had
+
+804
+00:37:15,382 --> 00:37:18,100
+two other conditions that I need to look
+
+805
+00:37:18,100 --> 00:37:20,900
+for, right?One of them is.
+
+806
+00:37:20,900 --> 00:37:23,614
+Basically I'm looking for a specific file
+
+807
+00:37:23,614 --> 00:37:26,319
+extension, so. You know DPD
+
+808
+00:37:26,319 --> 00:37:29,319
+KDBX and I do have I put it. I put
+
+809
+00:37:29,319 --> 00:37:31,719
+it here just because I don't want to
+
+810
+00:37:31,719 --> 00:37:34,119
+forget about it. I'm looking for a file
+
+811
+00:37:34,119 --> 00:37:36,519
+name. This is the file name message that
+
+812
+00:37:36,519 --> 00:37:37,419
+IP MSG right?
+
+813
+00:37:39,429 --> 00:37:42,339
+When I try looking for an option to use
+
+814
+00:37:42,339 --> 00:37:45,049
+a file name. I
+
+815
+00:37:45,049 --> 00:37:46,099
+cannot get anything.
+
+816
+00:37:48,779 --> 00:37:50,522
+I don't have an option for flight name
+
+817
+00:37:50,522 --> 00:37:53,504
+here. So the different question is
+
+818
+00:37:53,504 --> 00:37:55,975
+like how can a diagonal specific file
+
+819
+00:37:55,975 --> 00:37:57,739
+name from a prevention rule?
+
+820
+00:38:00,579 --> 00:38:03,339
+In usual condition, Howard. You
+
+821
+00:38:03,339 --> 00:38:05,579
+probably can add, but then they won't let
+
+822
+00:38:05,579 --> 00:38:07,259
+you use it within the rule.
+
+823
+00:38:08,619 --> 00:38:11,446
+I didn't try just in a condition, that's
+
+824
+00:38:11,446 --> 00:38:14,316
+a good point, but. Maybe like
+
+825
+00:38:14,316 --> 00:38:17,272
+you go to a condition here and then just
+
+826
+00:38:17,272 --> 00:38:19,899
+have the file name as the main parameter.
+
+827
+00:38:20,539 --> 00:38:23,311
+But I don't think it's going to allow you
+
+828
+00:38:23,311 --> 00:38:26,187
+to. I don't think it's going
+
+829
+00:38:26,187 --> 00:38:27,539
+to allow you to use a.
+
+830
+00:38:29,339 --> 00:38:31,744
+No, I can't. I can't even just find them
+
+831
+00:38:31,744 --> 00:38:34,415
+and say no no, go to, go to files and
+
+832
+00:38:34,415 --> 00:38:36,285
+resources there and it should just be
+
+833
+00:38:36,285 --> 00:38:38,979
+called name. Under Files and Resources.
+
+834
+00:38:40,329 --> 00:38:42,842
+If I click where it says prevention
+
+835
+00:38:42,842 --> 00:38:45,355
+fields, those are only the fields that
+
+836
+00:38:45,355 --> 00:38:47,509
+you use under the prevention rules,
+
+837
+00:38:47,509 --> 00:38:49,663
+right? Yeah, that's right. Right. It
+
+838
+00:38:49,663 --> 00:38:51,817
+would be actually then. Yeah. Well,
+
+839
+00:38:51,817 --> 00:38:54,330
+that's not going to be applied here.
+
+840
+00:38:54,330 --> 00:38:57,179
+Yeah. Yeah, no, it's not
+
+841
+00:38:57,179 --> 00:38:58,499
+available in prevention rules.
+
+842
+00:39:01,249 --> 00:39:04,041
+So the question is, Kay, we cannot have
+
+843
+00:39:04,041 --> 00:39:06,832
+this. We're going to just find names for
+
+844
+00:39:06,832 --> 00:39:09,645
+prevention rules. No,
+
+845
+00:39:09,645 --> 00:39:10,829
+no, no, you can.
+
+846
+00:39:13,819 --> 00:39:14,579
+Okay.
+
+847
+00:39:17,939 --> 00:39:18,859
+Is there a workaround?
+
+848
+00:39:21,109 --> 00:39:23,912
+Well in a prevention rule the agent has
+
+849
+00:39:23,912 --> 00:39:26,715
+to decide like a block or allow it
+
+850
+00:39:26,715 --> 00:39:29,518
+to instant the file move. So I assume
+
+851
+00:39:29,518 --> 00:39:31,621
+the file name isn't supported because
+
+852
+00:39:31,621 --> 00:39:34,073
+it's like a user controlled string that
+
+853
+00:39:34,073 --> 00:39:36,526
+they can rename and just very quickly,
+
+854
+00:39:36,526 --> 00:39:38,978
+right? So blocking it blocking on the
+
+855
+00:39:38,978 --> 00:39:41,899
+file name is. It's pretty easy to bypass.
+
+856
+00:39:44,909 --> 00:39:46,959
+Yeah, that's why the prevention rules key
+
+857
+00:39:46,959 --> 00:39:49,008
+what's inside the file, right? Like the
+
+858
+00:39:49,008 --> 00:39:51,349
+true type is. Is this for an exception?
+
+859
+00:39:53,509 --> 00:39:56,176
+Power. No. This is a detention condition,
+
+860
+00:39:56,176 --> 00:39:58,842
+so they want us to block any
+
+861
+00:39:58,842 --> 00:40:01,508
+message that that whatever the station is
+
+862
+00:40:01,508 --> 00:40:04,251
+RPMS you. Are you
+
+863
+00:40:04,251 --> 00:40:06,146
+seeing the? You're seeing the extensions
+
+864
+00:40:06,146 --> 00:40:08,356
+detected though for like the encrypted or
+
+865
+00:40:08,356 --> 00:40:09,619
+the password protected files.
+
+866
+00:40:12,379 --> 00:40:14,309
+So again, repeat the question. My
+
+867
+00:40:14,309 --> 00:40:16,561
+apologies. So right now this is this
+
+868
+00:40:16,561 --> 00:40:18,813
+working the way you want this entire
+
+869
+00:40:18,813 --> 00:40:21,064
+condition, but you just need, I guess
+
+870
+00:40:21,064 --> 00:40:23,638
+like what, what, what was the file name
+
+871
+00:40:23,638 --> 00:40:26,211
+exactly? Do like what file name would you
+
+872
+00:40:26,211 --> 00:40:28,799
+enter here as a parameter?So
+
+873
+00:40:28,799 --> 00:40:31,559
+a message the RPF hasif that's
+
+874
+00:40:31,559 --> 00:40:32,939
+a file name.
+
+875
+00:40:34,489 --> 00:40:37,209
+What about when you open the?
+
+876
+00:40:38,499 --> 00:40:40,757
+Can you? Can you go to? Can you? Can you
+
+877
+00:40:40,757 --> 00:40:43,519
+check if we can?Pass like a
+
+878
+00:40:43,519 --> 00:40:46,179
+window title attribute in the rule. You
+
+879
+00:40:46,179 --> 00:40:48,839
+go back. Yeah, yeah, go go in
+
+880
+00:40:48,839 --> 00:40:51,686
+here. And yeah, just select
+
+881
+00:40:51,686 --> 00:40:52,459
+a field.
+
+882
+00:40:55,369 --> 00:40:56,289
+Go to.
+
+883
+00:40:58,469 --> 00:41:01,144
+Activity No, it'll go under process
+
+884
+00:41:01,144 --> 00:41:01,589
+application.
+
+885
+00:41:04,699 --> 00:41:06,696
+And there's not. So I guess that's also a
+
+886
+00:41:06,696 --> 00:41:08,470
+field that you can't use. You can only
+
+887
+00:41:08,470 --> 00:41:09,579
+use that much protection mode.
+
+888
+00:41:11,699 --> 00:41:14,055
+OK. Yeah. So there's there's pretty much
+
+889
+00:41:14,055 --> 00:41:16,746
+I think no work around for that reason
+
+890
+00:41:16,746 --> 00:41:19,438
+that it's just like a easily bypass like
+
+891
+00:41:19,438 --> 00:41:21,794
+parameter. So we just wouldn't offer it
+
+892
+00:41:21,794 --> 00:41:23,139
+in a prevention room.
+
+893
+00:41:30,019 --> 00:41:32,028
+Are these the only other like
+
+894
+00:41:32,028 --> 00:41:33,702
+identifiable attributes like you have
+
+895
+00:41:33,702 --> 00:41:36,045
+them all here within the like the
+
+896
+00:41:36,045 --> 00:41:38,953
+conditions?Yeah,
+
+897
+00:41:38,953 --> 00:41:41,005
+this is everything. It's supposed to be
+
+898
+00:41:41,005 --> 00:41:43,057
+more, but everything else is supposed to
+
+899
+00:41:43,057 --> 00:41:45,109
+be like an old encrypted or password
+
+900
+00:41:45,109 --> 00:41:46,868
+protected files. But you guys don't
+
+901
+00:41:46,868 --> 00:41:49,507
+support that as well. So this is the only
+
+902
+00:41:49,507 --> 00:41:51,852
+three conditions that I had left. So I
+
+903
+00:41:51,852 --> 00:41:54,198
+have now to remote message that RPMSG and
+
+904
+00:41:54,198 --> 00:41:56,543
+just sleep closely too. So you want to
+
+905
+00:41:56,543 --> 00:41:58,889
+alert every time this you just want to
+
+906
+00:41:58,889 --> 00:42:00,941
+see when the analyzer is failing, right?
+
+907
+00:42:00,941 --> 00:42:03,579
+Is that is that the purpose of this rule?
+
+908
+00:42:04,219 --> 00:42:06,086
+No, it's supposed to block the file that
+
+909
+00:42:06,086 --> 00:42:07,019
+it's just a blocker.
+
+910
+00:42:09,469 --> 00:42:12,224
+Yeah, this file to actually didn't want
+
+911
+00:42:12,224 --> 00:42:14,979
+to allow any uploads for this files
+
+912
+00:42:14,979 --> 00:42:17,734
+at all. So we'll take Yeah, go
+
+913
+00:42:17,734 --> 00:42:20,489
+ahead. I was going to say I
+
+914
+00:42:20,489 --> 00:42:23,315
+think the only. The only
+
+915
+00:42:23,315 --> 00:42:25,615
+option we have here is like running the
+
+916
+00:42:25,615 --> 00:42:27,628
+query through an exploration of like the
+
+917
+00:42:27,628 --> 00:42:29,641
+content scanning fails and it should be
+
+918
+00:42:29,641 --> 00:42:31,079
+like encrypted or password protected
+
+919
+00:42:31,079 --> 00:42:33,380
+should be one of the options. But yeah,
+
+920
+00:42:33,380 --> 00:42:35,968
+it's not going to block or alert you or
+
+921
+00:42:35,968 --> 00:42:37,981
+anything. You'll just have to like look
+
+922
+00:42:37,981 --> 00:42:39,419
+at that query every time.
+
+923
+00:42:41,699 --> 00:42:44,411
+Yeah, yeah, we have in the scope. We can
+
+924
+00:42:44,411 --> 00:42:46,219
+just block another level or no?
+
+925
+00:42:48,219 --> 00:42:50,564
+I know I'm I'm still trying to
+
+926
+00:42:50,564 --> 00:42:52,574
+understand. Maybe I'll talk to you
+
+927
+00:42:52,574 --> 00:42:55,319
+offline. Go ahead. OK. Yeah, yeah.
+
+928
+00:42:55,319 --> 00:42:58,275
+No, no worries. The
+
+929
+00:42:58,275 --> 00:43:00,272
+other stuff that I'm doing with this
+
+930
+00:43:00,272 --> 00:43:02,269
+policy, you see how much conditions these
+
+931
+00:43:02,269 --> 00:43:03,981
+conditions supposed to be exceptions to
+
+932
+00:43:03,981 --> 00:43:05,979
+this rule, right? Just just want to
+
+933
+00:43:05,979 --> 00:43:08,261
+double check this with you guys just to
+
+934
+00:43:08,261 --> 00:43:09,973
+make sure I know doing something
+
+935
+00:43:09,973 --> 00:43:12,256
+correctly. So I got a section today where
+
+936
+00:43:12,256 --> 00:43:14,824
+it says you know the username is this and
+
+937
+00:43:14,824 --> 00:43:17,567
+that. And the results URL is not
+
+938
+00:43:17,567 --> 00:43:19,979
+in this group. So I'm doing this
+
+939
+00:43:19,979 --> 00:43:22,391
+correctly. Like I said, username is not
+
+940
+00:43:22,391 --> 00:43:25,147
+disguised and result URL is not this guy
+
+941
+00:43:25,147 --> 00:43:26,870
+exactly because in these prevention
+
+942
+00:43:26,870 --> 00:43:29,282
+conditions like you have to use the
+
+943
+00:43:29,282 --> 00:43:31,694
+inverse logic because you can't use the
+
+944
+00:43:31,694 --> 00:43:34,451
+is not in a rule here, the condition
+
+945
+00:43:34,451 --> 00:43:36,863
+is not. Yeah, you've done this correctly.
+
+946
+00:43:36,863 --> 00:43:39,619
+This is how you would make an exception.
+
+947
+00:43:40,179 --> 00:43:42,923
+Yeah. So the other question around this
+
+948
+00:43:42,923 --> 00:43:45,275
+is I actually configured this initially
+
+949
+00:43:45,275 --> 00:43:48,019
+to use the resource domain and then
+
+950
+00:43:48,019 --> 00:43:49,979
+I start going to the.
+
+951
+00:43:50,979 --> 00:43:53,603
+To the KB and look at the differences
+
+952
+00:43:53,603 --> 00:43:55,571
+between resource URL and resource domain
+
+953
+00:43:55,571 --> 00:43:57,539
+and it seems that resource domain
+
+954
+00:43:57,539 --> 00:44:00,163
+basically does is more used when it comes
+
+955
+00:44:00,163 --> 00:44:03,115
+to IPS and all that kind of stuff. So
+
+956
+00:44:03,115 --> 00:44:05,739
+it builds a DNS resolution in the back
+
+957
+00:44:05,739 --> 00:44:08,691
+end. So I just want to make sure like
+
+958
+00:44:08,691 --> 00:44:10,987
+when when I'm dealing with domains, I'm
+
+959
+00:44:10,987 --> 00:44:13,611
+guessing this is the one I should be
+
+960
+00:44:13,611 --> 00:44:15,907
+using when I'm targeting a domain rather
+
+961
+00:44:15,907 --> 00:44:18,531
+than sorry like URL rather than using the
+
+962
+00:44:18,531 --> 00:44:21,372
+domain. The URL domain
+
+963
+00:44:21,372 --> 00:44:24,198
+field like should match. On any like
+
+964
+00:44:24,198 --> 00:44:26,794
+on the host portion only right?
+
+965
+00:44:26,794 --> 00:44:29,390
+And then the resource URL will
+
+966
+00:44:29,390 --> 00:44:31,987
+match on like the fuller URL
+
+967
+00:44:31,987 --> 00:44:34,769
+string. The
+
+968
+00:44:34,769 --> 00:44:37,169
+path is. You can include there, but it's
+
+969
+00:44:37,169 --> 00:44:39,569
+not just the host, the Uri, e-mail, yeah,
+
+970
+00:44:39,569 --> 00:44:41,669
+the URL, sorry. The Uri, yeah, OK.
+
+971
+00:44:44,619 --> 00:44:46,706
+OK, perfect. That answers that. Yeah, I
+
+972
+00:44:46,706 --> 00:44:49,091
+just want to make one comment here, maybe
+
+973
+00:44:49,091 --> 00:44:51,178
+I'm sort of missing something, but you
+
+974
+00:44:51,178 --> 00:44:53,563
+want to block these kind of files from
+
+975
+00:44:53,563 --> 00:44:55,650
+being uploaded, right? The agent, you can
+
+976
+00:44:55,650 --> 00:44:58,035
+just configure the agent to fail close on
+
+977
+00:44:58,035 --> 00:45:00,122
+these encrypted files. And I mean, it
+
+978
+00:45:00,122 --> 00:45:02,507
+shouldn't just block it on its own, we
+
+979
+00:45:02,507 --> 00:45:03,699
+won't be able to.
+
+980
+00:45:05,339 --> 00:45:07,181
+We're going to need exceptions, right.
+
+981
+00:45:07,181 --> 00:45:09,943
+OK, so it's OK. So there's going to be
+
+982
+00:45:09,943 --> 00:45:12,705
+that's a feature that we need to, I don't
+
+983
+00:45:12,705 --> 00:45:15,467
+know if we open, but yeah, we need to
+
+984
+00:45:15,467 --> 00:45:18,229
+be able to control what we how many here,
+
+985
+00:45:18,229 --> 00:45:20,684
+like how many users just these two. No,
+
+986
+00:45:20,684 --> 00:45:23,446
+you're more in here. No, no, no, this is
+
+987
+00:45:23,446 --> 00:45:24,059
+just that.
+
+988
+00:45:26,309 --> 00:45:28,195
+All the all these receptions, right?
+
+989
+00:45:28,195 --> 00:45:30,395
+Every single condition that you see is
+
+990
+00:45:30,395 --> 00:45:32,595
+reception. I still have 333 more left
+
+991
+00:45:32,595 --> 00:45:35,109
+right And one of those exceptions is just
+
+992
+00:45:35,109 --> 00:45:37,309
+based on URLs and it's over 1000
+
+993
+00:45:37,309 --> 00:45:39,509
+different domains that I need to add.
+
+994
+00:45:42,059 --> 00:45:44,998
+What is it? Did we ever know whether RFE
+
+995
+00:45:44,998 --> 00:45:47,284
+to have that? Because it is something
+
+996
+00:45:47,284 --> 00:45:50,224
+they may take a look at only because this
+
+997
+00:45:50,224 --> 00:45:52,836
+behavior was hard coded on the agent up
+
+998
+00:45:52,836 --> 00:45:54,795
+until recently. But before you couldn't
+
+999
+00:45:54,795 --> 00:45:57,735
+even fail open on these. So it might be
+
+1000
+00:45:57,735 --> 00:45:59,694
+something they're looking to enhance. I'm
+
+1001
+00:45:59,694 --> 00:46:02,633
+not sure if you if you guys ever logged
+
+1002
+00:46:02,633 --> 00:46:05,469
+in RFP for this. No,
+
+1003
+00:46:05,469 --> 00:46:07,493
+because family created this policy 2 days
+
+1004
+00:46:07,493 --> 00:46:09,807
+ago, three days ago on the 13 not
+
+1005
+00:46:09,807 --> 00:46:11,542
+modified, but I created it earlier,
+
+1006
+00:46:11,542 --> 00:46:13,856
+right? So it's just that I haven't had
+
+1007
+00:46:13,856 --> 00:46:16,170
+time to complete it. So I'm I'm almost
+
+1008
+00:46:16,170 --> 00:46:18,484
+done. It's just that I could run into
+
+1009
+00:46:18,484 --> 00:46:21,087
+that. The only question that I have is to
+
+1010
+00:46:21,087 --> 00:46:23,401
+see how we have this PD and user
+
+1011
+00:46:23,401 --> 00:46:23,979
+notifications, right?
+
+1012
+00:46:27,529 --> 00:46:30,058
+We're not doing a good job right now to
+
+1013
+00:46:30,058 --> 00:46:31,745
+actually putting all the notifications in
+
+1014
+00:46:31,745 --> 00:46:33,993
+place or making sure that we have the
+
+1015
+00:46:33,993 --> 00:46:35,960
+right notifications in place or what. I'm
+
+1016
+00:46:35,960 --> 00:46:38,208
+going to take this and start going over
+
+1017
+00:46:38,208 --> 00:46:40,456
+every single policy and make sure we do.
+
+1018
+00:46:40,456 --> 00:46:42,985
+The question that I have is, is there any
+
+1019
+00:46:42,985 --> 00:46:45,514
+way that we can actually go and look at
+
+1020
+00:46:45,514 --> 00:46:47,481
+this notification so or API point that
+
+1021
+00:46:47,481 --> 00:46:49,448
+tells me what is used in this
+
+1022
+00:46:49,448 --> 00:46:52,299
+notification?Like which policies are
+
+1023
+00:46:52,299 --> 00:46:54,199
+configured to use this specific
+
+1024
+00:46:54,199 --> 00:46:55,719
+multiplication? That's that's the
+
+1025
+00:46:55,719 --> 00:46:58,379
+question I how can I know that?
+
+1026
+00:47:00,019 --> 00:47:02,547
+Within the UI, I don't think there's
+
+1027
+00:47:02,547 --> 00:47:05,436
+anything like in the can you go to
+
+1028
+00:47:05,436 --> 00:47:07,242
+the the notification like the
+
+1029
+00:47:07,242 --> 00:47:09,769
+integrations, but I don't think it tells
+
+1030
+00:47:09,769 --> 00:47:12,297
+you there at all through the limited
+
+1031
+00:47:12,297 --> 00:47:14,936
+integration, yeah. Notification policies
+
+1032
+00:47:14,936 --> 00:47:17,321
+or Yeah, yeah. And this is where we
+
+1033
+00:47:17,321 --> 00:47:19,707
+configure them. So click on one of them.
+
+1034
+00:47:19,707 --> 00:47:20,899
+I don't think that.
+
+1035
+00:47:23,779 --> 00:47:25,678
+Yeah, it doesn't tell you. We should
+
+1036
+00:47:25,678 --> 00:47:27,577
+really have a field here that shows
+
+1037
+00:47:27,577 --> 00:47:29,747
+similar to the options. Do you have a
+
+1038
+00:47:29,747 --> 00:47:31,917
+Jason there? There is there is a JSON
+
+1039
+00:47:31,917 --> 00:47:34,899
+here, Yeah. So it I mean
+
+1040
+00:47:34,899 --> 00:47:37,899
+it'll be. I don't
+
+1041
+00:47:37,899 --> 00:47:40,149
+know if this will show which.
+
+1042
+00:47:41,779 --> 00:47:44,631
+Um, should you know if the
+
+1043
+00:47:44,631 --> 00:47:47,483
+if the JSON will show which
+
+1044
+00:47:47,483 --> 00:47:49,859
+policy it's mapped to here?
+
+1045
+00:47:52,109 --> 00:47:54,509
+Yes, but it but will use the ID.
+
+1046
+00:47:55,859 --> 00:47:57,819
+Oh, it's going to OK this.
+
+1047
+00:47:58,779 --> 00:48:01,045
+This, yeah, this is what you're referring
+
+1048
+00:48:01,045 --> 00:48:02,339
+to. Clients is that.
+
+1049
+00:48:03,739 --> 00:48:05,419
+Is there a here?
+
+1050
+00:48:07,879 --> 00:48:10,326
+Blue lighting. Is that you're talking
+
+1051
+00:48:10,326 --> 00:48:12,139
+about? That's what it's that will be that
+
+1052
+00:48:12,139 --> 00:48:13,499
+will be in the book, right?
+
+1053
+00:48:14,699 --> 00:48:17,363
+So you are referencing a notification
+
+1054
+00:48:17,363 --> 00:48:19,139
+policy in the room.
+
+1055
+00:48:20,379 --> 00:48:23,359
+Right, so when you open the rule JSON
+
+1056
+00:48:23,359 --> 00:48:25,967
+you would see the notification policy ID
+
+1057
+00:48:25,967 --> 00:48:28,719
+there. But I their questions
+
+1058
+00:48:28,719 --> 00:48:30,669
+without having to like open each
+
+1059
+00:48:30,669 --> 00:48:32,619
+individual little Jason, can they see
+
+1060
+00:48:32,619 --> 00:48:35,544
+somehow like would it be in the maybe in
+
+1061
+00:48:35,544 --> 00:48:38,144
+the realm Jason like where the note which
+
+1062
+00:48:38,144 --> 00:48:40,094
+notification policies are mapped to which
+
+1063
+00:48:40,094 --> 00:48:42,619
+rule?My smart application.
+
+1064
+00:48:44,259 --> 00:48:46,524
+Because these these, so you can assign
+
+1065
+00:48:46,524 --> 00:48:49,113
+one of these pop ups right for each
+
+1066
+00:48:49,113 --> 00:48:51,701
+prevention rule and they want to see just
+
+1067
+00:48:51,701 --> 00:48:53,642
+I guess for organizational purposes, they
+
+1068
+00:48:53,642 --> 00:48:56,554
+want to see which one of these is mapped
+
+1069
+00:48:56,554 --> 00:48:58,819
+to which one of the prevention rules.
+
+1070
+00:49:01,339 --> 00:49:04,164
+Yeah, if you if you open the Jason for
+
+1071
+00:49:04,164 --> 00:49:05,419
+this one, for example.
+
+1072
+00:49:08,059 --> 00:49:10,915
+Yeah, if we, if we export it
+
+1073
+00:49:10,915 --> 00:49:13,771
+or we collapse it a little bit
+
+1074
+00:49:13,771 --> 00:49:16,719
+then. You'll use this
+
+1075
+00:49:16,719 --> 00:49:17,179
+option.
+
+1076
+00:49:22,379 --> 00:49:25,054
+Next to that left on the
+
+1077
+00:49:25,054 --> 00:49:25,499
+left.
+
+1078
+00:49:28,009 --> 00:49:30,846
+Yeah, click on that. And then click on
+
+1079
+00:49:30,846 --> 00:49:31,339
+this one.
+
+1080
+00:49:33,939 --> 00:49:34,179
+Okay.
+
+1081
+00:49:37,349 --> 00:49:38,869
+Okay, yeah, okay. Just a second.
+
+1082
+00:49:43,349 --> 00:49:43,989
+Target.
+
+1083
+00:49:47,949 --> 00:49:50,456
+Targets. What do we have on the targets?
+
+1084
+00:49:50,456 --> 00:49:51,709
+Can you open targets?
+
+1085
+00:49:56,059 --> 00:49:57,299
+Can you open details?
+
+1086
+00:49:58,859 --> 00:50:00,699
+A big little sucker here.
+
+1087
+00:50:06,829 --> 00:50:09,819
+OK, kind. Shows that it's
+
+1088
+00:50:09,819 --> 00:50:12,619
+Oh yeah, the first like it says
+
+1089
+00:50:12,619 --> 00:50:15,419
+it's a prevention rule and it's it's
+
+1090
+00:50:15,419 --> 00:50:18,223
+set to block but. Is
+
+1091
+00:50:18,223 --> 00:50:20,175
+this apple was just for the rural kind
+
+1092
+00:50:20,175 --> 00:50:22,803
+though?Yeah, I think that's the real
+
+1093
+00:50:22,803 --> 00:50:24,518
+name. That's what we want to see, a rule
+
+1094
+00:50:24,518 --> 00:50:27,238
+name or. Yeah, but this
+
+1095
+00:50:27,238 --> 00:50:29,195
+is, this is notification policy, right?
+
+1096
+00:50:29,195 --> 00:50:31,478
+So if it's referring to something in
+
+1097
+00:50:31,478 --> 00:50:33,109
+prevention and what it's functioning,
+
+1098
+00:50:33,109 --> 00:50:35,718
+then I, I, there might be a possibility
+
+1099
+00:50:35,718 --> 00:50:38,653
+that there might be a pretty here for the
+
+1100
+00:50:38,653 --> 00:50:38,979
+rules.
+
+1101
+00:50:41,489 --> 00:50:43,169
+On that.
+
+1102
+00:50:47,409 --> 00:50:49,902
+Maybe this is what it is like. Oh no,
+
+1103
+00:50:49,902 --> 00:50:51,009
+yeah, they have differing.
+
+1104
+00:50:52,449 --> 00:50:54,489
+ID is kind referenced.
+
+1105
+00:50:56,049 --> 00:50:59,025
+Yeah, we'll have to compare it to see
+
+1106
+00:50:59,025 --> 00:51:01,629
+if there is something that is referring
+
+1107
+00:51:01,629 --> 00:51:04,605
+to in the in the role itself. Definitely
+
+1108
+00:51:04,605 --> 00:51:07,581
+it has to, but not sure which which
+
+1109
+00:51:07,581 --> 00:51:10,185
+particular ID or what what parameter it's
+
+1110
+00:51:10,185 --> 00:51:12,947
+referring to. However,
+
+1111
+00:51:12,947 --> 00:51:15,937
+if you if you click or
+
+1112
+00:51:15,937 --> 00:51:17,929
+expand the quotations maybe.
+
+1113
+00:51:18,649 --> 00:51:21,329
+See something that is a reference here.
+
+1114
+00:51:26,089 --> 00:51:28,866
+Depot article. Yeah, I will have to take
+
+1115
+00:51:28,866 --> 00:51:31,644
+a look at that. Like I'm not really
+
+1116
+00:51:31,644 --> 00:51:34,421
+sure because I have seen the other way
+
+1117
+00:51:34,421 --> 00:51:37,337
+around like you can. You can
+
+1118
+00:51:37,337 --> 00:51:40,249
+see in the rules, but there has to be.
+
+1119
+00:51:42,339 --> 00:51:44,139
+A way that you know, notification policy
+
+1120
+00:51:44,139 --> 00:51:45,939
+has to be assigned to several groups
+
+1121
+00:51:45,939 --> 00:51:48,511
+where we can see all that. So let me find
+
+1122
+00:51:48,511 --> 00:51:49,539
+that out for you.
+
+1123
+00:51:51,209 --> 00:51:53,934
+Yeah, Maybe what we'll do is we'll submit
+
+1124
+00:51:53,934 --> 00:51:56,658
+an RFP as well. So maybe you know
+
+1125
+00:51:56,658 --> 00:51:59,042
+how you have different columns here, like
+
+1126
+00:51:59,042 --> 00:52:01,085
+maybe showing us where it's being
+
+1127
+00:52:01,085 --> 00:52:03,469
+utilized, like similar to what you guys
+
+1128
+00:52:03,469 --> 00:52:06,193
+do for emails. Like emails we can see
+
+1129
+00:52:06,193 --> 00:52:08,236
+where sentences are being applied to,
+
+1130
+00:52:08,236 --> 00:52:10,961
+right? Because it makes out what I have
+
+1131
+00:52:10,961 --> 00:52:13,004
+easier because this could help us
+
+1132
+00:52:13,004 --> 00:52:15,388
+identify if a response, you know, being
+
+1133
+00:52:15,388 --> 00:52:18,331
+applied to something. Or if it's being
+
+1134
+00:52:18,331 --> 00:52:19,998
+missed, right? Or let's say somebody
+
+1135
+00:52:19,998 --> 00:52:22,499
+comes and say we need to make a change.
+
+1136
+00:52:23,209 --> 00:52:25,462
+These policies, but we want to leave this
+
+1137
+00:52:25,462 --> 00:52:27,715
+what I want there, and there might be
+
+1138
+00:52:27,715 --> 00:52:29,405
+something else and discover that somebody
+
+1139
+00:52:29,405 --> 00:52:31,377
+forgot, right? You help us identify it
+
+1140
+00:52:31,377 --> 00:52:33,066
+very quickly. And yeah, you're missing
+
+1141
+00:52:33,066 --> 00:52:35,319
+these policies as well. What you want to
+
+1142
+00:52:35,319 --> 00:52:37,009
+do with this and that, right?
+
+1143
+00:52:39,059 --> 00:52:41,054
+Outside of that thing, it's going to be a
+
+1144
+00:52:41,054 --> 00:52:42,828
+little minor work trying to go policy by
+
+1145
+00:52:42,828 --> 00:52:44,379
+policy and trying to make changes and.
+
+1146
+00:52:45,049 --> 00:52:46,823
+You know, hoping that we're not missing
+
+1147
+00:52:46,823 --> 00:52:49,543
+anything there. Yeah, there is one
+
+1148
+00:52:49,543 --> 00:52:50,369
+way to.
+
+1149
+00:52:52,259 --> 00:52:55,228
+You know, check like it's it's case by
+
+1150
+00:52:55,228 --> 00:52:57,826
+case, for example, every event that that
+
+1151
+00:52:57,826 --> 00:53:00,424
+has the processing Jason in the platform
+
+1152
+00:53:00,424 --> 00:53:03,393
+will contain all the policies that it has
+
+1153
+00:53:03,393 --> 00:53:05,990
+hit with when it's going through the
+
+1154
+00:53:05,990 --> 00:53:08,217
+process, for example, to notify to
+
+1155
+00:53:08,217 --> 00:53:10,815
+prevent anything. So if it's event by
+
+1156
+00:53:10,815 --> 00:53:12,299
+event, yes, I understand.
+
+1157
+00:53:13,729 --> 00:53:15,991
+We are able to identify whether it
+
+1158
+00:53:15,991 --> 00:53:17,930
+actually applied a notification policy or
+
+1159
+00:53:17,930 --> 00:53:20,839
+not, but when it comes to, like you said,
+
+1160
+00:53:20,839 --> 00:53:23,747
+when you have to do it in bulk, that
+
+1161
+00:53:23,747 --> 00:53:26,009
+that is a good request for enhancement.
+
+1162
+00:53:27,749 --> 00:53:29,924
+Yeah, I I think yeah, let's look at the
+
+1163
+00:53:29,924 --> 00:53:31,856
+event please, or let's look at the realm,
+
+1164
+00:53:31,856 --> 00:53:33,789
+Jason, because I do see some of the.
+
+1165
+00:53:35,579 --> 00:53:37,275
+Notification policies and stuff here and
+
+1166
+00:53:37,275 --> 00:53:39,535
+what they are, yeah, should give and I
+
+1167
+00:53:39,535 --> 00:53:42,079
+can take it back. We'll put in an item
+
+1168
+00:53:42,079 --> 00:53:44,339
+and we can look at this and how.
+
+1169
+00:53:45,849 --> 00:53:48,434
+I would one more thing about
+
+1170
+00:53:48,434 --> 00:53:51,018
+the about the file name that
+
+1171
+00:53:51,018 --> 00:53:53,603
+you mentioned right for that particular
+
+1172
+00:53:53,603 --> 00:53:56,188
+rule. So do you have a
+
+1173
+00:53:56,188 --> 00:53:57,049
+sample event?
+
+1174
+00:53:59,449 --> 00:54:01,940
+The this transaction or this event has
+
+1175
+00:54:01,940 --> 00:54:04,432
+been captured on the platform. Why I
+
+1176
+00:54:04,432 --> 00:54:07,279
+asked is because if we looked at the
+
+1177
+00:54:07,279 --> 00:54:09,770
+different data, maybe we'll be able to
+
+1178
+00:54:09,770 --> 00:54:12,617
+find some other fields that we can to
+
+1179
+00:54:12,617 --> 00:54:15,464
+identify and track that file, if not the
+
+1180
+00:54:15,464 --> 00:54:18,311
+file name so that we can print the
+
+1181
+00:54:18,311 --> 00:54:20,802
+predicate that we can utilize to, you
+
+1182
+00:54:20,802 --> 00:54:23,293
+know, get narrowed down to that file
+
+1183
+00:54:23,293 --> 00:54:25,569
+specifically. So that.
+
+1184
+00:54:27,209 --> 00:54:29,735
+Yeah, no, I, I don't have any files
+
+1185
+00:54:29,735 --> 00:54:31,629
+because technically it's just us testing
+
+1186
+00:54:31,629 --> 00:54:34,154
+the the platform so far, right. So I
+
+1187
+00:54:34,154 --> 00:54:36,996
+could give that a try, I could try to
+
+1188
+00:54:36,996 --> 00:54:39,837
+send one out and see how the system logs
+
+1189
+00:54:39,837 --> 00:54:42,047
+that information. And I look here. Yeah,
+
+1190
+00:54:42,047 --> 00:54:44,888
+yeah, please, if you can do that, then we
+
+1191
+00:54:44,888 --> 00:54:47,729
+will find a way to work that out, yeah.
+
+1192
+00:54:50,249 --> 00:54:52,978
+I know we just have a minute left.
+
+1193
+00:54:52,978 --> 00:54:55,706
+I have to jump down. I see you
+
+1194
+00:54:55,706 --> 00:54:58,434
+have a question. I just want to make
+
+1195
+00:54:58,434 --> 00:55:01,163
+sure we get to it before we jump
+
+1196
+00:55:01,163 --> 00:55:03,550
+out. Thanks, Harris. Just in closing, do
+
+1197
+00:55:03,550 --> 00:55:06,279
+you know in the developer section of DSP
+
+1198
+00:55:06,279 --> 00:55:08,666
+we have all the different APIs, activity,
+
+1199
+00:55:08,666 --> 00:55:11,336
+auth, depot, landlord. The documentation
+
+1200
+00:55:11,336 --> 00:55:14,241
+there is a little skin. Do you have
+
+1201
+00:55:14,241 --> 00:55:16,784
+something you can provide to us that
+
+1202
+00:55:16,784 --> 00:55:19,326
+describes all of these things in more
+
+1203
+00:55:19,326 --> 00:55:19,689
+depth?
+
+1204
+00:55:24,879 --> 00:55:27,719
+I haven't. That was really nice actually.
+
+1205
+00:55:29,659 --> 00:55:32,102
+Because I'm from support, yeah, I give
+
+1206
+00:55:32,102 --> 00:55:34,893
+you an example of the predicates like we,
+
+1207
+00:55:34,893 --> 00:55:37,685
+yeah, we did a little bit of research
+
+1208
+00:55:37,685 --> 00:55:40,127
+on the health section to understand what
+
+1209
+00:55:40,127 --> 00:55:42,919
+a predicate is, but we have no clue
+
+1210
+00:55:42,919 --> 00:55:45,361
+what it was based on, on your
+
+1211
+00:55:45,361 --> 00:55:46,059
+terminology, right?
+
+1212
+00:55:48,969 --> 00:55:51,583
+So do you have anything or
+
+1213
+00:55:51,583 --> 00:55:52,889
+maybe should keep?
+
+1214
+00:55:55,349 --> 00:55:57,509
+Yeah, I don't think we also support.
+
+1215
+00:55:58,969 --> 00:56:01,286
+Yeah, I don't know if you do, you know,
+
+1216
+00:56:01,286 --> 00:56:03,604
+if I mean there's no public face in docs
+
+1217
+00:56:03,604 --> 00:56:05,406
+that I've looked for plenty of times
+
+1218
+00:56:05,406 --> 00:56:07,208
+myself to better understand what each of
+
+1219
+00:56:07,208 --> 00:56:09,268
+them are doing. Do you know shaky, is
+
+1220
+00:56:09,268 --> 00:56:11,070
+there some internal or some article that
+
+1221
+00:56:11,070 --> 00:56:13,130
+I mean, there has to be something, right
+
+1222
+00:56:13,130 --> 00:56:14,932
+that describes what each of these, what
+
+1223
+00:56:14,932 --> 00:56:17,249
+data you can pull from each of theseAPIs.
+
+1224
+00:56:19,609 --> 00:56:22,549
+That that that is the tricky question
+
+1225
+00:56:22,549 --> 00:56:25,489
+because we from the support side, we
+
+1226
+00:56:25,489 --> 00:56:28,429
+have not emphasized enough to have a
+
+1227
+00:56:28,429 --> 00:56:29,689
+clear cut documentation.
+
+1228
+00:56:31,499 --> 00:56:34,157
+The only thing that we were pointed to
+
+1229
+00:56:34,157 --> 00:56:36,814
+every time was, you know, when you look
+
+1230
+00:56:36,814 --> 00:56:39,471
+at the developer portal and when you go
+
+1231
+00:56:39,471 --> 00:56:41,797
+into each of those APIs that are
+
+1232
+00:56:41,797 --> 00:56:44,454
+available, it kind of gives you a sharp
+
+1233
+00:56:44,454 --> 00:56:47,242
+description as to what it does, right?So
+
+1234
+00:56:47,242 --> 00:56:50,081
+that was the only thing that. We
+
+1235
+00:56:50,081 --> 00:56:51,489
+have so far, but.
+
+1236
+00:56:53,619 --> 00:56:55,394
+Nothing concrete on the documentation.
+
+1237
+00:56:55,394 --> 00:56:58,234
+Exactly like how we have for the rest
+
+1238
+00:56:58,234 --> 00:57:00,957
+of the platform. So yeah,
+
+1239
+00:57:00,957 --> 00:57:03,321
+unfortunately we don't have anything that
+
+1240
+00:57:03,321 --> 00:57:06,079
+clearly defines the endpoint like how we,
+
+1241
+00:57:06,079 --> 00:57:08,836
+you know what, what all you can
+
+1242
+00:57:08,836 --> 00:57:11,594
+do with this endpoint and you know
+
+1243
+00:57:11,594 --> 00:57:14,352
+what all information you can pull in.
+
+1244
+00:57:14,352 --> 00:57:17,110
+So yeah, that would also be something
+
+1245
+00:57:17,110 --> 00:57:19,867
+that I would suggest you request for
+
+1246
+00:57:19,867 --> 00:57:22,798
+from the product. So that even even
+
+1247
+00:57:22,798 --> 00:57:25,089
+we can get that at this time.
+
+1248
+00:57:27,499 --> 00:57:29,699
+We'll, we'll, we'll take it back and see
+
+1249
+00:57:29,699 --> 00:57:31,899
+if we can find anything. But I personally
+
+1250
+00:57:31,899 --> 00:57:33,549
+haven't, I haven't seen any documentation
+
+1251
+00:57:33,549 --> 00:57:36,307
+like that. Yeah,
+
+1252
+00:57:36,307 --> 00:57:38,883
+the the reason is that the developer
+
+1253
+00:57:38,883 --> 00:57:41,459
+portal kind of just allows you to.
+
+1254
+00:57:42,289 --> 00:57:45,066
+You know, quickly test with the token and
+
+1255
+00:57:45,066 --> 00:57:47,843
+then see like what kind of data you're
+
+1256
+00:57:47,843 --> 00:57:50,272
+getting and then figure out from there,
+
+1257
+00:57:50,272 --> 00:57:53,049
+right? So it more kind of gives you
+
+1258
+00:57:53,049 --> 00:57:54,785
+practical capabilities rather than, you
+
+1259
+00:57:54,785 --> 00:57:56,520
+know, having some theoretical definition
+
+1260
+00:57:56,520 --> 00:57:58,950
+there. So that's why I think they
+
+1261
+00:57:58,950 --> 00:58:01,379
+emphasize on testing it out right away.
+
+1262
+00:58:01,379 --> 00:58:03,462
+But that's, that's something good to
+
+1263
+00:58:03,462 --> 00:58:06,309
+request. OK,
+
+1264
+00:58:06,309 --> 00:58:08,966
+yeah, that would be great because if
+
+1265
+00:58:08,966 --> 00:58:11,623
+you look at the I look at
+
+1266
+00:58:11,623 --> 00:58:14,280
+your documentation and and and and and
+
+1267
+00:58:14,280 --> 00:58:16,937
+your support portal, you even have a
+
+1268
+00:58:16,937 --> 00:58:19,594
+a proof point send guy results API
+
+1269
+00:58:19,594 --> 00:58:22,252
+and that even that that for example
+
+1270
+00:58:22,252 --> 00:58:24,529
+that API gives you very detailed.
+
+1271
+00:58:25,329 --> 00:58:26,449
+What everything does.
+
+1272
+00:58:28,289 --> 00:58:30,340
+Yeah, we could take it back, Fernando and
+
+1273
+00:58:30,340 --> 00:58:32,392
+we'll we'll double check. I do need to
+
+1274
+00:58:32,392 --> 00:58:34,443
+jump onto another call, so I'll need to
+
+1275
+00:58:34,443 --> 00:58:36,494
+add this one. But thank you folks. Yeah,
+
+1276
+00:58:36,494 --> 00:58:38,289
+I'll put it down as an item.
+
+1277
+00:58:39,489 --> 00:58:41,791
+Thank you, guys. How about this weekend?
+
+1278
+00:58:41,791 --> 00:58:42,449
+Thank you.
+
+1279
+00:58:44,699 --> 00:58:45,259
+Bye. Thank you. Bye.
+
+1280
+00:58:58,939 --> 00:59:01,659
+
+
+1281
+00:59:04,929 --> 00:59:07,516
+Actually, we do. Actually we do.
+
+1282
+00:59:07,516 --> 00:59:08,809
+Actually we do.
+
+1283
+00:59:23,699 --> 00:59:30,539
+
+
+1284
+00:59:39,259 --> 00:59:58,419
+
+
+1285
+01:00:09,219 --> 01:00:13,819
+
+
+1286
+01:00:17,979 --> 01:00:38,019
+
+
+1287
+01:00:38,069 --> 01:00:53,029
+
+
+1288
+01:01:02,319 --> 01:01:13,839
+
+
+1289
+01:01:18,299 --> 01:01:20,962
+He says $200.00. So it's
+
+1290
+01:01:20,962 --> 01:01:23,624
+a kind of personally what
+
+1291
+01:01:23,624 --> 01:01:26,287
+is the problem. So there's
+
+1292
+01:01:26,287 --> 01:01:28,949
+no, I mean definition, there's
+
+1293
+01:01:28,949 --> 01:01:31,612
+no leads. So The thing
+
+1294
+01:01:31,612 --> 01:01:34,274
+is what is happening is
+
+1295
+01:01:34,274 --> 01:01:37,160
+this side. It's
+
+1296
+01:01:37,160 --> 01:01:39,417
+not enough slope all the way. This is the
+
+1297
+01:01:39,417 --> 01:01:41,423
+downspout is this level what has to put
+
+1298
+01:01:41,423 --> 01:01:42,928
+them the water pulling is happening.
+
+1299
+01:01:42,928 --> 01:01:44,683
+There is water pulling happening so that
+
+1300
+01:01:44,683 --> 01:01:47,191
+all the water is not going to get out. So
+
+1301
+01:01:47,191 --> 01:01:49,448
+then you know what he'll do is he will
+
+1302
+01:01:49,448 --> 01:01:51,455
+realign the the thing he raised it so
+
+1303
+01:01:51,455 --> 01:01:53,461
+that then it slides down to the down
+
+1304
+01:01:53,461 --> 01:01:55,718
+spot. That is the two man job that will
+
+1305
+01:01:55,718 --> 01:01:57,473
+cost us $700.00. He will do the
+
+1306
+01:01:57,473 --> 01:01:59,229
+realigning on this side. So there's a
+
+1307
+01:01:59,229 --> 01:02:01,486
+water pools for the dark for then we lose
+
+1308
+01:02:01,486 --> 01:02:03,994
+our peel edge and it will be dark even if
+
+1309
+01:02:03,994 --> 01:02:05,749
+you just do the peel it and.
+
+1310
+01:02:07,669 --> 01:02:10,344
+It will last for 510 years to run Galaxy
+
+1311
+01:02:10,344 --> 01:02:13,020
+8I can I don't want to do part time
+
+1312
+01:02:13,020 --> 01:02:14,803
+development. This water pulling is not
+
+1313
+01:02:14,803 --> 01:02:16,884
+good. Why the water pulling tomorrow is
+
+1314
+01:02:16,884 --> 01:02:19,559
+the thing she will be getting in the raw
+
+1315
+01:02:19,559 --> 01:02:21,937
+dinner you know so I said getting ready
+
+1316
+01:02:21,937 --> 01:02:22,829
+No, I just.
+
+1317
+01:02:29,029 --> 01:02:31,806
+Little, but yeah, but no, I just
+
+1318
+01:02:31,806 --> 01:02:34,582
+thought that so the for which that
+
+1319
+01:02:34,582 --> 01:02:37,359
+is $700.00 two minutes then we have
+
+1320
+01:02:37,359 --> 01:02:40,136
+got two more people coming in. So
+
+1321
+01:02:40,136 --> 01:02:42,912
+all the issues, but I think it's
+
+1322
+01:02:42,912 --> 01:02:43,309
+a.
+
+1323
+01:02:46,419 --> 01:02:48,944
+Have a good person
+
+1324
+01:02:48,944 --> 01:02:51,468
+job for 700 and
+
+1325
+01:02:51,468 --> 01:02:52,099
+not.
